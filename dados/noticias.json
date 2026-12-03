@@ -1,5 +1,636 @@
 [
   {
+    "id": "c453d7024acd9404",
+    "manchete": "John Deere compra Orchard Robotics e reforça sua visão sobre o futuro do negócio de máquinas agrícolas",
+    "url": "https://agfeed.com.br/negocios/john-deere-compra-orchard-robotics-e-reforca-sua-visao-sobre-o-futuro-do-negocio-de-maquinas-agricolas",
+    "resumo": "John Deere compra Orchard Robotics e amplia investimentos em inteligência artificial e automação para máquinas agrícolas",
+    "fonte": "AgFeed",
+    "data": "2026-12-03T12:39:08.900Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "04edd6aab0bb0a71",
+    "manchete": "MBRF amplia fronteiras do Natal, com vendas de kits para fora do Brasil e Chester no McDonald's",
+    "url": "https://agfeed.com.br/negocios/mbrf-amplia-fronteiras-do-natal-com-vendas-de-kits-para-fora-do-brasil-e-chester-no-mcdonalds",
+    "resumo": "Companhia testa internacionalização dos kits na América do Sul, projeta crescimento de 8% neste Natal e amplia ocasiões de consumo de suas marcas",
+    "fonte": "AgFeed",
+    "data": "2026-12-03T12:39:08.900Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "fbdc8c0db1d7501c",
+    "manchete": "Colágeno pode virar o próximo ativo bilionário dos frigoríficos brasileiros Com mercado global projetado em US$ 26,2 bilhões até 2033, ingrediente atrai investimentos de frigoríficos, impulsiona aquisições internacionais e abre espaço para o Brasil ampliar sua participação na indústria de proteínas de maior valor agregado",
+    "url": "https://www.cnnbrasil.com.br/blogs/andressa-simao/agro/colageno-pode-virar-o-proximo-ativo-bilionario-dos-frigorificos-brasileiros/",
+    "resumo": "Com mercado global projetado em US$ 26,2 bilhões até 2033, ingrediente atrai investimentos de frigoríficos, impulsiona aquisições internacionais e abre espaço para o Brasil ampliar sua participação na indústria de proteínas de maior valor agregado",
+    "fonte": "AgFeed",
+    "data": "2026-12-03T12:39:08.898Z",
+    "tags_tema": [
+      "Private Equity"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "9a33407267f7d551",
+    "manchete": "Locação de máquinas agrícolas ganha espaço em meio à queda nas vendas Juros elevados, crédito restrito e margens apertadas estimulam produtores a substituir a compra de equipamentos pelo aluguel; modalidade ainda tem participação pequena no mercado, mas empresas projetam expansão nos próximos anos",
+    "url": "https://www.cnnbrasil.com.br/agro/locacao-de-maquinas-agricolas-ganha-espaco-em-meio-a-queda-nas-vendas/",
+    "resumo": "Juros elevados, crédito restrito e margens apertadas estimulam produtores a substituir a compra de equipamentos pelo aluguel; modalidade ainda tem participação pequena no mercado, mas empresas projetam expansão nos próximos anos",
+    "fonte": "AgFeed",
+    "data": "2026-12-03T12:39:08.891Z",
+    "tags_tema": [
+      "M&A",
+      "Private Equity"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "c3fa3abc80627fdc",
+    "manchete": "EXCLUSIVO: Roraima terá usina de etanol \"quadriflex\" em novo ciclo de investimentos",
+    "url": "https://agfeed.com.br/caminhos-do-agro/exclusivo-roraima-tera-usina-de-etanol-quadriflex-em-novo-ciclo-de-investimentos",
+    "resumo": "Na série especial do AgFeed “O Brasil do Hemisfério Norte”, revelamos quem vai construir uma usina de etanol em Roraima",
+    "fonte": "AgFeed",
+    "data": "2026-12-03T12:39:08.890Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "faec8b0f1e1cd9f8",
+    "manchete": "Menos máquinas, menos empregos",
+    "url": "https://agfeed.com.br/videos/agfeed-cnn-money/menos-maquinas-menos-empregos",
+    "resumo": "Indústria de máquinas agrícolas eliminou quase 15 mil postos de trabalho e acumula queda de mais de 21% em 2026",
+    "fonte": "AgFeed",
+    "data": "2026-12-03T12:39:08.888Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "50fe61f8a47c109e",
+    "manchete": "O apetite da ADM na nutrição animal",
+    "url": "https://agfeed.com.br/videos/agfeed-cnn-money/o-apetite-da-adm-na-nutricao-animal",
+    "resumo": "Multinacional ADM tem planos de avançar \"mais que o mercado\" em segmentos como rações, aditivos, premix e aquacultura",
+    "fonte": "AgFeed",
+    "data": "2026-12-03T12:39:08.887Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "6383b878368281b4",
+    "manchete": "Agropecuária produz 6,5% mais no terceiro trimestre, mas gera R$ 17,6 bilhões menos em valor Agropecuária produz 6,5% mais no terceiro trimestre, mas gera R$ 17,6 bilhões menos em valor",
+    "url": "https://agfeed.com.br/economia/agropecuaria-produz-65-mais-no-terceiro-trimestre-mas-gera-r-176-bilhoes-menos-em-valor",
+    "resumo": "Agropecuária cresce 6,5% no terceiro trimestre de 2026, mas queda de preços reduz em R$ 17,6 bilhões o valor gerado pelo setor",
+    "fonte": "AgFeed",
+    "data": "2026-12-03T12:39:08.886Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "da534ef6921cc734",
+    "manchete": "A receita da ADM para crescer “acima do mercado” em todas as frentes da nutrição animal em 2027 A receita da ADM para crescer “acima do mercado” em todas as frentes da nutrição animal em 2027",
+    "url": "https://agfeed.com.br/negocios/a-receita-da-adm-para-crescer-acima-do-mercado-em-todas-as-frentes-da-nutricao-animal-em-2027",
+    "resumo": "Companhia quer avançar acima da média do setor em rações, aditivos, premix e aquacultura",
+    "fonte": "AgFeed",
+    "data": "2026-12-03T12:39:08.886Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "e2e38af98eaa4ca6",
+    "manchete": "Novo nome e novo olhar no comando da Tereos no Brasil Novo nome e novo olhar no comando da Tereos no Brasil",
+    "url": "https://agfeed.com.br/negocios/novo-nome-e-novo-olhar-no-comando-da-tereos-no-brasil",
+    "resumo": "Tereos nomeia André Lacerda para comandar operação no Brasil em meio à queda de resultados e à pressão por eficiência e redução de custos",
+    "fonte": "AgFeed",
+    "data": "2026-12-03T12:39:08.885Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "b3e2e99a23c71829",
+    "manchete": "Plataformas digitais precisam de regras de \"fair play\", defende presidente do Cade",
+    "url": "https://neofeed.com.br/poder/plataformas-digitais-precisam-de-regras-de-fair-play-defende-presidente-do-cade/",
+    "resumo": "Ao NeoFeed, presidente do Cade Diogo Thomson defende PL das Big Techs, que visa combater práticas anticoncorrenciais no mercado digital, mas enfrenta críticas sobre o poder excessivo nas mãos do órgão antitruste",
+    "fonte": "NeoFeed",
+    "data": "2026-12-03T12:39:03.182Z",
+    "tags_tema": [
+      "Regulação"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "c8355bd7ff1beba6",
+    "manchete": "Projeto de lei das big techs dá superpoderes ao Cade e já divide mercado",
+    "url": "https://neofeed.com.br/negocios/projeto-de-lei-das-big-techs-da-superpoderes-ao-cade-e-ja-divide-mercado/",
+    "resumo": "Texto do PL das Big Techs amplia instrumentos da autarquia para atuar sobre plataformas, mas abre debate sobre critérios, estrutura e segurança jurídica",
+    "fonte": "NeoFeed",
+    "data": "2026-12-03T12:39:03.182Z",
+    "tags_tema": [
+      "Regulação"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "13cd5d9e4e51f874",
+    "manchete": "A inteligência artificial dá retorno? CEOs ainda têm dificuldade para medir",
+    "url": "https://neofeed.com.br/inovacao/a-inteligencia-artificial-da-retorno-ceos-ainda-tem-dificuldade-para-medir/",
+    "resumo": "Levantamento da EY-Parthenon mostra que complexidade operacional e falta de capacitação travam a captura de valor da tecnologia nas empresas brasileiras",
+    "fonte": "NeoFeed",
+    "data": "2026-12-03T12:39:03.182Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "c6ccccbb4d3f2f0b",
+    "manchete": "Com México e Arábia, “safra do protecionismo” já ameaça US$ 5,5 bi em exportações do agro brasileiro",
+    "url": "https://agfeed.com.br/economia/com-mexico-e-arabia-safra-do-protecionismo-ja-ameaca-us-55-bi-em-exportacoes-do-agro-brasileiro",
+    "resumo": "Protecionismo de China, União Europeia, EUA, Filipinas, México e Arábia Saudita ameaça US$ 5,5 bilhões em exportações do agro brasileiro",
+    "fonte": "NeoFeed",
+    "data": "2026-12-03T12:39:03.181Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "5b4863ab29459d3d",
+    "manchete": "Primeira rodada do leilão de baterias vira maratona e soma R$ 14,9 bilhões em projetos",
+    "url": "https://neofeed.com.br/negocios/primeira-rodada-do-leilao-de-baterias-vira-maratona-e-soma-r-149-bilhoes-em-projetos/",
+    "resumo": "Reservada a projetos com conteúdo nacional, a primeira rodada do leilão de baterias contratou 2,17 GW de potência com deságio médio de 53,58%, atraindo 69 ofertas de 24 proponentes",
+    "fonte": "NeoFeed",
+    "data": "2026-12-03T12:39:03.181Z",
+    "tags_tema": [
+      "Venture Capital"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "29d85ce85bd6fcac",
+    "manchete": "Agência da mineração afunda enquanto Brasil disputa mercado global de minerais críticos",
+    "url": "https://neofeed.com.br/economia/agencia-da-mineracao-afunda-enquanto-brasil-disputa-mercado-global-de-minerais-criticos/",
+    "resumo": "Com 60% dos cargos vagos e 80% das receitas contingenciadas, Agência Nacional de Mineração (ANM) enfrenta colapso",
+    "fonte": "NeoFeed",
+    "data": "2026-12-03T12:39:03.181Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "825793c49cc4ba1b",
+    "manchete": "O novo cerco tributário à alta renda (e como os family offices estão reagindo)",
+    "url": "https://neofeed.com.br/wealth-management/o-novo-cerco-tributario-a-alta-renda-e-como-os-family-offices-estao-reagindo/",
+    "resumo": "Projetos que miram títulos incentivados e JCP, somados à consulta pública da Receita sobre offshores, levam famílias empresárias a recalibrar suas carteiras",
+    "fonte": "NeoFeed",
+    "data": "2026-12-03T12:39:03.180Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "c44bbea7bb7ec606",
+    "manchete": "Executivo que assume entidade de comunicação empresarial alerta: crise de imagem “dói no bolso”",
+    "url": "https://neofeed.com.br/negocios/executivo-que-assume-entidade-de-comunicacao-empresarial-alerta-crise-de-imagem-doi-no-bolso/",
+    "resumo": "Pedro Torres, da Gerdau, assume a presidência do conselho da Associação Brasileira de Comunicação Empresarial (Aberje)",
+    "fonte": "NeoFeed",
+    "data": "2026-12-03T12:39:03.180Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "c666611fab2b47ac",
+    "manchete": "Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta",
+    "url": "https://www.infomoney.com.br/politica/moretti-expectativa-do-governo-e-fechar-pec-sobre-de-ajuste-fiscal-nesta-quinta/",
+    "resumo": "A PEC com ajustes fiscais atende a uma das principais reivindicações do mercado financeiro, que cobra medidas capazes de conter o avanço das despesas obrigatórias e melhorar a trajetória da dívida pública",
+    "fonte": "InfoMoney",
+    "data": "2026-12-03T12:36:29.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "5cbee5c5f36852c3",
+    "manchete": "Super El Niño vai continuar em 2027, com risco de condições climáticas extremas",
+    "url": "https://www.infomoney.com.br/mundo/super-el-nino-vai-continuar-em-2027-com-risco-de-condicoes-climaticas-extremas/",
+    "resumo": "A agência meteorológica da ONU afirmou que há quase 100% de chance de que ‌as condições do Super El Niño continuem até março de 2027, com a probabilidade permanecendo em 90% para o período de fevereiro a abril e em 80% para março a maio.",
+    "fonte": "InfoMoney",
+    "data": "2026-12-03T12:34:49.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "d55f0100c5e7091e",
+    "manchete": "Day trade: Compre Embraer (EMBJ3) e venda Banco do Brasil (BBAS3) para ganhar até 1,4% hoje (3), segundo a Ágora",
+    "url": "https://www.moneytimes.com.br/day-trade-3-12-26-lils/",
+    "resumo": "Embraer (EMBJ3) é uma das recomendações de compra em day trade da Ágora Investimentos para esta quinta-feira (3). As ações da empresa fecharam a sessão da última quarta-feira (2) cotadas a R$ 110,39. O potencial de ganho é de 1,47% e o stop sugerido é de R$ 109,86. Recomendações day trade &#8211; compra Empresa Ticker…",
+    "fonte": "Money Times",
+    "data": "2026-12-03T12:31:37.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "5cc9bba32607ba28",
+    "manchete": "Senado aprova projeto que proíbe alterações na Bíblia; veja o que será permitido",
+    "url": "https://www.infomoney.com.br/politica/senado-aprova-projeto-que-proibe-alteracoes-na-biblia-veja-o-que-sera-permitido/",
+    "resumo": "Proposta segue para sanção de Lula e permite traduções, interpretações e versões comentadas",
+    "fonte": "InfoMoney",
+    "data": "2026-12-03T12:28:17.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "d91e1d6e92319806",
+    "manchete": "Produção industrial cai 0,2% em outubro ante setembro, afirma IBGE",
+    "url": "https://www.moneytimes.com.br/producao-industrial-cai-02-em-outubro-ante-setembro-afirma-ibge-jcav/",
+    "resumo": "A produção industrial caiu 0,2% em outubro ante setembro, na série com ajuste sazonal, divulgou nesta quinta-feira, 3, o Instituto Brasileiro de Geografia e Estatística (IBGE). O resultado veio abaixo da mediana das estimativas colhidas pelo Projeções Broadcast, que indicava alta de 0,5%. As projeções para esta…",
+    "fonte": "Money Times",
+    "data": "2026-12-03T12:27:33.000Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "0ccb9ad211a5db38",
+    "manchete": "Não vai sair à francesa? Pão de Açúcar (PCAR3) consegue nova vitória na justiça contra Casino",
+    "url": "https://www.moneytimes.com.br/nao-vai-sair-a-francesa-pao-de-acucar-pcar3-consegue-nova-vitoria-na-justica-contra-o-casino-bdap/",
+    "resumo": "O Grupo Pão de Açúcar (PCAR3) obteve uma nova vitória judicial contra o francês Casino, seu antigo controlador. A justiça brasileira rejeitou o pedido de reconhecimento, no país, do processo de reestruturação conduzido pelo grupo na França. A decisão impede que os efeitos desse processo sejam utilizados para extinguir…",
+    "fonte": "Money Times",
+    "data": "2026-12-03T12:22:15.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "06798217597fd2a0",
+    "manchete": "Europa precisa de mais gastos conjuntos, diz presidente do BCE",
+    "url": "https://www.infomoney.com.br/mundo/europa-precisa-de-mais-gastos-conjuntos-diz-presidente-do-bce/",
+    "resumo": "Europa precisa de mais gastos conjuntos, diz presidente do BCE",
+    "fonte": "InfoMoney",
+    "data": "2026-12-03T12:21:54.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "aa3c764210528fdb",
+    "manchete": "Produção industrial no Brasil cai 0,2% em outubro, diz IBGE",
+    "url": "https://www.infomoney.com.br/economia/producao-industrial-no-brasil-cai-02-em-outubro-diz-ibge/",
+    "resumo": "Na comparação com o mesmo mês do ano anterior, a produção caiu 2,8%",
+    "fonte": "InfoMoney",
+    "data": "2026-12-03T12:21:49.000Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "d09de69eddf31740",
+    "manchete": "Itália terá fundo de 100 euros anuais para crianças nascidas a partir de 2027",
+    "url": "https://www.infomoney.com.br/mundo/italia-tera-fundo-de-100-euros-anuais-para-criancas-nascidas-a-partir-de-2027/",
+    "resumo": "Pelo texto, o Instituto abrirá uma conta individual em nome da criança em até três meses após o nascimento, sem exigir comprovação de renda da família",
+    "fonte": "InfoMoney",
+    "data": "2026-12-03T12:19:20.000Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "33886c8216e2786d",
+    "manchete": "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
+    "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
+    "resumo": "Na quarta-feira o dólar à vista encerrou a sessão com variação positiva de apenas 0,01%, a R$5,5872",
+    "fonte": "InfoMoney",
+    "data": "2026-12-03T12:15:04.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "f8f2d66011b00536",
+    "manchete": "Ibovespa Futuro cai 1% com exterior negativo e expectativa por medidas econômicas",
+    "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-exterior-negativo-e-expectativa-por-medidas-economicas/",
+    "resumo": "No exterior, investidores acompanhavam o depoimento de Jensen Huang, CEO da Nvidia, ao Congresso dos Estados Unidos",
+    "fonte": "InfoMoney",
+    "data": "2026-12-03T12:10:42.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "ee6568db416cd0af",
+    "manchete": "Fundo imobiliário fecha contrato com MSC Cruzeiros, mas perderá inquilinos e receberá multa milionária",
+    "url": "https://www.moneytimes.com.br/fundo-imobiliario-fecha-contrato-com-msc-cruzeiros-mas-perdera-inquilinos-e-recebera-multa-milionaria-igdl/",
+    "resumo": "O fundo imobiliário Arch Edifícios Corporativos (AIEC11) fechou um novo acordo de aluguel com a MSC Cruzeiros para parte de um conjunto comercial no Rochaverá Torre D, edifício localizado na zona sul de São Paulo (SP). Ao mesmo tempo, o FII anunciou a rescisão antecipada do contrato de locação de duas empresas que…",
+    "fonte": "Money Times",
+    "data": "2026-12-03T12:10:22.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "e318966a7f6db0e5",
+    "manchete": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
+    "resumo": "Índices futuros dos EUA recuam",
+    "fonte": "InfoMoney",
+    "data": "2026-12-03T12:09:13.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "475319f2e6a67131",
+    "manchete": "Magazine Luiza sobe 40% e Tenda cai 43% desde as eleições; o que esperar agora?",
+    "url": "https://www.infomoney.com.br/mercados/magazine-luiza-sobe-40-tenda-cai-43-desde-2-de-outubro-que-esperar-das-acoes/",
+    "resumo": "Maior alta e maior queda do Ibovespa desde o último pregão antes das eleições, Magazine Luiza e Tenda apresentam perspectivas técnicas distintas",
+    "fonte": "InfoMoney",
+    "data": "2026-12-03T12:00:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "4f6d7fd9eaa5f834",
+    "manchete": "Lição para pequenas e médias empresas? Nos EUA, 96% dos M&#038;As passam por ajustes após fechar negócio",
+    "url": "https://www.moneytimes.com.br/licao-para-pequenas-e-medias-empresas-nos-eua-96-dos-mas-passam-por-ajustes-apos-fechar-negocio-lbrdbb113/",
+    "resumo": "Definir o valor de uma empresa não é uma tarefa simples. Nos Estados Unidos, 96% das operações de M&#38;A (fusões e aquisições) dos últimos 17 anos passaram por algum tipo de ajuste depois que o negócio já está fechado. Os dados são de um estudo realizado pela consultoria SRS Acquiom, que analisou 1,17 mil aquisições…",
+    "fonte": "Money Times",
+    "data": "2026-12-03T12:00:00.000Z",
+    "tags_tema": [
+      "M&A"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "798301ae5f888ee6",
+    "manchete": "Moretti: expectativa do governo é fechar PEC com novas medidas de ajuste fiscal nesta quinta",
+    "url": "https://www.moneytimes.com.br/moretti-expectativa-do-governo-e-fechar-pec-com-novas-medidas-de-ajuste-fiscal-nesta-quinta-jcav/",
+    "resumo": "O ministro do Planejamento, Bruno Moretti, disse que a expectativa é fechar a Proposta de Emenda à Constituição que traz a segunda parte do ajuste fiscal nesta quinta-feira, 3. Ele também afirmou que vai se reunir com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), para…",
+    "fonte": "Money Times",
+    "data": "2026-12-03T11:54:04.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "eae3420118da32d1",
+    "manchete": "Dividendos e recompra de ações: Iguatemi (IGTI11) projeta remunerar acionistas em até R$ 650 milhões até 2028",
+    "url": "https://www.moneytimes.com.br/dividendos-e-recompra-de-acoes-iguatemi-igti11-projeta-remunerar-acionistas-em-ate-r-650-milhoes-ate-2028/",
+    "resumo": "A Iguatemi (IGTI11) divulgou nesta quinta-feira (3) suas estimativas de remuneração aos acionistas para os próximos dois anos. A companhia prevê destinar entre R$ 250 milhões e R$ 300 milhões aos investidores em 2027. Para 2028, a projeção fica entre R$ 300 milhões e R$ 350 milhões. Somados, os valores indicam uma…",
+    "fonte": "Money Times",
+    "data": "2026-12-03T11:43:30.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "5a648b424a8b5db6",
+    "manchete": "Bitcoin (BTC) despenca quase 12%, perde sucessivos suporte de preços e arrasta mercado de criptomoedas — e o motivo é este",
+    "url": "https://www.moneytimes.com.br/bitcoin-despenca-quase-12-perde-sucessivos-suporte-de-precos-e-arrasta-mercado-de-criptomoedas-e-o-motivo-e-este-rens/",
+    "resumo": "O bitcoin (BTC) é negociado em queda de quase 12% nas últimas 24 horas, cotado a US$ 52.800. As demais criptomoedas do mundo também operam em forte baixa, perdendo sucessivos suportes de preços, tanto psicológicos quanto técnicos. O tom negativo ganhou força após uma nova onda de preocupação com a segurança da rede…",
+    "fonte": "Money Times",
+    "data": "2026-12-03T11:40:21.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "8acc0ab50dd91b16",
+    "manchete": "Leilão inédito contrata 2,17 GW em baterias, com R$ 14,9 bilhões em investimentos estimados",
+    "url": "https://www.moneytimes.com.br/leilao-inedito-contrata-217-gw-em-baterias-com-r-149-bilhoes-em-investimentos-estimados-mlem/",
+    "resumo": "O Brasil garantiu a contratação de 69 projetos de baterias para o setor elétrico nacional em um leilão inédito voltado para a tecnologia nesta quarta-feira (2), assegurando 2,17 gigawatts (GW) em disponibilidade de potência e R$14,9 bilhões em novos investimentos, segundo dados oficiais do certame. O certame marca a…",
+    "fonte": "Money Times",
+    "data": "2026-12-03T11:21:49.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "460833c9d86f35fd",
+    "manchete": "Fundo imobiliário pode ter imóvel desapropriado pelo governo do RJ; veja impacto no patrimônio",
+    "url": "https://www.moneytimes.com.br/fundo-imobiliario-pode-ter-imovel-desapropriado-pelo-governo-do-rj-veja-impacto-no-patrimonio-igdl/",
+    "resumo": "O governo do estado do Rio de Janeiro declarou de utilidade pública, para fins de desapropriação, o Edifício Pátio Mauá, imóvel pertencente ao fundo imobiliário Patria Properties (RBRP11). Em fato relevante divulgado ao mercado, o FII informou que o ativo, localizado na região central da capital fluminense, poderá ser…",
+    "fonte": "Money Times",
+    "data": "2026-12-03T11:05:46.000Z",
+    "tags_tema": [
+      "RJ/EJ"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "8929af4777626dd8",
+    "manchete": "Governo mira corte de gastos na nova PEC enquanto PIB cai 0,4%",
+    "url": "https://startupi.com.br/governo-mira-corte-de-gastos-na-nova-pec-enquanto-pib-cai-04/",
+    "resumo": "Startupi Governo mira corte de gastos na nova PEC enquanto PIB cai 0,4% Proposta estuda redução de até 30% em emendas parlamentares e travas para benefícios, Trabuco participa da formulação durante a transição e Ibovespa acumula queda superior a 3% em dezembro nesta quinta-feira (3).",
+    "fonte": "Startupi",
+    "data": "2026-12-03T10:47:01.000Z",
+    "tags_tema": [
+      "Venture Capital",
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "64e12bc75af4b662",
+    "manchete": "Na Nigéria, o “IPO do povo” do setor de petróleo",
+    "url": "https://braziljournal.com/na-nigeria-o-ipo-do-povo-do-setor-de-petroleo",
+    "resumo": "Dona da maior refinaria da África, a Dangote Petroleum levantou US$ 2,05 bilhões em seu IPO nesta semana na Bolsa da Nigéria, um valor sem precedentes na história do continente. A companhia controlada por Aliko Dangote, o homem mais rico da África, que mantém mais de 80% do capital, chamou a oferta de ações de “IPO do…",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-03T09:50:00.000Z",
+    "tags_tema": [
+      "Fundraising",
+      "IPO/Mercado de Capitais"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "5157ba19e5c18e19",
+    "manchete": "Cleitinho quer ‘tesourada’ na Cemig. O novo CEO está afiando a faca",
+    "url": "https://braziljournal.com/cleitinho-quer-tesourada-na-cemig-o-novo-ceo-esta-afiando-a-faca",
+    "resumo": "O indicado do Governador eleito Cleitinho Azevedo para a presidência da Cemig só vai assumir o cargo em janeiro, mas já avalia suas primeiras medidas para a companhia: cortes. Não à toa.",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-03T09:50:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "874dc91f14591cd4",
+    "manchete": "Só ‘ultra-high’. A Corient está engolindo gestoras e já tem US$ 550 bilhões",
+    "url": "https://braziljournal.com/so-ultra-high-a-corient-esta-engolindo-gestoras-e-ja-tem-us-550-bilhoes",
+    "resumo": "A Corient, cujas origens remontam a um modesto family office no Canadá, vem absorvendo diversas firmas tradicionais de wealth management e, em menos de seis anos, já administra mais de US$ 550 bilhões. Com sede em Miami e caixa reforçado pela entrada do Mubadala Capital como sócio, a gestora se define como uma…",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-03T09:50:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "047d741c79b5f491",
+    "manchete": "Com juros altos e janela de IPO fechada, M&#038;A de startups no Brasil migra para cheques maiores, IA e consolidação de fintechs",
+    "url": "https://startupi.com.br/fusoes-aquisicoes-startups-brasil-ia-fintechs-2026/",
+    "resumo": "Startupi Com juros altos e janela de IPO fechada, M&A de startups no Brasil migra para cheques maiores, IA e consolidação de fintechs Enquanto o volume financeiro de fusões e aquisições cresce 16% no país, o número de transações recua e compradores priorizam empresas com geração de caixa, dados proprietários e…",
+    "fonte": "Startupi",
+    "data": "2026-12-03T09:00:00.000Z",
+    "tags_tema": [
+      "M&A",
+      "Venture Capital",
+      "IPO/Mercado de Capitais"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "3cb292278cc7838f",
+    "manchete": "Inteligência artificial Charcot avança na Voa Health e expande adoção em rotinas médicas",
+    "url": "https://startupi.com.br/inteligencia-artificial-charcot-avanca-na-voa-health-e-expande-adocao-em-rotinas-medicas/",
+    "resumo": "Startupi Inteligência artificial Charcot avança na Voa Health e expande adoção em rotinas médicas Número de profissionais ativos que utilizam o assistente virtual passa de 42,5% em julho para 62% em setembro de 2026, segundo levantamento da empresa especializada.",
+    "fonte": "Startupi",
+    "data": "2026-12-03T08:00:00.000Z",
+    "tags_tema": [
+      "Venture Capital"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "9dfefc8d5390d4e3",
+    "manchete": "OPINIÃO. O homem que salvou o capitalismo",
+    "url": "https://braziljournal.com/opiniao-o-homem-que-salvou-o-capitalismo",
+    "resumo": "Numa noite de outubro de 2008, Hank Paulson, então secretário do Tesouro dos EUA, estava dormindo depois de um longo dia de reuniões, até que recebeu um telefonema de um tal de Warren. Num primeiro momento, ele achou que era o Warren que prestava vários serviços para sua mãe. Mas não, era Warren Buffett, o mais…",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-02T23:11:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "39b8159091407691",
+    "manchete": "Bradesco investe na AmFi, que está criando uma infra para o crédito privado",
+    "url": "https://braziljournal.com/bradesco-investe-na-amfi-que-esta-criando-uma-infra-para-o-credito-privado",
+    "resumo": "A AmFi – que fornece infraestrutura para gestoras de fundos, com foco em FIDCs – atraiu o Bradesco numa rodada que vai bancar sua evolução no mercado de crédito privado, incluindo a entrada em administração fiduciária e custódia. A Série A, cujo valor e valuation não foram revelados, foi liderada pela área de venture…",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-02T20:51:00.000Z",
+    "tags_tema": [
+      "Venture Capital"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "2ed472e19994db8e",
+    "manchete": "Os dois rebaixamentos do Inter",
+    "url": "https://braziljournal.com/os-dois-rebaixamentos-do-inter",
+    "resumo": "O Internacional entra em campo hoje, às 21h30, no Mineirão, com um passivo de mais de R$ 1 bilhão e uma missão: evitar a queda para a Série B. Seria a segunda da história do clube, depois de 2016. Com 41 pontos, precisa vencer o Cruzeiro, o melhor time do segundo turno, e ainda depende de uma combinação de resultados.…",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-02T20:40:00.000Z",
+    "tags_tema": [
+      "Venture Capital"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "489f194d5f128eba",
+    "manchete": "OPINIÃO. De Omaha para o mundo, sem nunca sair de casa",
+    "url": "https://braziljournal.com/opiniao-de-omaha-para-o-mundo-sem-nunca-sair-de-casa",
+    "resumo": "É difícil escrever algo realmente novo sobre Warren Buffett. Poucas pessoas conseguiram reunir, em uma mesma trajetória, tamanha consistência de resultados, profundidade intelectual e capacidade de transmitir conhecimento. Seus ensinamentos atravessam tantas dimensões que reduzi-los à arte de investir seria deixar de…",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-02T19:59:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "84aca16f605e0161",
+    "manchete": "Como transformar uma dor real em inovação de impacto",
+    "url": "https://startupi.com.br/como-transformar-uma-dor-real-em-inovacao-de-impacto/",
+    "resumo": "Startupi Como transformar uma dor real em inovação de impacto Por Diego Lencione, cofundador e CTO da Phelcom Technologies",
+    "fonte": "Startupi",
+    "data": "2026-12-02T17:06:31.000Z",
+    "tags_tema": [
+      "Venture Capital"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
     "id": "7eeea37f620cab12",
     "manchete": "Agrogalaxy: imbróglio deixa dezenas de produtores “parceiros\" sem receber parcelas da RJ",
     "url": "https://agfeed.com.br/negocios/agrogalaxy-imbroglio-deixa-dezenas-de-produtores-parceiros-sem-receber-parcelas-da-rj",
@@ -6347,58 +6978,6 @@
     "importancia": 3
   },
   {
-    "id": "0ca8aba6c1c90abf",
-    "manchete": "Basf põe um número na rota do IPO da divisão agrícola: € 15 bi em potencial de vendas. O que ele indica?",
-    "url": "https://agfeed.com.br/negocios/basf-poe-um-numero-na-rota-do-ipo-da-divisao-agricola-e-15-bi-em-potencial-de-vendas-o-que-ele-indica",
-    "resumo": "Basf projeta € 15 bilhões em vendas potenciais para sua divisão agrícola e avança na preparação do IPO previsto para 2027",
-    "fonte": "AgFeed",
-    "data": "2026-11-24T20:40:51.566Z",
-    "tags_tema": [
-      "IPO/Mercado de Capitais"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "d811f20f24c6cc3a",
-    "manchete": "Sem Ometto, mas com caixa acima do esperado, Raízen vai antecipar pagamentos de R$ 3 bilhões em dívidas Sem Ometto, mas com caixa acima do esperado, Raízen vai antecipar pagamentos de R$ 3 bilhões em dívidas",
-    "url": "https://agfeed.com.br/negocios/sem-ometto-mas-com-caixa-acima-do-esperado-raizen-vai-antecipar-pagamentos-de-r-3-bilhoes-em-dividas",
-    "resumo": "Em meio à maior recuperação extrajudicial da história no Brasil, a Raízen vai antecipar o pagamento de R$ 3 bilhões em dívidas financeiras.",
-    "fonte": "AgFeed",
-    "data": "2026-11-24T20:40:51.566Z",
-    "tags_tema": [
-      "RJ/EJ"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "3b1349b71a41d148",
-    "manchete": "Fundecitrus prepara “domo digital” como estratégia na guerra bilionária contra o greening Fundecitrus prepara “domo digital” como estratégia na guerra bilionária contra o greening",
-    "url": "https://agfeed.com.br/agtech/fundecitrus-prepara-domo-digital-como-estrategia-na-guerra-bilionaria-contra-o-greening",
-    "resumo": "Na guerra contra o greening, a citricultura brasileira prepara uma espécie de “domo digital” para elevar a proteção de seus pomares.",
-    "fonte": "AgFeed",
-    "data": "2026-11-24T20:40:51.566Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "c3b0248a81c392a0",
-    "manchete": "Italiana SICIT, de bioinsumos, abre fábrica no México - de olho no Brasil Italiana SICIT, de bioinsumos, abre fábrica no México - de olho no Brasil",
-    "url": "https://agfeed.com.br/negocios/italiana-sicit-de-bioinsumos-abre-fabrica-no-mexico-de-olho-no-brasil",
-    "resumo": "SICIT Group é fabricante de aminoácidos e peptídeos, com clientes como Bayer e Syngenta. Após nova fábrica no México, há planos para o Brasil",
-    "fonte": "AgFeed",
-    "data": "2026-11-24T20:40:51.566Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
     "id": "5d4145f96b630285",
     "manchete": "De volta ao jogo: a nova aposta de Felipe Miranda já captou R$ 400 milhões em pouco mais de um mês",
     "url": "https://neofeed.com.br/wealth-management/de-volta-ao-jogo-a-nova-aposta-de-felipe-miranda-ja-captou-r-400-milhoes-em-pouco-mais-de-um-mes/",
@@ -6897,70 +7476,6 @@
     "data": "2026-11-24T08:00:00.000Z",
     "tags_tema": [
       "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "8009540f8f798264",
-    "manchete": "Receita da Jalles cai 48%, mas analistas leem como opção comercial e o mercado aplaude",
-    "url": "https://agfeed.com.br/negocios/receita-da-jalles-cai-48-mas-analistas-leem-como-opcao-comercial-e-o-mercado-aplaude",
-    "resumo": "Jalles Machado tem queda de 48% na receita, mas aposta em estoques de etanol e açúcar para vender na entressafra e elevar margens",
-    "fonte": "AgFeed",
-    "data": "2026-11-24T05:17:23.428Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "9e3c2718024b8f90",
-    "manchete": "EXCLUSIVO: Gigante chinesa dos suínos, que produz mais que todo o Brasil, busca parceria no País",
-    "url": "https://agfeed.com.br/negocios/exclusivo-gigante-chinesa-dos-suinos-que-produz-mais-que-todo-o-brasil-busca-parceria-no-pais",
-    "resumo": "A chinesa Muyuan, maior produtora de suínos do mundo, busca parceiros para levar suas tecnologias a granjas brasileiras",
-    "fonte": "AgFeed",
-    "data": "2026-11-24T05:17:23.428Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "e1e945b107b10c5b",
-    "manchete": "TMSA compra 11,6% de participação na Kepler Weber, mas diz que não quer o controle",
-    "url": "https://agfeed.com.br/negocios/tmsa-compra-116-de-participacao-na-kepler-weber-mas-diz-que-nao-quer-o-controle",
-    "resumo": "TMSA compra 11,64% da Kepler Weber e amplia participação na fabricante de silos, mas nega intenção de assumir o controle",
-    "fonte": "AgFeed",
-    "data": "2026-11-24T05:17:23.427Z",
-    "tags_tema": [
-      "Private Equity"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "8eb458388b40e1e5",
-    "manchete": "A bioparceria de Scheffer e Mosaic",
-    "url": "https://agfeed.com.br/videos/agfeed-cnn-money/a-bioparceria-de-scheffer-e-mosaic",
-    "resumo": "Empresas firmaram acordo para acelerar pesquisas e desenvolver soluções em bionutrição, de olho em um mercado de R$ 3 bilhões",
-    "fonte": "AgFeed",
-    "data": "2026-11-24T05:17:23.424Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "2e13f48567cdd03e",
-    "manchete": "Petrobras compra participação da Neomille por R$ 2,8 bi e põe os pés no etanol de milho",
-    "url": "https://agfeed.com.br/negocios/petrobras-compra-participacao-da-neomille-por-r-28-bi-e-poe-os-pes-no-etanol-de-milho",
-    "resumo": "Petrobras investe R$ 2,8 bilhões na Neomille, entra no etanol de milho e amplia sua aposta em biocombustíveis",
-    "fonte": "AgFeed",
-    "data": "2026-11-24T05:17:23.421Z",
-    "tags_tema": [
-      "Private Equity"
     ],
     "tags_empresa": [],
     "relevante": true,
@@ -9614,528 +10129,6 @@
     "resumo": "TRF-1 autorizou retomada de contrato de telefonia estimado inicialmente em R$ 6 milhões",
     "fonte": "InfoMoney",
     "data": "2026-11-19T18:28:38.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "66190b45bc457a97",
-    "manchete": "Condições de crédito ficaram mais restritivas no 3º trimestre, diz pesquisa do BC",
-    "url": "https://www.infomoney.com.br/economia/condicoes-de-credito-ficaram-mais-restritivas-no-3o-trimestre-diz-pesquisa-do-bc/",
-    "resumo": "No crédito destinado ao consumo da pessoa física (PF), de modo geral, as condições de oferta tornaram-se mais restritivas, com destaque para os fatores relacionados à inadimplência e ao custo/disponibilidade de funding",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T18:25:46.000Z",
-    "tags_tema": [
-      "Economia Real",
-      "Fundraising"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "dbfeb84fb52c7906",
-    "manchete": "Mercadante: 'Não vou ser ministro da Fazenda e não irei para o Planejamento'",
-    "url": "https://www.infomoney.com.br/politica/mercadante-nao-vou-ser-ministro-da-fazenda-e-nao-irei-para-o-planejamento/",
-    "resumo": "Nome do presidente do BNDES vem sendo cogitado com a proximidade da próxima reforma ministerial de Lula",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T18:25:25.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "aa649f5c0832ff01",
-    "manchete": "Caso Master: Fachin determina que concierge de Vorcaro mostre despesas de banqueiro",
-    "url": "https://www.infomoney.com.br/politica/caso-master-fachin-determina-que-concierge-de-vorcaro-mostre-despesas-de-banqueiro/",
-    "resumo": "Em outro despacho assinado nesta quinta-feira, presidente do STF manteve a prisão preventiva de Felipe Vorcaro, primo e suposto operador do ex-dono do Banco Master",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T18:24:10.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "e34e942cf3663387",
-    "manchete": "Juros disparam e Tesouro Direto suspende negociação de prefixados e IPCA+",
-    "url": "https://www.infomoney.com.br/onde-investir/juros-disparam-e-tesouro-direto-suspende-negociacao-de-prefixados-e-ipca/",
-    "resumo": "Antes da pausa, Prefixado 2029 voltou a superar 15% após fala de Lula",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T18:19:59.000Z",
-    "tags_tema": [
-      "Economia Real"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "613a6255ee44b89b",
-    "manchete": "PT recua e retira projeto que poderia taxar lucros de MEIs em até 25%",
-    "url": "https://www.infomoney.com.br/politica/pt-recua-e-retira-projeto-que-poderia-taxar-lucros-de-meis-em-ate-25/",
-    "resumo": "Proposta previa cobrança de Imposto de Renda sobre lucros e dividendos acima de R$ 5 mil mensais; bancada fará novos estudos sobre a tributação",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T18:16:36.000Z",
-    "tags_tema": [
-      "Economia Real"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "d90c8cde439b3091",
-    "manchete": "Criminalidade custa R$ 440 bilhões ao Brasil e consome 3,5% do PIB, diz estudo",
-    "url": "https://www.infomoney.com.br/brasil/criminalidade-custa-r-440-bilhoes-ao-brasil-e-consome-35-do-pib-diz-estudo/",
-    "resumo": "Levantamento aponta perdas de R$ 10 trilhões em três décadas e mostra que peso da violência chega a 9% do PIB em alguns estados",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T18:11:09.000Z",
-    "tags_tema": [
-      "Economia Real"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "f30cda89557f075c",
-    "manchete": "Lula exonera Wellington Dias do Ministério de Desenvolvimento Social a pedido",
-    "url": "https://www.infomoney.com.br/politica/lula-exonera-wellington-dias-do-ministerio-de-desenvolvimento-social-a-pedido/",
-    "resumo": "Exoneração foi solicitada pelo próprio ministro, que retornará ao seu mandato de senador",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T18:06:03.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "8635922ace2a1fc4",
-    "manchete": "Etanol de milho impulsiona confinamento e pode dobrar oferta de DDG em cinco anos",
-    "url": "https://www.moneytimes.com.br/etanol-de-milho-impulsiona-confinamento-e-pode-dobrar-oferta-de-ddg-em-cinco-anos-pads/",
-    "resumo": "As usinas de etanol de milho em franca expansão no Brasil estão produzindo quantidades recordes de ingredientes para ração animal como parte de seu processo produtivo, ajudando a impulsionar um aumento no número de bovinos em confinamento no maior produtor mundial de carne bovina e anunciando uma expansão ainda mais…",
-    "fonte": "Money Times",
-    "data": "2026-11-19T18:01:41.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "b774750d76b6e4d7",
-    "manchete": "Caso Astrid Fontenelle e separação total de bens: “o que é meu é meu” vale quando?",
-    "url": "https://www.infomoney.com.br/minhas-financas/separacao-total-de-bens/",
-    "resumo": "Ao falar sobre seu casamento, Astrid Fontenelle expôs uma questão com implicações jurídicas distintas no divórcio e na herança",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T18:00:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "b7e6b6588c09bb12",
-    "manchete": "BNDES reduz exposição à Petrobras (PETR4) para 20% do patrimônio líquido do banco",
-    "url": "https://www.moneytimes.com.br/bndes-reduz-exposicao-a-petrobras-petr4-para-20-do-patrimonio-liquido-do-banco-pads/",
-    "resumo": "A venda de parte das ações da Petrobras pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) desde maio de 2026 reduziu a exposição da instituição na petroleira para 20% de seu Patrimônio Líquido (PL), enquadrando a carteira no teto regulatório de 25% exigido pelo Banco Central, destacou nesta…",
-    "fonte": "Money Times",
-    "data": "2026-11-19T17:30:52.000Z",
-    "tags_tema": [
-      "Regulação"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "c3b71a6672366226",
-    "manchete": "Bolsas da Europa fecham em queda com pressão geopolítica",
-    "url": "https://www.moneytimes.com.br/bolsas-da-europa-caem-com-alta-do-dolar-e-de-olho-no-fed-davs-2/",
-    "resumo": "As bolsas da Europa fecharam o pregão desta quinta-feira (19) no vermelho, na esteira da piora de humor em Nova York e pressionadas pelos riscos geopolíticos. Os mercados voltaram a colocar na conta a possibilidade de novos ataques dos EUA contra o Irã — o que sustenta os preços do petróleo — e da escalada [&#8230;]",
-    "fonte": "Money Times",
-    "data": "2026-11-19T17:30:34.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "1ab7565149032767",
-    "manchete": "Apesar da estreia das ações da Anthropic acima do preço do IPO, Nasdaq cai",
-    "url": "https://www.moneytimes.com.br/apesar-da-estreia-das-acoes-da-anthropic-acima-do-preco-do-ipo-nasdaq-cai-mlem/",
-    "resumo": "O Nasdaq passou a cair em um pregão volátil nesta quinta-feira (19), quando a Anthropic atingiu US$ 2 trilhões em valor de mercado com suas ações disparando na estreia na bolsa norte-americana, o que lançou uma sombra sobre o apetite dos investidores por ações ligadas à inteligência artificial. As ações da companhia…",
-    "fonte": "Money Times",
-    "data": "2026-11-19T17:17:38.000Z",
-    "tags_tema": [
-      "IPO/Mercado de Capitais"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "df1363fb101a06ad",
-    "manchete": "Anthropic estreia na Nasdaq; ações da companhia disparam 21%",
-    "url": "https://www.moneytimes.com.br/anthropic-estreia-na-nasdaq-acoes-da-companhia-disparam-30/",
-    "resumo": "A tão aguardada oferta pública inicial (IPO, em inglês) da Anthropic, criadora do Claude, oficialmente aconteceu nesta quinta-feira (19). Sob o código ANT na Nasdaq e pelo BDR ANTH34 na B3, a oferta da companhia foi precificada em US$ 83 por ação. Com a abertura do mercado norte-americano, as ações ANT apresentam alta…",
-    "fonte": "Money Times",
-    "data": "2026-11-19T17:03:14.000Z",
-    "tags_tema": [
-      "IPO/Mercado de Capitais"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "8ee1d27bc9a36470",
-    "manchete": "GTA 6 custa mais caro em Israel do que no Brasil; veja onde o jogo é mais barato",
-    "url": "https://www.moneytimes.com.br/gta-6-custa-mais-caro-em-israel-do-que-no-brasil-veja-onde-o-jogo-e-mais-barato-sama/",
-    "resumo": "Veja quanto custa o GTA 6 pelo mundo",
-    "fonte": "Money Times",
-    "data": "2026-11-19T16:40:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "1fb566a2125f73bf",
-    "manchete": "Dólar nas alturas: Banco Central intervém em leilão de US$ 1 bilhão",
-    "url": "https://www.moneytimes.com.br/dolar-nas-alturas-banco-central-intervem-em-leilao-de-us-1-bilhao/",
-    "resumo": "O Banco Central vendeu US$ 1 bilhão em leilão à vista realizado no início da tarde desta quinta-feira, conforme comunicado publicado pela autarquia. A taxa de corte do leilão foi de 5,860000 e foram aceitas cinco propostas. As propostas do leilão, convocado durante momento de pressão no mercado de câmbio, foram…",
-    "fonte": "Money Times",
-    "data": "2026-11-19T16:04:46.000Z",
-    "tags_tema": [
-      "Regulação"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "af29db4af2738cdc",
-    "manchete": "Alfama Foods acelera internacionalização com construção de fábrica em Portugal",
-    "url": "https://www.moneytimes.com.br/alfama-foods-acelera-internacionalizacao-com-construcao-de-fabrica-em-portugal-pads/",
-    "resumo": "A Alfama Foods investirá 13,57 milhões de euros (aproximadamente R$ 87,3 milhões) na implantação de sua primeira fábrica fora do Brasil, em Portugal. O projeto recebeu incentivo não reembolsável de 6,06 milhões de euros (R$ 39 milhões) do Fundo Europeu de Desenvolvimento Regional (Feder), aprovado no âmbito do…",
-    "fonte": "Money Times",
-    "data": "2026-11-19T15:58:41.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "a850dbdba88675c9",
-    "manchete": "Rumo aos R$ 6? Dólar rompe os R$ 5,90 hoje; entenda o que impulsiona a moeda",
-    "url": "https://www.moneytimes.com.br/rumo-aos-r-6-dolar-rompe-os-r-590-hoje-entenda-o-que-impulsiona-a-moeda-davs/",
-    "resumo": "A valorização do dólar frente ao real ganhou fôlego nesta semana, com a divisa já registrando alta de mais de 3%",
-    "fonte": "Money Times",
-    "data": "2026-11-19T15:57:24.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "2457f1fe94b34a4e",
-    "manchete": "Tesouro Direto hoje: prefixado 2029 volta a pagar mais de 15% ao ano com pressão fiscal e juros dos EUA",
-    "url": "https://www.moneytimes.com.br/tesouro-direto-hoje-prefixado-2029-volta-a-pagar-mais-de-15-ao-ano-com-pressao-fiscal-e-juros-dos-eua-mlim/",
-    "resumo": "As taxas dos papéis do Tesouro Direto apresentavam alta generalizada nesta quinta-feira (19). O Tesouro Prefixado 2029 voltou a oferecer rendimento acima de 15% ao ano, em mais um capítulo da escalada dos juros no mercado brasileiro. Na abertura dos negócios nesta véspera de feriado, o título pagava 15,07% ao ano,…",
-    "fonte": "Money Times",
-    "data": "2026-11-19T15:40:27.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "b604dcf0afff7864",
-    "manchete": "A COP da eletrificação",
-    "url": "https://braziljournal.com/a-cop-da-eletrificacao",
-    "resumo": "ANTÁLIA, Turquia — A COP31 está tentando emplacar uma marca própria: a eletrificação. Diante da dificuldade de se construir consenso sobre como acelerar a redução dos combustíveis fósseis, a presidência da conferência aposta em uma agenda que aparentemente encontra menos resistência e reúne interesses econômicos,…",
-    "fonte": "Brazil Journal",
-    "data": "2026-11-19T14:44:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "bc371fc2e4d5f83c",
-    "manchete": "Cybersecurity ou morte",
-    "url": "https://braziljournal.com/cybersecurity-ou-morte",
-    "resumo": "Os preocupantes apagões tecnológicos dos últimos dias, que afetaram desde a Microsoft até a National Security Agency dos EUA (NSA), reforçaram a tese de que o mundo nunca precisou tanto de cybersecurity como agora – mas não é de hoje que as ações do setor estão subindo. Os papéis de Palo Alto Networks, Crowdstrike e…",
-    "fonte": "Brazil Journal",
-    "data": "2026-11-19T14:05:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "ee8249762abce6bd",
-    "manchete": "Empreendedorismo feminino: precisamos falar menos de coragem e mais de resultados",
-    "url": "https://startupi.com.br/empreendedorismo-feminino-precisamos-falar-menos-de-coragem-e-mais-de-resultados/",
-    "resumo": "Startupi Empreendedorismo feminino: precisamos falar menos de coragem e mais de resultados Mais do que celebrar histórias de superação, é preciso discutir o que falta para transformar iniciativas empreendedoras em empresas competitivas e sustentáveis",
-    "fonte": "Startupi",
-    "data": "2026-11-19T08:05:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "a648c1744476d264",
-    "manchete": "Sexto volume da coletânea \"Empreendedoras de Impacto\" reúne dez trajetórias femininas de transição e negócios",
-    "url": "https://startupi.com.br/livro-empreendedoras-de-impacto-volume-6-trajetorias-femininas/",
-    "resumo": "Startupi Sexto volume da coletânea \"Empreendedoras de Impacto\" reúne dez trajetórias femininas de transição e negócios Obra organizada por Caroline Diaz e publicada pelo selo DISRUPTalks traz relatos de profissionais das áreas de comunicação, direito, artes e gestão, com sessão de autógrafos em São Paulo",
-    "fonte": "Startupi",
-    "data": "2026-11-19T08:04:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "6b43c9c9187b76bc",
-    "manchete": "O desafio do protagonismo feminino nas fintechs",
-    "url": "https://startupi.com.br/o-desafio-do-protagonismo-feminino-nas-fintechs/",
-    "resumo": "Startupi O desafio do protagonismo feminino nas fintechs Por Daniela Froener, COO Silva Lopes Advogados",
-    "fonte": "Startupi",
-    "data": "2026-11-19T08:04:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "3294bcdc1b7e709f",
-    "manchete": "Empreendedoras brasileiras convertem experiência de expatriação em consultoria de relocação em Lisboa",
-    "url": "https://startupi.com.br/empreendedorismo-feminino-portugal-consultoria-relocacao/",
-    "resumo": "Startupi Empreendedoras brasileiras convertem experiência de expatriação em consultoria de relocação em Lisboa Fundada pelas cariocas Mariana Padilha e Camila Borgerth, a SIMPLY351 adota modelo de atendimento restrito para apoiar famílias na mudança entre Brasil e Portugal, refletindo a maioria feminina entre…",
-    "fonte": "Startupi",
-    "data": "2026-11-19T08:00:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "2afafbff85a99115",
-    "manchete": "Lince Ventures aporta em startups de inteligência artificial e turismo corporativo",
-    "url": "https://startupi.com.br/lince-ventures-investe-startups-ia-viagens-corporativas/",
-    "resumo": "Startupi Lince Ventures aporta em startups de inteligência artificial e turismo corporativo Com participação societária e suporte operacional, veículo de corporate venture do Grupo Lince aposta na RustyRAG e na RHTrip para escalar operações B2B no país",
-    "fonte": "Startupi",
-    "data": "2026-11-19T08:00:00.000Z",
-    "tags_tema": [
-      "Private Equity",
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "f49c2e5fe8d55f59",
-    "manchete": "doc9 lança iuria.doc9 para automatizar operações jurídicas e incorporar governança ao uso de IA",
-    "url": "https://startupi.com.br/doc9-lanca-iuria-doc9-automatizar-operacoes-juridicas-com-governanca/",
-    "resumo": "Startupi doc9 lança iuria.doc9 para automatizar operações jurídicas e incorporar governança ao uso de IA Plataforma integra pesquisa, produção de peças, análise processual e gestão documental; solução busca reduzir tarefas repetitivas e ampliar ganhos de produtividade com segurança",
-    "fonte": "Startupi",
-    "data": "2026-11-19T08:00:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "6ac3a48b7998bd26",
-    "manchete": "Governo injeta R$ 67 milhões para encurtar o caminho da inovação em saúde",
-    "url": "https://startupi.com.br/inovacao-saude-brasil-acelera-sus/",
-    "resumo": "Startupi Governo injeta R$ 67 milhões para encurtar o caminho da inovação em saúde Programa Acelera SUS seleciona quatro projetos de fronteira — de biossensor para câncer de boca a terapias contra Alzheimer — e sinaliza ao mercado que o atalho entre ciência nacional e receita está oficialmente aberto",
-    "fonte": "Startupi",
-    "data": "2026-11-19T08:00:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "5cf92264566b4d01",
-    "manchete": "Especial Web Summit Lisboa: O futuro já começou. Mas muitas empresas continuam olhando para o lugar errado",
-    "url": "https://startupi.com.br/o-futuro-ja-comecou-mas-muitas-empresas-continuam-olhando-para-o-lugar-errado/",
-    "resumo": "Startupi Especial Web Summit Lisboa: O futuro já começou. Mas muitas empresas continuam olhando para o lugar errado Por João Kepler, escritor, empresário e investidor da Nova Economia, direto do Web Summit 2026",
-    "fonte": "Startupi",
-    "data": "2026-11-19T08:00:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "59d4ef8046af8441",
-    "manchete": "Web Summit Lisboa 2026: a IA que vale a pena é a que parece humana",
-    "url": "https://startupi.com.br/web-summit-lisboa-2026-a-ia-que-vale-a-pena-e-a-que-parece-humana/",
-    "resumo": "Startupi Web Summit Lisboa 2026: a IA que vale a pena é a que parece humana Por Laila Martins, co-fundadora e sócia da Saber em Rede, edtech especializada em soluções para captação de alunos e fortalecimento das estratégias comerciais de instituições de ensino superior.",
-    "fonte": "Startupi",
-    "data": "2026-11-19T08:00:00.000Z",
-    "tags_tema": [
-      "Venture Capital",
-      "Fundraising"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "e51fa5d55adbdf3b",
-    "manchete": "A oportunidade da longevidade",
-    "url": "https://startupi.com.br/a-oportunidade-da-longevidade/",
-    "resumo": "Startupi A oportunidade da longevidade Por Lasse Koivisto, Empreendedor e especialista em Longevidade",
-    "fonte": "Startupi",
-    "data": "2026-11-19T08:00:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "dc66e4ef275edde4",
-    "manchete": "IA da Decolar já vende mais do que 400 lojas físicas do grupo juntas",
-    "url": "https://neofeed.com.br/zdr-by-neofeed/ia-da-decolar-ja-vende-mais-do-que-400-lojas-fisicas-do-grupo-juntas/",
-    "resumo": "Na Decolar, a assistente de IA Sofia já responde por mais de 8% das vendas da Decolar e supera as 400 lojas físicas do grupo na América Latina juntas",
-    "fonte": "NeoFeed",
-    "data": "2026-11-19T02:30:42.504Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "a0e0d7ee2b179924",
-    "manchete": "COO global do Inter defende perfil técnico na Fazenda para recuperar confiança do mercado",
-    "url": "https://neofeed.com.br/zdr-by-neofeed/coo-global-do-inter-defende-perfil-tecnico-na-fazenda-para-recuperar-confianca-do-mercado/",
-    "resumo": "COO global do Inter, Alexandre Riccio defende perfil técnico no Ministério da Fazenda para melhorar a confiança do mercado e reduzir os juros",
-    "fonte": "NeoFeed",
-    "data": "2026-11-19T02:30:42.504Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "33bff8f8b11db3f8",
-    "manchete": "Anthropic faz maior IPO da história e transforma seus sete fundadores em multibilionários",
-    "url": "https://neofeed.com.br/negocios/anthropic-faz-maior-ipo-da-historia-e-transforma-seus-sete-fundadores-em-multibilionarios/",
-    "resumo": "IPO da Anthropic, a desenvolvedora do Claude, levantou US$ 68 bilhões, além de uma colocação privada de US$ 26 bilhões",
-    "fonte": "NeoFeed",
-    "data": "2026-11-19T02:30:42.503Z",
-    "tags_tema": [
-      "Fundraising",
-      "IPO/Mercado de Capitais"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "eb5234c0839e6497",
-    "manchete": "Governo aprova quase sem arranhões pacote fiscal no Senado. A briga, agora, é na Câmara",
-    "url": "https://neofeed.com.br/poder/governo-aprova-quase-sem-arranhoes-pacote-fiscal-no-senado-a-briga-agora-e-na-camara/",
-    "resumo": "Vitória no Senado preserva trava a créditos tributários e corte de incentivos, medidas que enfrentarão forte resistência de entidades empresariais na próxima etapa do Congresso",
-    "fonte": "NeoFeed",
-    "data": "2026-11-19T02:30:42.503Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "2b8ea80d0d90ce2d",
-    "manchete": "Justiça proíbe Keeta de seguir com “compra intermediada” da Pizza Hut",
-    "url": "https://neofeed.com.br/negocios/justica-proibe-keeta-de-seguir-com-compra-intermediada-da-pizza-hut/",
-    "resumo": "Decisão proíbe a plataforma, controlada pela chinesa Meituan, de vender produtos da rede de pizzarias sem autorização. Para juiz, medida é ilegal e induz cliente a erro. Keeta afirma que \"opera em conformidade com a lei\"",
-    "fonte": "NeoFeed",
-    "data": "2026-11-19T02:30:42.503Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "4fd6570a633e9845",
-    "manchete": "Dia de Sorte: confira o resultado do concurso 1351 sorteado nesta quarta (18)",
-    "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1351-sorteado-nesta-quarta-18/",
-    "resumo": "O prêmio estimado para este concurso era de R$ 1,5 milhão",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T00:30:30.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "7e6869e38cb7970d",
-    "manchete": "Lotomania: confira o resultado do concurso 3001 sorteado nesta quarta-feira (18)",
-    "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3001-sorteado-nesta-quarta-feira-18/",
-    "resumo": "Veja as 20 dezenas sorteadas no concurso 3001 da Lotomania e confira o valor estimado do prêmio",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T00:26:10.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "f0f7ce0f7b4ae6cd",
-    "manchete": "Saúde: Planos de saúde ficam mistos e hospitais têm bons resultados no 3º tri",
-    "url": "https://www.infomoney.com.br/mercados/saude-planos-de-saude-ficam-mistos-e-hospitais-tem-bons-resultados-no-3o-tri/",
-    "resumo": "Para as farmácias e farmacêuticas, a demanda pelos GLP-1 seguem sustentando visão positiva",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T00:09:29.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "59b4d811beee1bee",
-    "manchete": "Quina hoje, concurso 7171: confira o resultado sorteado nesta quarta (18)",
-    "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7171-confira-o-resultado-sorteado-nesta-quarta-18/",
-    "resumo": "O prêmio deste concurso era estimado em mais de R$ 503 mil",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T00:08:10.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "113acd233944f926",
-    "manchete": "Lotofácil hoje, concurso 3833: confira o resultado sorteado nesta quarta (18)",
-    "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3833-confira-o-resultado-sorteado-nesta-quarta-18/",
-    "resumo": "O prêmio estimado para este concurso era de R$ 5 milhões",
-    "fonte": "InfoMoney",
-    "data": "2026-11-19T00:06:10.000Z",
     "tags_tema": [],
     "tags_empresa": [],
     "relevante": true,
