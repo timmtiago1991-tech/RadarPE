@@ -1,5 +1,585 @@
 [
   {
+    "id": "44ec3e7eef1219f8",
+    "manchete": "Entidades defendem renovação do E32, enquanto Santander aponta sobreoferta no etanol",
+    "url": "https://agfeed.com.br/negocios/entidades-defendem-renovacao-do-e32-enquanto-santander-aponta-sobreoferta-no-etanol",
+    "resumo": "Os boom das usinas de etanol deve pressionar os preços do combustível em 2027 e gerar um excedente anual de 4 bilhões de litros em 2028/2029",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T21:57:29.371Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "b0f32877f9092b6e",
+    "manchete": "Abiove: Brasil está pronto para EUDR, mas UE terá de pagar custo adicional Nova regulamentação exige rastreabilidade e segregação da soja em toda a cadeia logística; presidente da Abiove, André Nassar, afirma que setor brasileiro está preparado, mas alerta que custos adicionais precisarão ser repassados aos compradores europeus",
+    "url": "https://www.cnnbrasil.com.br/agro/abiove-brasil-esta-pronto-para-eudr-mas-ue-tera-de-pagar-custo-adicional/",
+    "resumo": "Nova regulamentação exige rastreabilidade e segregação da soja em toda a cadeia logística; presidente da Abiove, André Nassar, afirma que setor brasileiro está preparado, mas alerta que custos adicionais precisarão ser repassados aos compradores europeus",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T21:57:29.370Z",
+    "tags_tema": [
+      "Regulação"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "0f5c464b6164b51f",
+    "manchete": "Agro reage à pacote fiscal: “inoportuno” e prejudicial ao crédito no campo Setor questiona taxação de LCAs e cobrança de IR mínimo de 10% para grandes produtores rurais, com renda anual acima de R$ 600 mil",
+    "url": "https://www.cnnbrasil.com.br/agro/agro-reage-a-pacote-fiscal-inoportuno-e-prejudicial-ao-credito-no-campo/",
+    "resumo": "Setor questiona taxação de LCAs e cobrança de IR mínimo de 10% para grandes produtores rurais, com renda anual acima de R$ 600 mil",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T21:57:29.369Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "15abb519a98e7b16",
+    "manchete": "AgLíderes: Ourofino Saúde Animal tem plano para dobrar de tamanho (de novo) em 5 anos, segundo o CEO",
+    "url": "https://agfeed.com.br/videos/aglideres/aglideres-ourofino-saude-animal-tem-plano-para-dobrar-de-tamanho-de-novo-em-5-anos-segundo-o-ceo",
+    "resumo": "Kleber Gomes, que lidera a Ourofino Saúde Animal, diz não temer as barreiras aos antimicrobianos e projeta crescimento acelerado",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T21:57:29.367Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "b06712c631fbdca8",
+    "manchete": "A arrancada da \"brasiguaia\" Tecnomyl",
+    "url": "https://agfeed.com.br/videos/agfeed-cnn-money/a-arrancada-da-brasiguaia-tecnomyl",
+    "resumo": "Companhia prevê R$ 5 bilhões de receita no Brasil e quer estar entre as cinco maiores empresas de defensivos agrícolas pós-patente até 2030",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T21:57:29.367Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "d5ce162d86a3c3a3",
+    "manchete": "O adeus da Nutrien ao varejo de insumos no Brasil: últimas lojas podem fechar nesta quarta",
+    "url": "https://agfeed.com.br/negocios/o-adeus-da-nutrien-ao-varejo-de-insumos-no-brasil-ultimas-lojas-podem-fechar-nesta-quarta",
+    "resumo": "Nutrien deve fechar as últimas lojas da Casa do Adubo e Agroessence, encerrando sua operação de varejo de insumos agrícolas no Brasil",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T21:57:29.366Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "3c1c54c7b868db7d",
+    "manchete": "Com caixa cheio e sem \"novidades\" no mercado de crédito, Éxes decide recomprar cotas do próprio Fiagro Com caixa cheio e sem \"novidades\" no mercado de crédito, Éxes decide recomprar cotas do próprio Fiagro",
+    "url": "https://agfeed.com.br/financas/com-caixa-cheio-e-sem-novidades-no-mercado-de-credito-exes-decide-recomprar-cotas-do-proprio-fiagro",
+    "resumo": "Com R$ 60 milhões em caixa e papéis negociados com desconto de quase 30% em relação ao valor patrimonial, gestora aprova programa de recompra do AGRX11",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T21:57:29.366Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "4cab26183f1ae2e0",
+    "manchete": "Um déjà vu no BB: 20 anos depois, Rossano Maranhão deve voltar ao banco com outra crise rural Um déjà vu no BB: 20 anos depois, Rossano Maranhão deve voltar ao banco com outra crise rural",
+    "url": "https://agfeed.com.br/financas/um-deja-vu-no-bb-20-anos-depois-rossano-maranhao-deve-voltar-ao-banco-com-outra-crise-rural",
+    "resumo": "Rossano Maranhão volta ao Banco do Brasil em meio à crise do crédito rural, que já enfrentou durante sua gestão entre 2004 e 2006",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T21:57:29.366Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "39909493f6a4c9a3",
+    "manchete": "Na conexão Paraguai-Brasil, Tecnomyl ganha terreno e prevê R$ 5 bi de receita no País Na conexão Paraguai-Brasil, Tecnomyl ganha terreno e prevê R$ 5 bi de receita no País",
+    "url": "https://agfeed.com.br/negocios/na-conexao-paraguai-brasil-tecnomyl-ganha-terreno-e-preve-r-5-bi-de-receita-no-pais",
+    "resumo": "Companhia de defensivos pós-patente, a Tecnomyl, vem ganhando market share no Brasil e mostra apetite para ficar entre as cinco maiores",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T21:57:29.366Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "de328f386a1e5cf4",
+    "manchete": "ARTIGO - A volta da Petrobras ao etanol ARTIGO - A volta da Petrobras ao etanol",
+    "url": "https://agfeed.com.br/campo-das-ideias/artigo-a-volta-da-petrobras-ao-etanol",
+    "resumo": "Estatal usa a mesma lógica defensiva que as grandes petroleiras seguiram nos biocombustíveis, agora com um desenho de negócio melhor",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T21:57:29.366Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "febfe4e2f85a8c49",
+    "manchete": "Na IA, a maré não leva mais todo mundo para cima, dizem BlackRock e J.P. Morgan",
+    "url": "https://neofeed.com.br/negocios/na-ia-a-mare-nao-leva-mais-todo-mundo-para-cima-dizem-blackrock-e-j-p-morgan/",
+    "resumo": "Depois valorização generalizada no setor, gestores veem maior apetite por companhias capazes de transformar a tecnologia em resultados; alta concentração em IA também coloca em xeque a diversificação tradicional",
+    "fonte": "NeoFeed",
+    "data": "2026-12-08T21:57:25.242Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "b4577f732e6e7af8",
+    "manchete": "Energisa cria a Geon e quer repetir no gás e no biometano o que fez na energia elétrica",
+    "url": "https://neofeed.com.br/negocios/energisa-cria-a-geon-e-quer-repetir-no-gas-e-no-biometano-o-que-fez-na-energia-eletrica/",
+    "resumo": "Sob a marca Geon, grupo Energisa reúne suas distribuidoras de gás natural e usinas de biometano e aposta que a operação cresça mais rápido que os demais negócios regulados",
+    "fonte": "NeoFeed",
+    "data": "2026-12-08T21:57:25.242Z",
+    "tags_tema": [
+      "Regulação"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "d8796ca1bf228f35",
+    "manchete": "A conta de US$ 438 bilhões que ameaça a rentabilidade das companhias aéreas",
+    "url": "https://neofeed.com.br/negocios/a-conta-de-us-438-bilhoes-que-ameaca-a-rentabilidade-das-companhias-aereas/",
+    "resumo": "Na aviação, gastos com combustíveis devem reduzir em 70% lucros do setor em dois anos. No Brasil, Reforma Tributária é fonte adicional de preocupação",
+    "fonte": "NeoFeed",
+    "data": "2026-12-08T21:57:25.242Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "91571d8a565118a3",
+    "manchete": "Imposto sobre herança: a janela de milhões de dólares que está mobilizando as grandes fortunas brasileiras",
+    "url": "https://neofeed.com.br/wealth-management/imposto-sobre-heranca-a-janela-de-milhoes-de-dolares-que-esta-mobilizando-as-grandes-fortunas-brasileiras/",
+    "resumo": "Enquanto o Rio de Janeiro avança para tributar doações de patrimônio no exterior, decisões judiciais em São Paulo e lacunas na legislação de outros estados levam famílias de alta renda a rever seus planos sucessórios.",
+    "fonte": "NeoFeed",
+    "data": "2026-12-08T21:57:25.242Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "5c50e301ba8a6f0b",
+    "manchete": "Presidente da Microsoft \"engrossa o coro\" de Bill Gates em pedido de regulação da inteligência artificial",
+    "url": "https://neofeed.com.br/inovacao/presidente-da-microsoft-engrossa-o-coro-de-bill-gates-em-pedido-de-regulacao-da-inteligencia-artificial/",
+    "resumo": "Brad Smith, presidente da Microsoft, diz que a corrida tecnológica é disputada “sem regras” e pede leis ao Congresso americano em 2027",
+    "fonte": "NeoFeed",
+    "data": "2026-12-08T21:57:25.242Z",
+    "tags_tema": [
+      "Regulação"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "6ca96fe0c0ca58fd",
+    "manchete": "Rota do Pequi atrai três interessados para disputar leilão de R$ 7,85 bilhões",
+    "url": "https://neofeed.com.br/economia/rota-do-pequi-atrai-tres-interessados-para-disputar-leilao-de-r-785-bilhoes/",
+    "resumo": "Marcado para sexta-feira, 11 de dezembro, o leilão da Rota do Pequi vai transferir o controle da Concebra, e a Triunfo está impedida de participar da disputa",
+    "fonte": "NeoFeed",
+    "data": "2026-12-08T21:57:25.241Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "51f3d6b2e608d3e7",
+    "manchete": "\"O ajuste fiscal precisa ser permanente, consistente e estrutural\", diz economista-chefe do Citi",
+    "url": "https://neofeed.com.br/economia/o-ajuste-fiscal-precisa-ser-permanente-consistente-e-estrutural-diz-economista-chefe-do-citi/",
+    "resumo": "Para Leonardo Porto, economista do Citi, País necessita de 4% do PIB para estabilizar a dívida e ampliar taxa de investimentos em outros 3%",
+    "fonte": "NeoFeed",
+    "data": "2026-12-08T21:57:25.241Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "740c971cacc5c2df",
+    "manchete": "O possível “gol de placa” do Manchester United: venda por US$ 10 bilhões para consórcio saudita",
+    "url": "https://neofeed.com.br/negocios/o-possivel-gol-de-placa-do-manchester-united-venda-por-us-10-bilhoes-para-consorcio-saudita/",
+    "resumo": "Na briga para sair da zona de rebaixamento da Premiere League, o Manchester United pode receber uma proposta de aquisição de um consócio da Arábia Saudita. Ações do time-empresa disparam com o possível acordo",
+    "fonte": "NeoFeed",
+    "data": "2026-12-08T21:57:25.241Z",
+    "tags_tema": [
+      "M&A"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "867af058b14a7d29",
+    "manchete": "Não é só rumor sobre CEO: por que BB subiu 7,5%, enquanto outros bancos tiveram queda",
+    "url": "https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/",
+    "resumo": "Mais detalhes sobre medidas do ajuste fiscal ganharam destaque na sessão",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T21:52:20.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "9ffa315e5c754603",
+    "manchete": "Brazil Journal lança ‘O PIB’, um videocast com Felipe Miranda",
+    "url": "https://braziljournal.com/brazil-journal-lanca-o-pib-um-videocast-com-felipe-miranda",
+    "resumo": "O Brazil Journal vai lançar O PIB , um videocast apresentado por Felipe Miranda. O PIB estreia na próxima semana, e o primeiro convidado é David Vélez, o fundador e CEO do Nubank.",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-08T21:51:00.000Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "f8bdd7dbf4345ff2",
+    "manchete": "Bolsas de Nova York fecham em alta com alívio no setor de tecnologia e à espera do Fed",
+    "url": "https://www.moneytimes.com.br/bolsas-de-ny-fecham-em-alta-com-alivio-do-setor-de-tecnologia-e-a-espera-do-fed-davs/",
+    "resumo": "Embora Wall Street tenha vivido um dia de alívio, o estresse no setor de tecnologia pode não ter acabado ainda",
+    "fonte": "Money Times",
+    "data": "2026-12-08T21:43:40.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "426fb3ad18546180",
+    "manchete": "Comprar ou vender bolsa em 2027? XP diz o que fazer e elege as ações favoritas de cada setor",
+    "url": "https://www.moneytimes.com.br/comprar-ou-vender-bolsa-em-2027-xp-diz-o-que-fazer-e-elege-as-acoes-favoritas-de-cada-setor-mlim/",
+    "resumo": "A XP Investimentos recomenda cautela para os investimentos em 2027. Diante de uma expectativa de crescimento econômico próximo de zero, inflação ainda elevada e juros altos, a corretora mantém posição neutra em ações brasileiras e vê os títulos atrelados à inflação como uma das principais oportunidades para o próximo…",
+    "fonte": "Money Times",
+    "data": "2026-12-08T21:43:27.000Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "2cf218f8afa52cb2",
+    "manchete": "Melnick (MELK3) fecha parceria bilionária e mira portfólio que supera em 11 vezes seu valor de mercado",
+    "url": "https://www.moneytimes.com.br/melnick-melk3-fecha-parceria-bilionaria-e-mira-portfolio-que-supera-em-11-vezes-seu-valor-de-mercado/",
+    "resumo": "A Melnick (MELK3) fará uma parceria com a Dimas Construções para o desenvolvimento de empreendimentos imobiliários na Grande Florianópolis e no litoral norte de Santa Catarina que pode movimentar até R$ 5 bilhões em Valor Geral de Vendas Líquido (VGVL) ao longo dos próximos cinco anos. O montante chama atenção quando…",
+    "fonte": "Money Times",
+    "data": "2026-12-08T21:43:12.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "4d1f1e9e0ff9e7b8",
+    "manchete": "MEMÓRIA. Luciana Feres era essa Coca-Cola toda",
+    "url": "https://braziljournal.com/memoria-luciana-feres-era-essa-coca-cola-toda",
+    "resumo": "Luciana Feres, a executiva brasileira que fez carreira no marketing global da Coca-Cola e da Danone, morreu no último sábado depois de lutar quatro anos contra um câncer. Ela tinha 53 anos. Durante uma carreira profícua, Luciana movimentou bilhões em campanhas e ajudou a definir como as maiores empresas do mundo…",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-08T21:43:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "fabfb22106b3cda6",
+    "manchete": "Ibovespa: desconfiança com fiscal pesa e Ibovespa atinge menor nível desde novembro",
+    "url": "https://www.infomoney.com.br/mercados/ibovespa-081226-frustracao-com-novo-pacote-fiscal-queda-forte/",
+    "resumo": "Ainda que o pacote esteja na direção correta, agentes do mercado avaliaram que parte das medidas é de aprovação complicada no Congresso e de difícil aplicação",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T21:39:50.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "b3a4f926cf9ec3c4",
+    "manchete": "Ibovespa fecha em queda de 0,68% na esteira do pacote fiscal e completa 6º pregão com perdas",
+    "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-068-e-completa-6o-pregao-negativo-com-novo-pacote-fiscal-davs/",
+    "resumo": "O Ibovespa (IBOV) completou o sexto pregão seguido no vermelho nesta terça-feira (8), enquanto os investidores locais ainda torcem o nariz para o segundo pacote de medidas fiscais anunciado pelo governo na véspera. O principal índice da bolsa brasileira terminou as negociações com queda de 0,68%, aos 167.726,17…",
+    "fonte": "Money Times",
+    "data": "2026-12-08T21:34:39.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "4de6bbe0c7268cc8",
+    "manchete": "Wall Street sobe com recuperação de techs enquanto investidores aguardam Fed",
+    "url": "https://www.infomoney.com.br/mercados/wall-street-sobe-com-recuperacao-de-techs-enquanto-investidores-aguardam-fed/",
+    "resumo": "Gigante Nvidia oscilou entre pequenos ganhos e perdas durante o pregão, ⁠depois que a líder em chips de IA perdeu mais de 16% nas últimas quatro sessões.",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T21:34:19.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "a5602a472554a456",
+    "manchete": "Banrisul (BRSR6) pagará JCP; veja valor por ação e quem tem direito",
+    "url": "https://www.moneytimes.com.br/banrisul-brsr6-pagara-jcp-veja-valor-por-acao-e-quem-tem-direito/",
+    "resumo": "O Banrisul (BRSR6) pagará R$ 70 milhões em juros sobre capital próprio (JCP) referentes ao quarto trimestre de 2026. Segundo comunicado divulgado nesta terça-feira (8), o valor bruto será de R$ 0,17115983 por ação, tanto para os papéis ordinários (ON) quanto para as preferenciais classes A (PNA) e B (PNB). Terão…",
+    "fonte": "Money Times",
+    "data": "2026-12-08T21:31:54.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "1ee39b5e68ee7adf",
+    "manchete": "Ibovespa cai mais uma vez, ainda na esteira do pacote fiscal; dólar sobe a R$ 5,72",
+    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
+    "resumo": "Índices nos EUA fecham com altas confortáveis, antes da decisão do Fed",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T21:28:06.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "c9a8b3a2ca3b6d39",
+    "manchete": "Petróleo fecha em leve alta com tensões no Oriente Médio e recuperação das importações da China",
+    "url": "https://www.moneytimes.com.br/petroleo-fecha-em-leve-alta-com-tensoes-no-oriente-medio-e-recuperacao-das-importacoes-da-china-davs/",
+    "resumo": "A perspectiva de recomposição dos estoques globais limitou o avanço de preços",
+    "fonte": "Money Times",
+    "data": "2026-12-08T21:23:14.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "0731514c4380aa4a",
+    "manchete": "Banco do Brasil (BBAS3): o 'combo' que fez ação virar foguete e liderar ganhos do Ibovespa",
+    "url": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-o-combo-que-fez-acao-virar-foguete-e-liderar-ganhos-do-ibovespa/",
+    "resumo": "As ações do Banco do Brasil (BBAS3) dispararam mais de 7% nesta terça-feira (8), figurando entre as maiores altas do Ibovespa. O movimento foi impulsionado por dois fatores que animaram os investidores: a possível sucessão no comando do banco e um projeto do governo que pode aliviar a carga tributária sobre perdas com…",
+    "fonte": "Money Times",
+    "data": "2026-12-08T21:19:56.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "19f7696e2f6a3323",
+    "manchete": "Ao vivo: XP e JPMorgan Asset mostram como montar a carteira para 2027",
+    "url": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/",
+    "resumo": "Rodrigo Sgavioli, da XP, e Marina Valentini, estrategista de mercados globais da J.P. Morgan Asset Management, discutem alocação em um mundo de juros altos",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T21:16:30.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "ad71d7fed11d9dc2",
+    "manchete": "Soja sobe em Chicago com demanda e chuvas excessivas no Sul do Brasil",
+    "url": "https://www.moneytimes.com.br/soja-sobe-em-chicago-com-demanda-e-chuvas-excessivas-no-sul-do-brasil-pads/",
+    "resumo": "Os contratos futuros da soja nos EUA subiram nesta terça-feira, após três pregões de quedas, impulsionados pela boa demanda e pelas crescentes preocupações com as chuvas excessivas nas regiões de cultivo do Sul do Brasil, enquanto os futuros do milho caíram em meio à valorização do dólar norte-americano. Os preços do…",
+    "fonte": "Money Times",
+    "data": "2026-12-08T21:14:59.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "f3981f1149aa00f4",
+    "manchete": "Comissão da Câmara aprova texto-base de PEC que reduz maioridade penal para 16 anos",
+    "url": "https://www.infomoney.com.br/politica/comissao-da-camara-aprova-texto-base-de-pec-que-reduz-maioridade-penal-para-16-anos/",
+    "resumo": "Texto apresentado pelo relator Mendonça Filho (PL-PE) prevê redução ampla da maioridade penal, antes restrita aos crimes hediondos",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T21:11:48.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "f1eab4bfab95dc6d",
+    "manchete": "Rota do Pequi: XP espera postura mais seletiva da Motiva e da EcoRodovias em leilão",
+    "url": "https://www.infomoney.com.br/mercados/rota-do-pequi-xp-espera-postura-mais-seletiva-da-motiva-e-da-ecorodovias-em-leilao/",
+    "resumo": "Rota apresenta um combo positivo de atratividade econômica, menor escala de investimento e risco de demanda limitado",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T21:00:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "36ea1733624f2e9f",
+    "manchete": "RD Saúde (RADL3): GLP-1 voltam a oferecer potencial de valorização para as ações",
+    "url": "https://www.infomoney.com.br/mercados/rd-saude-radl3-glp-1-voltam-a-oferecer-potencial-de-valorizacao-para-as-acoes/",
+    "resumo": "Para os analistas, potencial dos medicamentos emagrecedores ainda não conseguiu ser incorporado às projeções",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T20:45:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "398bbb8726a60e8e",
+    "manchete": "Petróleo sobe com tensões no Oriente Médio e recuperação das importações chinesas",
+    "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-08122026/",
+    "resumo": "Segundo o analista de Inteligência de Mercado da StoneX, Bruno Cordeiro, dados oficiais mostraram que as importações chinesas de petróleo superaram 12 milhões de barris por dia em novembro",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T20:44:20.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "9a81ae6c9f8d78bb",
+    "manchete": "Criptomoedas: bitcoin volta a cair, mas fluxos positivos em ETFs limitam perdas",
+    "url": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-volta-a-cair-mas-fluxos-positivos-em-etfs-limitam-perdas/",
+    "resumo": "O bitcoin oscilou entre US$ 47 mil e US$ 48 mil durante o dia, sem conseguir firmar uma recuperação",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T20:42:21.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "17498dd0adac985b",
+    "manchete": "Nubank (ROXO34) vê oportunidade global de mais de US$ 1 trilhão e aposta em expansão internacional, diz David Vélez",
+    "url": "https://www.moneytimes.com.br/nubank-roxo34-ve-oportunidade-global-de-mais-de-us-1-trilhao-e-aposta-em-expansao-internacional-diz-david-velez-rnda/",
+    "resumo": "O CEO e fundador do Nubank (ROXO34), David Vélez, afirmou nesta terça-feira (8), durante o Dia do Investidor da companhia, que os problemas que deram origem à fintech no Brasil continuam presentes em diversos mercados ao redor do mundo e representam uma oportunidade de mais de US$ 1 trilhão para o setor financeiro. Ao…",
+    "fonte": "Money Times",
+    "data": "2026-12-08T20:42:11.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "63e53ad48613aeac",
+    "manchete": "Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal",
+    "url": "https://www.moneytimes.com.br/dolar-fecha-em-alta-de-058-a-r-57246-com-novo-pacote-fiscal-davs/",
+    "resumo": "O dólar encerrou o pregão desta terça-feira (8) em alta com os investidores reagindo negativamente às medidas para o ajuste fiscal do governo federal. A moeda encerrou o dia cotada a R$ 5,7246, com ganho de 0,58% no mercado à vista. O movimento local acompanhou o desempenho do dólar global. Por volta de 17h15 (horário…",
+    "fonte": "Money Times",
+    "data": "2026-12-08T20:32:52.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "3a03d3d2d4f6be85",
+    "manchete": "A rádio dos Batista — e a estratégia do seu family office",
+    "url": "https://braziljournal.com/a-radio-dos-batista-e-a-estrategia-do-seu-family-office",
+    "resumo": "Os irmãos Joesley e Wesley Batista se tornaram sócios do empresário João Camargo na TMC, a rede de rádios criada a partir da antiga Transamérica. A transação foi revelada ontem por nossos colegas do InvestNews , mas a sociedade já existe há dez meses.",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-08T20:01:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "c554a72fd65e0dab",
+    "manchete": "Nasce um unicórnio: Mottu vale US$ 1,2 bilhão em rodada que inclui o Uber",
+    "url": "https://braziljournal.com/mottu-vale-us-1-2-bilhao-em-rodada-que-inclui-o-uber",
+    "resumo": "A Mottu – que aluga motos para motoboys e para o uso cotidiano – acaba de ser avaliada em US$ 1,2 bilhão numa rodada liderada pelo Uber, criando um novo unicórnio brasileiro num momento de aquecimento do mercado de venture capital . A captação também teve a participação da Valor Capital, num raro investimento de late…",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-08T18:31:00.000Z",
+    "tags_tema": [
+      "Private Equity",
+      "Venture Capital",
+      "Fundraising"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "3d3e950eb073bbdf",
+    "manchete": "Nos leilões de baterias, deságio chocante e ofertas ‘misteriosas’",
+    "url": "https://braziljournal.com/nos-leiloes-de-baterias-desagio-chocante-e-ofertas-misteriosas",
+    "resumo": "Os primeiros leilões do Governo para a contratação de sistemas de armazenamento de energia, realizados na última semana, surpreenderam o mercado de diversas maneiras. A expectativa já era de uma competição acirrada, mas ainda assim o nível de disputa causou assombro, com os resultados levando analistas à prancheta…",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-08T09:50:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "31bb20d46114a578",
+    "manchete": "O PSOL quer seduzir os jovens. A vítima vai ser o estagiário",
+    "url": "https://braziljournal.com/o-psol-quer-seduzir-os-jovens-a-vitima-vai-ser-o-estagiario",
+    "resumo": "Estagiário também é trabalhador, diz a nova campanha do PSOL. O PL 1714/2026 , apresentado pela deputada federal Sâmia Bomfim (PSOL-SP), propõe substituir a Lei do Estágio de 2008 e alterar a legislação de 1990 que regulamentou o FGTS para ampliar os direitos trabalhistas dos estagiários – o que, na prática, equiparia…",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-08T09:50:00.000Z",
+    "tags_tema": [
+      "Regulação"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "f36fbce025b5c61e",
+    "manchete": "OPINIÃO. Jorge Gerdau e uma elite em extinção",
+    "url": "https://braziljournal.com/opiniao-jorge-gerdau-e-uma-elite-em-extincao",
+    "resumo": "Vinte de dois anos atrás, ao tentar lançar um veículo de comunicação dedicado à análise dos riscos políticos e econômicos do Brasil, ouvi de praticamente todas as lideranças empresariais que o nome escolhido jamais daria certo. VOTO era, na visão de muitos, um nome demasiadamente político – talvez até comercialmente…",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-08T09:50:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "a95773eded8ce861",
+    "manchete": "Ajuste fiscal de R$ 100 bi mistura cortes e impostos; bancos recuam com alta da CSLL",
+    "url": "https://startupi.com.br/ajuste-fiscal-de-r-100-bi-mistura-cortes-e-impostos-bancos-recuam-com-alta-da-csll/",
+    "resumo": "Startupi Ajuste fiscal de R$ 100 bi mistura cortes e impostos; bancos recuam com alta da CSLL Governo estima R$ 78,4 bi em contenção de gastos e R$ 22 bi em tributos para 2027, Felipe Salto reforça transição na Fazenda e petróleo volta a subir com tensão no Oriente Médio nesta terça-feira (8).",
+    "fonte": "Startupi",
+    "data": "2026-12-08T08:34:46.000Z",
+    "tags_tema": [
+      "Venture Capital"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
     "id": "99e82ea4f84bb1d4",
     "manchete": "ARTIGO - O endividamento recente do agro em sete gráficos",
     "url": "https://agfeed.com.br/campo-das-ideias/artigo-o-endividamento-recente-do-agro-em-sete-graficos",
@@ -6623,44 +7203,6 @@
     "importancia": 3
   },
   {
-    "id": "c5bfebc821b6cfa4",
-    "manchete": "Com “inauguração secreta”, Cutrale inicia operação em fazenda-escudo de meio bilhão",
-    "url": "https://agfeed.com.br/negocios/com-inauguracao-secreta-cutrale-inicia-operacao-em-fazenda-escudo-de-meio-bilhao",
-    "resumo": "Cutrale inaugura fazenda de R$ 500 milhões em MS e acelera migração da citricultura paulista para novas áreas livres de greening",
-    "fonte": "AgFeed",
-    "data": "2026-11-28T18:15:14.417Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "8795bb0fcd46433e",
-    "manchete": "UPL pede na Justiça afastamento dos gestores da Lavoro por operações suspeitas pré-RJ",
-    "url": "https://agfeed.com.br/negocios/upl-pede-na-justica-afastamento-dos-gestores-da-lavoro-por-operacoes-suspeitas-pre-rj",
-    "resumo": "UPL pede à Justiça o afastamento dos gestores da Lavoro após apontar suspeitas em operações de R$ 222 milhões antes da recuperação judicial",
-    "fonte": "AgFeed",
-    "data": "2026-11-28T18:15:14.417Z",
-    "tags_tema": [
-      "RJ/EJ"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "a812a139e6b86776",
-    "manchete": "As estradas da Motz para crescer no agro — e superar os gargalos no caminho",
-    "url": "https://agfeed.com.br/negocios/as-estradas-da-motz-para-crescer-no-agro-e-superar-os-gargalos-no-caminho",
-    "resumo": "Motz dobra operação no agronegócio em 2026 e mira expansão nacional para dobrar de tamanho até 2030, apesar dos gargalos logísticos",
-    "fonte": "AgFeed",
-    "data": "2026-11-28T18:15:14.400Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
     "id": "ea1a5f5ee34805b6",
     "manchete": "Leila x Verón: a final da Libertadores que opõe dois modelos de poder no futebol sul-americano",
     "url": "https://neofeed.com.br/finde/leila-x-veron-a-final-da-libertadores-que-opoe-dois-modelos-de-poder-no-futebol-sul-americano/",
@@ -6945,44 +7487,6 @@
     "data": "2026-11-28T08:44:00.000Z",
     "tags_tema": [
       "M&A"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "bd193813363b3069",
-    "manchete": "Etanol ganha impulso bilionário em Roraima",
-    "url": "https://agfeed.com.br/videos/agfeed-cnn-money/etanol-ganha-impulso-bilionario-em-roraima",
-    "resumo": "O estado de Roraima terá uma usina de etanol de R$ 2 bilhões em um novo ciclo de investimentos no agronegócio",
-    "fonte": "AgFeed",
-    "data": "2026-11-28T03:16:21.387Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "63e683a54697af4d",
-    "manchete": "A nova rota de exportação do Complexo Soja",
-    "url": "https://agfeed.com.br/videos/agfeed-cnn-money/a-nova-rota-de-exportacao-do-complexo-soja",
-    "resumo": "A Abiove projeta queda de 1% nas exportações brasileiras de soja em grão e crescimento de 3,3% nos embarques de farelo de soja em 2027",
-    "fonte": "AgFeed",
-    "data": "2026-11-28T03:16:21.387Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "93f0d03124fcb222",
-    "manchete": "Baldan propõe corte de jornada e salário para segurar empregos, mas trabalhadores rejeitam",
-    "url": "https://agfeed.com.br/negocios/baldan-propoe-corte-de-jornada-e-salario-para-segurar-empregos-mas-trabalhadores-rejeitam",
-    "resumo": "Baldan enfrenta rejeição dos funcionários a corte de 16% nos salários e jornada em meio à queda nas vendas de máquinas agrícolas",
-    "fonte": "AgFeed",
-    "data": "2026-11-28T03:16:21.382Z",
-    "tags_tema": [
-      "Economia Real"
     ],
     "tags_empresa": [],
     "relevante": true,
@@ -9642,503 +10146,6 @@
     "resumo": "Após aprovar o pacote fiscal que promete gerar uma economia de até R$ 56 bilhões até 2027, o governo Luiz Inácio Lula da Silva prepara uma nova ofensiva para reforçar o ajuste das contas públicas. Segundo apuração de veículos como Veja e Estadão, a equipe econômica trabalha em uma Proposta de Emenda à Constituição…",
     "fonte": "Money Times",
     "data": "2026-11-24T22:23:06.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "8c148802676404d1",
-    "manchete": "Black Friday de viagens: CVC e Accor oferecem até 60% de desconto em pacotes e hotéis",
-    "url": "https://www.infomoney.com.br/consumo/black-friday-de-viagens-cvc-e-accor-oferecem-ate-60-de-desconto-em-pacotes-e-hoteis/",
-    "resumo": "Promoções incluem hospedagens, pacotes nacionais e internacionais, resorts, cruzeiros e benefícios em programas de fidelidade; ofertas seguem até o início de dezembro",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T22:18:30.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "dd87bcc12ca4afd9",
-    "manchete": "A lista de credores da Safira, a mais nova RJ do setor elétrico",
-    "url": "https://braziljournal.com/a-lista-de-credores-da-safira-a-mais-nova-rj-do-setor-eletrico",
-    "resumo": "O grupo de comercialização de energia Safira entrou ontem com um pedido de recuperação judicial após fracassar em uma tentativa de mediação com seus credores. A empresa se soma a uma crescente lista de tradings do setor em crise. Só neste ano, empresas como Elétron Energy, IBS Energy, Electra e a Tradener – esta…",
-    "fonte": "Brazil Journal",
-    "data": "2026-11-24T22:17:00.000Z",
-    "tags_tema": [
-      "RJ/EJ"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "aefbdc43e9ce4e5b",
-    "manchete": "Inter corta até 5% do quadro. Efeito da AI?",
-    "url": "https://braziljournal.com/inter-corta-ate-5-do-quadro-efeito-da-ai",
-    "resumo": "O Inter demitiu cerca de 200 pessoas nos últimos dias – o equivalente a 5% de seu quadro total. O número é uma estimativa do Sindicato dos Bancários de Belo Horizonte. Postagens em redes sociais como o LinkedIn e Reddit dizem que o número pode ser ainda maior.",
-    "fonte": "Brazil Journal",
-    "data": "2026-11-24T22:12:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "d077e86cdb82a0e7",
-    "manchete": "Senado dos EUA investiga papel de JD Vance em contrato de petróleo da Venezuela",
-    "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-investiga-papel-de-jd-vance-em-contrato-de-petroleo-da-venezuela/",
-    "resumo": "Senadora democrata questiona a atuação do vice-presidente na escolha da Vitol para comercializar petróleo venezuelano após a queda de Nicolás Maduro",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T22:09:05.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "356b55ce8d77cefb",
-    "manchete": "BC anuncia leilões de linha no total de até US$ 2 bilhões para quarta-feira",
-    "url": "https://www.infomoney.com.br/mercados/bc-anuncia-leiloes-de-linha-no-total-de-ate-us-2-bilhoes-para-quarta-feira/",
-    "resumo": "As operações de ​venda do BC serão liquidadas em 30 de novembro",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T22:08:28.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "da9786ec0312307b",
-    "manchete": "Brasil reage a adiamento da UE sobre compra de frango e mel: “Indignação”",
-    "url": "https://www.infomoney.com.br/politica/ficamos-indignados-com-adiamento-pela-ue-da-reinclusao-do-brasil-diz-ministro/",
-    "resumo": "Ministro da Agricultura afirma que relatório europeu validou controles sanitários brasileiros e cobra explicações do bloco",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T22:05:06.000Z",
-    "tags_tema": [
-      "M&A"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "92aed40ff157f130",
-    "manchete": "Compass troca CFO para focar em M&As e novos negócios",
-    "url": "https://braziljournal.com/compass-troca-cfo-para-focar-em-m-and-as-e-novos-negocios",
-    "resumo": "A Compass acaba de anunciar que o atual CEO da Edge, Demétrio Magalhães, assumirá a vice-presidência de finanças e estratégia num momento em que a holding de gás natural da Cosan se prepara para buscar novas oportunidades de crescimento. A posição – que está sendo criada agora – terá um escopo turbinado, englobando…",
-    "fonte": "Brazil Journal",
-    "data": "2026-11-24T21:59:00.000Z",
-    "tags_tema": [
-      "M&A"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "b2deb61ad7eaae1b",
-    "manchete": "Temu e Mastercard preparam caminho para compras por inteligência artificial",
-    "url": "https://startupi.com.br/temu-e-mastercard-preparam-caminho-para-compras-por-inteligencia-artificial/",
-    "resumo": "Startupi Temu e Mastercard preparam caminho para compras por inteligência artificial Parceria global prevê avaliar pagamentos simplificados, prevenção a fraudes e ferramentas financeiras para vendedores locais; iniciativas ainda não têm calendário de implantação",
-    "fonte": "Startupi",
-    "data": "2026-11-24T21:58:06.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "3e4e5e5387aad58c",
-    "manchete": "Por que o Ibovespa fechou em queda após subir 1,7% com notícia sobre PEC?",
-    "url": "https://www.infomoney.com.br/mercados/ibovespa-sobe-com-expectativa-de-novas-medidas-de-contencao-de-gastos/",
-    "resumo": "Após início positivo, índice virou e fechou em queda, pressionado pelas ações de commodities",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T21:48:26.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "5a3fc591ebcd0bfa",
-    "manchete": "'Não dá para aceitar esse tratamento', diz ministro sobre adiamento da UE ao retorno de frango e mel brasileiros",
-    "url": "https://www.moneytimes.com.br/nao-da-para-aceitar-esse-tratamento-diz-ministro-sobre-adiamento-da-ue-ao-retorno-de-frango-e-mel-brasileiros/",
-    "resumo": "O ministro da Agricultura, André de Paula, afirmou que recebeu com indignação a decisão da União Europeia (UE) de adiar a decisão sobre a reinclusão do Brasil no fornecimento de carne de aves e mel aos países europeus. \"Nós ficamos muito frustrados com a reunião. Eu diria que, no meu caso, ficamos indignados com o…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T21:48:02.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "ff9f554f5819d0f6",
-    "manchete": "Bolsas de NY fecham sem direção única com pressão do setor de tecnologia",
-    "url": "https://www.moneytimes.com.br/bolsas-de-ny-fecham-sem-direcao-unica-com-pressao-do-setor-de-tecnologia-davs/",
-    "resumo": "As bolsas de Nova York fecharam sem direção única nesta terça-feira (24), em correção após os fortes ganhos da véspera. As ações ligadas à tecnologia e à inteligência artificial (IA) voltaram a penalizar os índices, mesmo após o retorno de Jensen Huang à Nvidia. O Dow Jones subiu 0,85%, aos 50.018,70 pontos. O S&#38;P…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T21:42:54.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "562a870f70a550a3",
-    "manchete": "“Petrobras não é mais apenas uma petroleira”: a declaração da CEO da estatal que virou o jogo para as ações na bolsa hoje",
-    "url": "https://www.moneytimes.com.br/petrobras-nao-e-mais-apenas-uma-petroleira-a-declaracao-da-ceo-da-estatal-que-virou-o-jogo-para-as-acoes-na-bolsa-hoje-bdap/",
-    "resumo": "Não é de hoje que a CEO da Petrobras (PETR4), Magda Chambriard, destaca o papel social da petroleira e o objetivo de fazer da empresa uma protagonista na transição energética do país. No entanto, sempre que o mercado vê qualquer passo nessa direção, o temor toma conta. Uma das principais questões é se a companhia…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T21:31:11.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "3fee1ed23e50dc4e",
-    "manchete": "Ibovespa fecha no vermelho após presidente da Petrobras não garantir dividendos extraordinários",
-    "url": "https://www.moneytimes.com.br/ibovespa-fecha-no-vermelho-apos-presidente-da-petrobras-nao-garantir-dividendos-extraordinarios-davs/",
-    "resumo": "A bolsa brasileira passou boa parte do pregão desta terça-feira (24) no campo positivo, chegando a recuperar os 165 mil pontos. Porém o bom humor não resistiu às declarações da presidente da Petrobras, Magda Chambriard, e o Ibovespa (IBOV) fechou em queda de 0,43%, aos 164.089,81 mil pontos. Os investidores também…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T21:27:10.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "e6b645343df41117",
-    "manchete": "Para CNI, governo transfere conta do ajuste fiscal ao setor produtivo e ameaça novos investimentos",
-    "url": "https://www.moneytimes.com.br/para-cni-governo-transfere-conta-do-ajuste-fiscal-ao-setor-produtivo-e-ameaca-novos-investimentos-pads/",
-    "resumo": "A Confederação Nacional da Indústria (CNI) avaliou negativamente o ajuste fiscal aprovado pelo Congresso Nacional e já sancionado pelo presidente da República. Segundo a entidade, a lei complementar deverá atingir o setor produtivo e comprometer a economia brasileira e a competitividade da indústria, pois deverá…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T20:53:36.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "9faeb11cd784bb4f",
-    "manchete": "A 'pedalada' de Lula 4: o ajuste de caixa aprovado pressionará ainda mais os preços e os custos para quem produz",
-    "url": "https://www.moneytimes.com.br/a-pedalada-de-lula-4-o-ajuste-de-caixa-aprovado-pressionara-ainda-mais-os-precos-e-os-custos-para-quem-produz-pads/",
-    "resumo": "O Projeto de Lei Complementar (PLP) nº 299/26, chamado de “Plano Moretti”, foi aprovado ontem à noite na Câmara dos Deputados, incólume, intocado, com o “bônus” da reeleição do presidente da República para mais um mandato de quatro anos. A votação foi expressiva, e o tal “ajuste fiscal” do governo federal passou com…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T20:42:08.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "5d4145f96b630285",
-    "manchete": "De volta ao jogo: a nova aposta de Felipe Miranda já captou R$ 400 milhões em pouco mais de um mês",
-    "url": "https://neofeed.com.br/wealth-management/de-volta-ao-jogo-a-nova-aposta-de-felipe-miranda-ja-captou-r-400-milhoes-em-pouco-mais-de-um-mes/",
-    "resumo": "Felipe Miranda, cofundador da Empiricus, captou valor em um mês com nova wealth e aposta em consultoria por IA e plataforma de research.",
-    "fonte": "NeoFeed",
-    "data": "2026-11-24T20:40:46.843Z",
-    "tags_tema": [
-      "Fundraising"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "357270086efc928d",
-    "manchete": "Assessoria de investimentos do Safra entra na gestão de fortunas com carteira de R$ 300 milhões",
-    "url": "https://neofeed.com.br/wealth-management/assessoria-de-investimentos-do-safra-entra-na-gestao-de-fortunas-com-carteira-de-r-300-milhoes/",
-    "resumo": "Com R$ 3 bilhões sob custódia, a assessoria cria a KAT Wealth, sob o comando de Ronaldo Guimarães, ex-Modal",
-    "fonte": "NeoFeed",
-    "data": "2026-11-24T20:40:46.843Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "e595bd82bd694bab",
-    "manchete": "Plano de US$ 122 bilhões da Petrobras agrada menos que o dividendo extra",
-    "url": "https://neofeed.com.br/negocios/plano-de-us-122-bilhoes-da-petrobras-agrada-menos-que-o-dividendo-extra/",
-    "resumo": "Salto nos investimentos de curto prazo da Petrobras pressiona o fluxo de caixa e deixa os proventos da estatal mais expostos à queda do petróleo",
-    "fonte": "NeoFeed",
-    "data": "2026-11-24T20:40:46.843Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "d060b637c9d21b58",
-    "manchete": "A Braskem ganhou fôlego no acordo com credores. Mas falta definir a que preço eles podem virar sócios",
-    "url": "https://neofeed.com.br/negocios/a-braskem-ganhou-folego-no-acordo-com-credores-mas-falta-definir-a-que-preco-eles-podem-virar-socios/",
-    "resumo": "Em carta ao mercado, comitê dos credores da Braskem confirma os termos preliminares da recuperação extrajudicial, que preveem uma oferta de ações de US$ 2,25 bilhões e a conversão de até US$ 3,6 bi em dívida. Preço segue em negociação",
-    "fonte": "NeoFeed",
-    "data": "2026-11-24T20:40:46.842Z",
-    "tags_tema": [
-      "RJ/EJ"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "af95c2e43d4d6d53",
-    "manchete": "Meio político, meio mercado: o perfil para ministro da Fazenda no governo Lula 4 do CEO da Randoncorp",
-    "url": "https://neofeed.com.br/negocios/meio-politico-meio-mercado-o-perfil-para-ministro-da-fazenda-no-governo-lula-4-do-ceo-da-randoncorp/",
-    "resumo": "Para Daniel Randon, CEO da Randoncorp, Lula precisa escolher um nome de consenso na classe política e no setor produtivo, com visão de longo prazo",
-    "fonte": "NeoFeed",
-    "data": "2026-11-24T20:40:46.842Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "e09b58c38c49a4aa",
-    "manchete": "Do coworking à tecnologia: Tiago Alves troca a IWG pela Convergint",
-    "url": "https://neofeed.com.br/negocios/do-coworking-a-tecnologia-tiago-alves-troca-a-iwg-pela-convergint/",
-    "resumo": "Após liderar por 11 anos a expansão do grupo britânico de coworkings no Brasil, o executivo acaba de assumir o comando da Convergint, integradora americana de tecnologia, na América Latina",
-    "fonte": "NeoFeed",
-    "data": "2026-11-24T20:40:46.841Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "ff77c723e4f8be35",
-    "manchete": "Kaszek capta US$ 650 milhões de olho nas oportunidades abertas pela IA na América Latina",
-    "url": "https://neofeed.com.br/startups/kaszek-capta-us-650-milhoes-de-olho-nas-oportunidades-abertas-pela-ia-na-america-latina/",
-    "resumo": "Com operação, antecipada pelo NeoFeed, gestora pretende investir em pelo menos 25 empresas, de olho também em temas como data center",
-    "fonte": "NeoFeed",
-    "data": "2026-11-24T20:40:46.841Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "0b02dfc821eaa866",
-    "manchete": "Toyota prepara Corolla com visual radical e quer surpreender até os fãs do sedã",
-    "url": "https://www.infomoney.com.br/consumo/novo-toyota-corolla/",
-    "resumo": "Sedã japonês aposta em traços futuristas e poderá ganhar uma versão totalmente elétrica",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T20:39:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "291ef7bda8b0857e",
-    "manchete": "Lula desconvida Milei para posse, diz jornal",
-    "url": "https://www.moneytimes.com.br/lula-desconvida-milei-para-posse-diz-jornal/",
-    "resumo": "O presidente Luiz Inácio Lula da Silva desconvidou seu homólogo argentino Javier Milei para a cerimônia de posse do seu 4º mandato presidencial. A informação foi divulgada pelo jornal argentino Clarín nesta terça-feira, 24. Ainda segundo o jornal argentino, a gestão do petista decidiu que o embaixador do Brasil na…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T20:37:36.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "e8b1a26a24343c52",
-    "manchete": "Copa América de 2028 será nos EUA pela segunda vez seguida",
-    "url": "https://www.infomoney.com.br/esportes/copa-america-de-2028-sera-nos-eua-pela-segunda-vez-seguida/",
-    "resumo": "Conmebol confirma torneio entre 9 de junho e 9 de julho com 16 seleções; seis vagas da Concacaf serão definidas na Copa Ouro de 2027",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T20:35:47.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "5f647438f88c21e0",
-    "manchete": "Reforma tributária não muda planos da Amazon no Brasil: \"Nunca pensamos em benefício fiscal\", diz diretor",
-    "url": "https://www.moneytimes.com.br/reforma-tributaria-nao-muda-planos-da-amazon-no-brasil-nunca-pensamos-em-beneficio-fiscal-diz-diretor/",
-    "resumo": "A reforma tributária não deve exigir mudanças na estratégia logística da Amazon no Brasil. A gigante do e-commerce afirma que a localização dos centros de distribuição nunca foi definida com base em incentivos fiscais, mas pela proximidade com os consumidores. “Essa expansão vai ser por proximidade com os clientes.…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T20:32:37.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "7fcd861f6c434981",
-    "manchete": "Dólar cai a R$ 5,91, longe da mínima do dia, com notícia sobre PEC para conter gastos",
-    "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-24112026/",
-    "resumo": "Iniciativa mantém as contas públicas no radar dos investidores, em meio à atenção do mercado às medidas do governo para controlar o crescimento dos gastos",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T20:31:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "b0506e5cace9b915",
-    "manchete": "Jensen Huang pede desculpas a funcionários da Nvidia e diz estar fazendo terapia",
-    "url": "https://www.infomoney.com.br/business/global/jensen-huang-pede-desculpas-a-funcionarios-da-nvidia-e-diz-estar-fazendo-terapia/",
-    "resumo": "Um dia após retornar ao comando da empresa, Huang reconheceu que violou o código de conduta da Nvidia e que “cometeu erros terríveis”",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T20:30:47.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "7d3e8113da2d244c",
-    "manchete": "Ministros articulam PEC para frear gastos obrigatórios, diz jornal",
-    "url": "https://www.infomoney.com.br/politica/ministros-articulam-pec-para-frear-gastos-obrigatorios-diz-jornal/",
-    "resumo": "Texto seria enviado por meio de uma emenda à Constituição e dependeria do aval de Lula para avançar",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T20:24:11.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "54da8ff0cc1cec69",
-    "manchete": "Dólar fecha em queda e volta para os R$ 5,90 com redução dos riscos fiscais",
-    "url": "https://www.moneytimes.com.br/dolar-fecha-em-queda-e-volta-para-os-r-590-com-reducao-dos-riscos-fiscais-davs/",
-    "resumo": "Após ultrapassar os R$ 6,00 na véspera, o dólar passou toda a sessão desta terça-feira (24) em queda e recuou para o nível dos R$ 5,90. A moeda norte-americana fechou em queda de 0,26%, a R$ 5,9107, no mercado à vista. A queda da divisa frente ao real é puxada pela informação de que o [&#8230;]",
-    "fonte": "Money Times",
-    "data": "2026-11-24T20:20:34.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "0c4ff80b2b28c531",
-    "manchete": "Mãe solo de 28 anos quer aprender trade do zero e ter mais tempo com a filha",
-    "url": "https://www.infomoney.com.br/mercados/mae-solo-de-28-anos-quer-aprender-trade-do-zero-ter-mais-tempo-com-filha/",
-    "resumo": "Sem experiência no mercado financeiro, Giovanna terá o apoio de Marcelo Carvalho, Maxwell Silva e Murilo Abdala durante um ano no projeto Do Zero ao Trade",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T20:05:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "2ba0bb79ce511c17",
-    "manchete": "Petróleo fecha em forte alta com aumento das tensões no Estreito de Ormuz",
-    "url": "https://www.moneytimes.com.br/petroleo-fecha-em-forte-alta-com-aumento-das-tensoes-no-estreito-de-ormuz-davs/",
-    "resumo": "Os contratos futuros de petróleo fecharam em alta nesta terça-feira (24), após atingirem a mínima de três meses no início da sessão devido a sinais de aumento na oferta de petróleo bruto. A valorização ocorreu por conta dos riscos contínuos para o transporte marítimo pelo Estreito de Ormuz. Negociado na…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T20:04:07.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "cef99deae621167c",
-    "manchete": "Veja os países preferidos dos nômades digitais e a posição do Brasil na lista",
-    "url": "https://www.infomoney.com.br/carreira/veja-os-paises-preferidos-dos-nomades-digitais-e-a-posicao-do-brasil-na-lista/",
-    "resumo": "Uruguai lidera na América Latina. Em alguns países, brasileiros chegam à cidadania anos antes que outros estrangeiros",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T19:54:43.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "9086f1c40e2b87fa",
-    "manchete": "Mercado após as eleições: como foi o primeiro mês pós-segundo turno?",
-    "url": "https://www.infomoney.com.br/mercados/mercado-apos-as-eleicoes-como-foi-o-primeiro-mes-pos-segundo-turno/",
-    "resumo": "Ibovespa e real lideram perdas; empresas listadas na Bolsa perdem mais de R$ 1 trilhão em valor de mercado",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T19:49:24.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "d01f50d1ffe0bb86",
-    "manchete": "Ozempic para crianças? Estudo mostra avanço no uso de canetas para obesidade infantil",
-    "url": "https://www.infomoney.com.br/saude/ozempic-para-criancas-estudo-mostra-avanco-no-uso-de-canetas-para-obesidade-infantil/",
-    "resumo": "Pesquisadores aplicaram medicamento com semaglutida em crianças de 6 a 12 anos",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T19:30:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "fa5d36756a2c1240",
-    "manchete": "Ibovespa Hoje Ao Vivo: Bolsa diminui ritmo de alta; dólar segue em baixa",
-    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-24112026/",
-    "resumo": "Índices nos EUA operam mistas com Nvidia em queda forte",
-    "fonte": "InfoMoney",
-    "data": "2026-11-24T19:25:29.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "6b85f820737f47c0",
-    "manchete": "EUA bloqueiam pedido do Brasil na OMC contra tarifas de 25% e 12,5%",
-    "url": "https://www.moneytimes.com.br/eua-bloqueiam-pedido-do-brasil-na-omc-contra-tarifas-de-25-e-125-jcav/",
-    "resumo": "Os Estados Unidos bloquearam nesta terça-feira (24) um pedido do Brasil para a criação de um painel na Organização Mundial do Comércio (OMC) destinado a avaliar a legalidade das tarifas adicionais impostas pelo governo de Donald Trump sobre produtos brasileiros. A informação foi confirmada pela OMC em comunicado após…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T19:21:52.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "f8d6577249881e20",
-    "manchete": "XP (XPBR31) e B3 (B3SA3) podem ter um 2027 mais difícil: Safra rebaixa ações e corta preço-alvo; confira",
-    "url": "https://www.moneytimes.com.br/xp-e-b3-podem-ter-um-2027-mais-dificil-safra-rebaixa-acoes-e-corta-preco-alvo-confira-miql/",
-    "resumo": "O Safra rebaixou nesta terça-feira (24) as recomendações para as ações da B3 (B3SA3) e da XP (XPBR31) para neutra, em meio à perspectiva de um mercado de capitais menos favorável em 2027. Na avaliação do banco, juros mais altos, aumento do prêmio de risco e desaceleração da economia devem limitar os volumes negociados…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T19:17:43.000Z",
-    "tags_tema": [
-      "IPO/Mercado de Capitais"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "51f009e4225b9867",
-    "manchete": "Ouro fecha em queda com perspectiva de alta dos juros nos EUA",
-    "url": "https://www.moneytimes.com.br/ouro-fecha-em-queda-com-perspectiva-de-alta-dos-juros-nos-eua-davs/",
-    "resumo": "O ouro fechou em forte queda nesta terça-feira (24), pressionado pela perspectiva de aperto monetário pelo Federal Reserve (Fed, banco central norte-americano), enquanto investidores aguardam a divulgação de dados de inflação dos Estados Unidos. Com a desvalorização, o metal precioso devolveu parte dos ganhos da…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T19:10:24.000Z",
-    "tags_tema": [
-      "Economia Real",
-      "Regulação"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "ed14e46881e8ce2d",
-    "manchete": "Bolsonaro apresenta melhora clínica discreta, mas não há previsão de alta, diz boletim médico",
-    "url": "https://www.moneytimes.com.br/bolsonaro-apresenta-melhora-clinica-discreta-mas-nao-ha-previsao-de-alta-diz-boletim-medico/",
-    "resumo": "O ex-presidente Jair Bolsonaro (PL) apresentou uma melhora clínica discreta, mas segue sem ter expectativa de alta hospitalar, segundo boletim médico do hospital DF Star divulgado nesta terça-feira, 24. Segundo o boletim, o ex-presidente apresentou sinais iniciais de restabelecimento do trânsito intestinal. O…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T18:37:20.000Z",
     "tags_tema": [],
     "tags_empresa": [],
     "relevante": true,
