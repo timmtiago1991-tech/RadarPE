@@ -1,5 +1,103 @@
 [
   {
+    "id": "99e82ea4f84bb1d4",
+    "manchete": "ARTIGO - O endividamento recente do agro em sete gráficos",
+    "url": "https://agfeed.com.br/campo-das-ideias/artigo-o-endividamento-recente-do-agro-em-sete-graficos",
+    "resumo": "Em meio à avaliação, pelo Executivo, de proposta de renegociação vinda do Legislativo, vale analisar o “filme” dos dados nos últimos anos",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T07:05:01.163Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "e42f8bea20c0a07d",
+    "manchete": "Pessoas, escala e eficiência tecnológica: o novo desafio do etanol de milho está dentro da usina",
+    "url": "https://agfeed.com.br/grande-slam-do-agro/teco/pessoas-escala-e-eficiencia-tecnologica-o-novo-desafio-do-etanol-de-milho-esta-dentro-da-usina",
+    "resumo": "Formação de mão de obra, integração tecnológica e eficiência de processo ganham peso com o avanço das indústrias de etanol de milho pelo País",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T07:05:01.159Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "1c2737703df38835",
+    "manchete": "AgLíderes: A rota da ADM para chegar à “liderança em bionergia”, na visão de John Grossmann",
+    "url": "https://agfeed.com.br/videos/aglideres/aglideres-a-rota-da-adm-para-chegar-a-lideranca-em-bionergia-na-visao-de-john-grossmann",
+    "resumo": "Diretor da ADM para a América do Sul, John Grossmann, reforça o interesse da multinacional em ampliar a produção de maior valor agregado",
+    "fonte": "AgFeed",
+    "data": "2026-12-08T07:05:01.158Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "c4fbfc1d5a065a1a",
+    "manchete": "Dia de Sorte: confira o resultado do concurso 1366 sorteado nesta segunda (7)",
+    "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1366-sorteado-nesta-segunda-7/",
+    "resumo": "O prêmio estimado para este concurso era de R$ 2,4 milhões",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T00:18:51.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "3c7211b7a8b20473",
+    "manchete": "Lotomania: confira o resultado do concurso 3008 sorteado nesta segunda-feira (7)",
+    "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3008-sorteado-nesta-segunda-feira-7/",
+    "resumo": "Veja as 20 dezenas sorteadas no concurso 3008 da Lotomania e confira o valor estimado do prêmio",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T00:12:46.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "159f0094002abba5",
+    "manchete": "Lei de Dosimetria pode reduzir inelegibilidade de Bolsonaro",
+    "url": "https://www.infomoney.com.br/brasil/lei-de-dosimetria-pode-reduzir-inelegibilidade-de-bolsonaro/",
+    "resumo": "Ministro Alexandre de Moraes vai avaliar se e como ex-presidente se enquadra nos parâmetros estabelecidos na lei",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T00:09:18.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "fd347cc9a69f069d",
+    "manchete": "Lotofácil hoje, concurso 3848: confira o resultado sorteado neste segunda (7)",
+    "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3848-confira-o-resultado-sorteado-neste-segunda-7/",
+    "resumo": "O prêmio estimado era de R$ 2 milhões",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T00:07:57.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "4ab9e426c169527f",
+    "manchete": "Quina hoje, concurso 7180: confira o resultado sorteado nesta segunda (7)",
+    "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7180-confira-o-resultado-sorteado-nesta-segunda-7/",
+    "resumo": "O prêmio estimado era de R$ 5,2 milhões",
+    "fonte": "InfoMoney",
+    "data": "2026-12-08T00:03:39.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
     "id": "3936f2744ae4316b",
     "manchete": "Extinção de fundos de pesquisa em SP pode afetar competitividade do agro Proposta do governo paulista de centralizar recursos no Tesouro Estadual gera preocupação sobre a continuidade de pesquisas, o desenvolvimento de tecnologias e a segurança sanitária da produção agropecuária",
     "url": "https://www.cnnbrasil.com.br/blogs/luciana-franco/agro/extincao-de-fundos-de-pesquisa-em-sp-pode-afetar-competitividade-do-agro/",
@@ -7178,96 +7276,6 @@
     "importancia": 3
   },
   {
-    "id": "4ae79130d9c67f43",
-    "manchete": "PIC prevê lançamento global do primeiro suíno comercial editado por CRISPR até 2028",
-    "url": "https://agfeed.com.br/negocios/pic-preve-lancamento-global-do-primeiro-suino-comercial-editado-por-crispr-ate-2028",
-    "resumo": "A PIC prepara o lançamento global dos primeiros animais editados geneticamente pela tecnologia CRISPR destinados à produção comercial.",
-    "fonte": "AgFeed",
-    "data": "2026-11-27T19:29:44.840Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "f0ee493fd8b55fd0",
-    "manchete": "A Fazendão pagou por inteiro o credor que podia cobrar primeiro — e pediu 60 dias aos bancos",
-    "url": "https://agfeed.com.br/negocios/a-fazendao-pagou-por-inteiro-o-credor-que-podia-cobrar-primeiro-e-pediu-60-dias-aos-bancos",
-    "resumo": "Fazendão obtém 60 dias para renegociar dívida de R$ 2,19 bilhões após quitar 91% de CRA em outubro",
-    "fonte": "AgFeed",
-    "data": "2026-11-27T19:29:44.840Z",
-    "tags_tema": [
-      "Dívida/Debêntures"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "93396261136704f3",
-    "manchete": "EXCLUSIVO: Roraima terá usina de etanol de R$ 2 bi em novo ciclo de investimentos EXCLUSIVO: Roraima terá usina de etanol de R$ 2 bi em novo ciclo de investimentos",
-    "url": "https://agfeed.com.br/caminhos-do-agro/exclusivo-roraima-tera-usina-de-etanol-de-r-2-bi-em-novo-ciclo-de-investimentos",
-    "resumo": "Na série especial do AgFeed “O Brasil do Hemisfério Norte”, revelamos quem vai construir uma usina de etanol em Roraima com aporte de R$ 2 bi",
-    "fonte": "AgFeed",
-    "data": "2026-11-27T19:29:44.837Z",
-    "tags_tema": [
-      "Fundraising"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "971d7f087e05da15",
-    "manchete": "O sonho de um imigrante coreano floresceu nos cafezais de Minas. E ganhou raízes regenerativas",
-    "url": "https://agfeed.com.br/agregenerativa/o-sonho-de-um-imigrante-coreano-floresceu-nos-cafezais-de-minas-e-ganhou-raizes-regenerativas",
-    "resumo": "Na Fazenda São Sebastião, a história de uma família que apostou no cultivo de café aliando práticas sustentáveis à busca por maior produtividade",
-    "fonte": "AgFeed",
-    "data": "2026-11-27T19:29:44.837Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "15abb519a98e7b16",
-    "manchete": "AgLíderes: Ourofino Saúde Animal tem plano para dobrar de tamanho (de novo) em 5 anos, segundo o CEO",
-    "url": "https://agfeed.com.br/videos/aglideres/aglideres-ourofino-saude-animal-tem-plano-para-dobrar-de-tamanho-de-novo-em-5-anos-segundo-o-ceo",
-    "resumo": "Kleber Gomes, que lidera a Ourofino Saúde Animal, diz não temer as barreiras aos antimicrobianos e projeta crescimento acelerado",
-    "fonte": "AgFeed",
-    "data": "2026-11-27T19:29:44.837Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "44ec3e7eef1219f8",
-    "manchete": "Entidades defendem renovação do E32, enquanto Santander aponta sobreoferta no etanol",
-    "url": "https://agfeed.com.br/negocios/entidades-defendem-renovacao-do-e32-enquanto-santander-aponta-sobreoferta-no-etanol",
-    "resumo": "Os boom das usinas de etanol deve pressionar os preços do combustível em 2027 e gerar um excedente anual de 4 bilhões de litros em 2028/2029",
-    "fonte": "AgFeed",
-    "data": "2026-11-27T19:29:44.836Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "a654c016925460a2",
-    "manchete": "A Fictor captou R$ 4 bilhões, aplicou menos de 10% no agro e virou caso de polícia A Fictor captou R$ 4 bilhões, aplicou menos de 10% no agro e virou caso de polícia",
-    "url": "https://agfeed.com.br/financas/a-fictor-captou-r-4-bilhoes-aplicou-menos-de-10-no-agro-e-virou-caso-de-policia",
-    "resumo": "Caso Fictor: grupo captou R$ 4 bilhões com promessa de investimentos em grãos, mas aplicou menos de 10% no agronegócio",
-    "fonte": "AgFeed",
-    "data": "2026-11-27T19:29:44.836Z",
-    "tags_tema": [
-      "Fundraising"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
     "id": "af339895260d72c5",
     "manchete": "BlaBlaCar vira a chave e acelera busca por receitas no Brasil",
     "url": "https://neofeed.com.br/startups/blablacar-vira-a-chave-e-acelera-busca-por-receitas-no-brasil/",
@@ -10131,18 +10139,6 @@
     "resumo": "O ex-presidente Jair Bolsonaro (PL) apresentou uma melhora clínica discreta, mas segue sem ter expectativa de alta hospitalar, segundo boletim médico do hospital DF Star divulgado nesta terça-feira, 24. Segundo o boletim, o ex-presidente apresentou sinais iniciais de restabelecimento do trânsito intestinal. O…",
     "fonte": "Money Times",
     "data": "2026-11-24T18:37:20.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "4482e92c08cb6213",
-    "manchete": "Jensen Huang volta à Nvidia: os CEOs que deixaram o cargo e retornaram ao comando",
-    "url": "https://www.moneytimes.com.br/jensen-huang-volta-a-nvidia-os-ceos-que-deixaram-o-cargo-e-retornaram-ao-comando-mlem/",
-    "resumo": "Após ter um caso com uma suposta espiã chinesa, Jensen Huang foi reintegrado ao comando da Nvidia nesta segunda-feira (23) — essa, no entanto, não é a primeira vez que um presidente executivo deixa o cargo e volta algum tempo depois. Apesar da polêmica, Huang foi bem recepcionado pelos funcionários e pelo próprio…",
-    "fonte": "Money Times",
-    "data": "2026-11-24T18:26:55.000Z",
     "tags_tema": [],
     "tags_empresa": [],
     "relevante": true,
