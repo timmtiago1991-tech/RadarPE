@@ -1,5 +1,125 @@
 [
   {
+    "id": "c3e2e8388d1cfe57",
+    "manchete": "Conselhos ao meu filho",
+    "url": "https://braziljournal.com/conselhos-ao-meu-filho",
+    "resumo": "Meu querido filho, Nunca chorei tanto quanto no dia em que você nasceu. Depois de nove meses sonhando em te conhecer, ter você no colo foi a minha maior emoção.",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-13T09:50:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "39f178bb19122b07",
+    "manchete": "EDITORIAL. Congresso Nacional, da reflexão ao reflexo",
+    "url": "https://braziljournal.com/editorial-congresso-nacional-da-reflexao-ao-reflexo",
+    "resumo": "No longo, gradual e aparentemente irreversível processo de deterioração institucional do Brasil, a semana passada produziu um capítulo à parte. Os presidentes Hugo Motta e Davi Alcolumbre tratoraram o regimento para aprovar tudo que o Governo queria – sem respeito ao processo legislativo, sem reflexão, e sem vergonha…",
+    "fonte": "Brazil Journal",
+    "data": "2026-12-13T09:50:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "e0eae84f4730896f",
+    "manchete": "Agora na primeira divisão dos grãos, sorgo motiva corrida de genéticas e multiplicadoras de sementes",
+    "url": "https://agfeed.com.br/negocios/agora-na-primeira-divisao-dos-graos-sorgo-motiva-corrida-de-geneticas-e-multiplicadoras-de-sementes",
+    "resumo": "O sorgo consolidou-se como uma cultura de “primeira divisão”, com saltos de produção, produtividade e, especialmente, demanda e margens.",
+    "fonte": "AgFeed",
+    "data": "2026-12-13T09:05:11.587Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "9ec778ec43244d61",
+    "manchete": "“Temos a meta de dobrar em 5 anos, então precisamos acelerar”",
+    "url": "https://agfeed.com.br/videos/speedcast/congresso-do-algodao-2026/temos-a-meta-de-dobrar-em-5-anos-entao-precisamos-acelerar",
+    "resumo": "CEO da Globachem, Koen Quaghebeur detalha a estratégia da empresa belga, que fatura US$ 350 milhões e espera chegar a US$ 1 bi em dez anos",
+    "fonte": "AgFeed",
+    "data": "2026-12-13T09:05:11.584Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "2ae3c95a19e1b43b",
+    "manchete": "Lula embarca para o G20 e deve defender multilateralismo, comércio e ação climática",
+    "url": "https://www.infomoney.com.br/mundo/lula-embarca-para-o-g20-e-deve-defender-multilateralismo-comercio-e-acao-climatica/",
+    "resumo": "Reunião de cúpula do G20 acntece em Miami, na Flórida",
+    "fonte": "InfoMoney",
+    "data": "2026-12-13T09:00:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "9ceda3d539d80a0f",
+    "manchete": "FIIs têm desconto maior que na pandemia; gestores veem oportunidade em 2027",
+    "url": "https://www.infomoney.com.br/onde-investir/fiis-desconto-maior-que-pandemia-onde-investir-2027/",
+    "resumo": "No Onde Investir InfoMoney 2027, gestores do Pátria e da XP apontam fundamentos sólidos em logística e escritórios, mas pedem disciplina e alertam para um início de ano difícil nos shoppings",
+    "fonte": "InfoMoney",
+    "data": "2026-12-13T08:00:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "9104931ede912caa",
+    "manchete": "Jaqueta de Michael Jackson usada em “Thriller” é leiloada por US$ 13,3 milhões",
+    "url": "https://www.infomoney.com.br/business/global/jaqueta-de-michael-jackson-usada-em-thriller-e-leiloada-por-us-133-milhoes/",
+    "resumo": "Peça bate recorde como a roupa usada em um videoclipe mais cara já vendida em leilão; valor supera em sete vezes o preço alcançado em 2011",
+    "fonte": "InfoMoney",
+    "data": "2026-12-13T08:00:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "9d295d8f3c261295",
+    "manchete": "Em meio à tensão no Golfo Pérsico, museu Guggenheim de US$ 1 bilhão abre as portas",
+    "url": "https://www.infomoney.com.br/business/global/em-meio-a-tensao-no-golfo-persico-museu-guggenheim-de-us-1-bilhao-abre-as-portas/",
+    "resumo": "Projetado por Frank Gehry, o novo museu de Abu Dhabi levou duas décadas para ficar pronto e foi inaugurado após meses de ataques iranianos e ameaças de uma nova guerra na região",
+    "fonte": "InfoMoney",
+    "data": "2026-12-13T08:00:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "905d241ee36d269b",
+    "manchete": "Por que a Kodak está trazendo de volta uma tecnologia de quase 100 anos?",
+    "url": "https://www.infomoney.com.br/mercados/por-que-a-kodak-esta-trazendo-de-volta-uma-tecnologia-de-quase-100-anos/",
+    "resumo": "A empresa anunciou que retomará a produção de microfilmes, em meio ao crescente interesse por registros analógicos diante das preocupações com ataques cibernéticos e perda de dados",
+    "fonte": "InfoMoney",
+    "data": "2026-12-13T08:00:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "13c98377b7f98673",
+    "manchete": "Como o Brasil se tornou um laboratório de inovação para a Diageo",
+    "url": "https://www.infomoney.com.br/business/diageo-brasil-laboratorio-inovacao/",
+    "resumo": "Da criação de um gim inspirado na cultura carioca ao desenvolvimento de uma tecnologia contra bebidas falsificadas, mercado brasileiro influencia a estratégia global da multinacional",
+    "fonte": "InfoMoney",
+    "data": "2026-12-13T08:00:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
     "id": "f79dcd418df9311f",
     "manchete": "“O Brasil será líder mundial na produção de milho”, diz CEO global da Barchart",
     "url": "https://agfeed.com.br/negocios/o-brasil-sera-lider-mundial-na-producao-de-milho-diz-ceo-global-da-barchart",
@@ -5955,32 +6075,6 @@
     "importancia": 3
   },
   {
-    "id": "7682e87f69e2c6f6",
-    "manchete": "Netafim muda de mãos e grupo espanhol passa a controlar a empresa avaliada em US$ 1,2 bi",
-    "url": "https://agfeed.com.br/negocios/netafim-muda-de-maos-e-grupo-espanhol-passa-a-controlar-a-empresa-avaliada-em-us-12-bi",
-    "resumo": "Mexicana Orbia anunciou que vendeu participação de 80% que tinha na gigante de irrigação Netafim. MatHolding, da Espanha, fica com 70%",
-    "fonte": "AgFeed",
-    "data": "2026-12-04T19:09:51.069Z",
-    "tags_tema": [
-      "Private Equity"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "b55668c8ad5960c5",
-    "manchete": "Vittia pula cerca da agricultura e mira mercado de R$ 12 bilhões nos rebanhos Vittia pula cerca da agricultura e mira mercado de R$ 12 bilhões nos rebanhos",
-    "url": "https://agfeed.com.br/negocios/vittia-pula-cerca-da-agricultura-e-mira-mercado-de-r-12-bilhoes-nos-rebanhos",
-    "resumo": "A Vittia está direcionando parte de sua estrutura de pesquisa e desenvolvimento de produtos biológicos para uma nova frente, a saúde animal.",
-    "fonte": "AgFeed",
-    "data": "2026-12-04T19:09:51.069Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
     "id": "f47fdaa78662a650",
     "manchete": "Bill Gates entrega um roteiro de sete passos para evitar o caos social com a IA",
     "url": "https://neofeed.com.br/inovacao/bill-gates-entrega-um-roteiro-de-sete-passos-para-evitar-o-caos-social-com-a-ia/",
@@ -6332,30 +6426,6 @@
     "resumo": "O anúncio da segunda etapa do ajuste fiscal deve ficar para segunda-feira (7), sinalizaram assessores próximos ao presidente da Câmara, Hugo Motta (Republicanos-PB). Havia uma expectativa de que o novo pacote fosse apresentado nesta sexta-feira (4), mas ainda persiste um impasse sobre quais medidas serão adotadas.…",
     "fonte": "Money Times",
     "data": "2026-12-04T16:45:14.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "84c63df5780233bd",
-    "manchete": "O sinal da John Deere para 2027: recuperação sim, mas mais lenta do que o esperado",
-    "url": "https://agfeed.com.br/negocios/o-sinal-da-john-deere-para-2027-recuperacao-sim-mas-mais-lenta-do-que-o-esperado",
-    "resumo": "John Deere prevê recuperação lenta do mercado de máquinas agrícolas em 2027, com crescimento nos EUA e estabilidade no Brasil e no mundo",
-    "fonte": "AgFeed",
-    "data": "2026-12-04T10:38:13.719Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "b480d21f91320634",
-    "manchete": "Os projetos da Petrobras para os fertilizantes no plano de R$ 720 bilhões",
-    "url": "https://agfeed.com.br/negocios/os-projetos-da-petrobras-para-os-fertilizantes-no-plano-de-r-720-bilhoes",
-    "resumo": "Plano de Negócios da Petrobras prevê grandes investimentos até 2031 e uma rubrica mais modesta para o setor de fertilizantes.",
-    "fonte": "AgFeed",
-    "data": "2026-12-04T10:38:13.719Z",
     "tags_tema": [],
     "tags_empresa": [],
     "relevante": true,
@@ -10066,85 +10136,6 @@
     "resumo": "A S&#38;P revisou a perspectiva do rating de crédito da França de “estável” para “negativa” nesta sexta-feira, citando as crescentes pressões orçamentárias, já que o fraco crescimento econômico e os custos mais elevados com juros tornam mais difícil reduzir o déficit. A agência de classificação de risco manteve o…",
     "fonte": "Money Times",
     "data": "2026-11-28T12:21:57.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "069886020eb309f8",
-    "manchete": "Lojistas avaliam reduzir expediente, mas donas de shoppings 'não querem papo'",
-    "url": "https://www.moneytimes.com.br/lojistas-avaliam-reduzir-expediente-mas-donas-de-shoppings-nao-querem-papo-jcav/",
-    "resumo": "Com o fim da escala 6&#215;1, a principal saída para boa parte do comércio será reduzir o horário de funcionamento alguns dias por semana, ou simplesmente fechar as portas nos dias de vendas menores. Essa saída, entretanto, deve funcionar apenas para o varejo de rua. Nos shopping centers, o expediente vai de segunda a…",
-    "fonte": "Money Times",
-    "data": "2026-11-28T12:13:17.000Z",
-    "tags_tema": [
-      "Economia Real"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "5ee1d2efa14dc21d",
-    "manchete": "OPINIÃO. Toda sucessão deve ser conversada. Foque na TIR da união familiar",
-    "url": "https://braziljournal.com/opiniao-toda-sucessao-deve-ser-conversada-foque-na-tir-da-uniao-familiar",
-    "resumo": "Em operações de compra e venda de participações societárias, os chamados M&As, nós, advogados, gastamos um bom tempo discutindo o acordo de acionistas. Quem manda na sociedade, como entrar e sair dela e o que acontece se os sócios não se entenderem. Como bem resume Paulo Cezar Aragão, a esperança, depois de tanto…",
-    "fonte": "Brazil Journal",
-    "data": "2026-11-28T08:44:00.000Z",
-    "tags_tema": [
-      "M&A"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "b1f8cf423f9ffc50",
-    "manchete": "Trabuco tem o atual Congresso a favor, mas há dúvida sobre o próximo e a sua autonomia",
-    "url": "https://neofeed.com.br/poder/trabuco-tem-o-atual-congresso-a-favor-mas-ha-duvida-sobre-o-proximo-e-a-sua-autonomia/",
-    "resumo": "Luiz Carlos Trabuco é visto como crucial para articular apoio no Congresso e aprovar ajustes fiscais no governo Lula, mas enfrenta algum ceticismo dentro do PT, da esquerda e em alas da oposição",
-    "fonte": "NeoFeed",
-    "data": "2026-11-28T03:16:18.227Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "c827245217d74c35",
-    "manchete": "Mubadala anuncia OPA para chegar a 45% da Kepler Weber",
-    "url": "https://braziljournal.com/breaking-mubadala-anuncia-opa-para-chegar-a-45-da-kepler-weber",
-    "resumo": "O Mubadala Capital acaba de anunciar uma oferta pública para comprar até 35% do capital da Kepler Weber, a maior fabricante de equipamentos para armazenagem de grãos da América Latina. A gestora de ativos alternativos do fundo soberano de Abu Dhabi está oferecendo R$ 7,50 por ação – um prêmio de 0,9% em relação ao…",
-    "fonte": "Brazil Journal",
-    "data": "2026-11-28T03:16:00.000Z",
-    "tags_tema": [
-      "Private Equity",
-      "IPO/Mercado de Capitais"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "95572aec8d230a29",
-    "manchete": "Dia de Sorte: confira o resultado do concurso 1358 sorteado nesta sexta-feira (27)",
-    "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1358-sorteado-nesta-sexta-feira-27/",
-    "resumo": "O prêmio estimado para este concurso era de R$ 300 mil",
-    "fonte": "InfoMoney",
-    "data": "2026-11-28T00:31:31.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "fbdc7d2b0b3a3f7a",
-    "manchete": "Lotofácil hoje, concurso 3840: confira o resultado sorteado nesta sexta-feira (27)",
-    "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3840-confira-o-resultado-sorteado-nesta-sexta-feira-27/",
-    "resumo": "O prêmio estimado para este concurso era de R$ 8,5 milhões",
-    "fonte": "InfoMoney",
-    "data": "2026-11-28T00:14:46.000Z",
     "tags_tema": [],
     "tags_empresa": [],
     "relevante": true,
