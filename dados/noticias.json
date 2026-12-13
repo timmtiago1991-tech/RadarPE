@@ -1,5 +1,363 @@
 [
   {
+    "id": "f79dcd418df9311f",
+    "manchete": "“O Brasil será líder mundial na produção de milho”, diz CEO global da Barchart",
+    "url": "https://agfeed.com.br/negocios/o-brasil-sera-lider-mundial-na-producao-de-milho-diz-ceo-global-da-barchart",
+    "resumo": "CEO global da Barchart, Mark Haraburda, mostra otimismo com etanol de milho no Brasil e prevê \"milhões de dólares\" em investimentos no País",
+    "fonte": "AgFeed",
+    "data": "2026-12-13T02:01:56.021Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "69d9c56fd1df423f",
+    "manchete": "Justiça manda arrecadar patrimônio de ex-rei do algodão – e autoriza até uso de força policial",
+    "url": "https://agfeed.com.br/negocios/justica-manda-arrecadar-patrimonio-de-ex-rei-do-algodao-e-autoriza-ate-uso-de-forca-policial",
+    "resumo": "Justiça determina arrecadação dos bens do Grupo Pupin, com autorização para força policial, em falência com R$ 7,27 bilhões em créditos",
+    "fonte": "AgFeed",
+    "data": "2026-12-13T02:01:56.021Z",
+    "tags_tema": [
+      "RJ/EJ"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "8ccd520cefa8429d",
+    "manchete": "“Com a inflação, o têxtil é o primeiro a ser prejudicado”",
+    "url": "https://agfeed.com.br/videos/speedcast/congresso-do-algodao-2026/com-a-inflacao-o-textil-e-o-primeiro-a-ser-prejudicado",
+    "resumo": "Diretor de algodão da ADM, Alex Kurre alerta para o risco de a inflação causada pela alta do petróleo impactar a demanda pelo algodão",
+    "fonte": "AgFeed",
+    "data": "2026-12-13T02:01:56.017Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "3d66b240125bdc54",
+    "manchete": "Um político \"produtor rural\": Domingos Neto é escolhido para o Ministério da Agricultura",
+    "url": "https://agfeed.com.br/economia/um-poitico-produtor-rural-domingos-neto-e-escolhido-para-o-ministerio-da-agricultura",
+    "resumo": "Deputado Federal pelo PSD do Ceará, Domingos Neto foi o escolhido pelo presidente Lula para ser ministro da Agricultura no próximo mandato",
+    "fonte": "AgFeed",
+    "data": "2026-12-13T02:01:56.015Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "a86488a5fdf9fcf3",
+    "manchete": "CPR escapa do pacote fiscal e deve ganhar ainda mais relevância no crédito do agro CPR escapa do pacote fiscal e deve ganhar ainda mais relevância no crédito do agro",
+    "url": "https://agfeed.com.br/financas/cpr-escapa-do-pacote-fiscal-e-deve-ganhar-ainda-mais-relevancia-no-credito-do-agro",
+    "resumo": "CPR ganha espaço no crédito rural após ficar fora da nova taxação de LCA e CRA; emissões cresceram 90% em 2026 e podem disparar em 2027",
+    "fonte": "AgFeed",
+    "data": "2026-12-13T02:01:56.015Z",
+    "tags_tema": [
+      "Dívida/Debêntures"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "3725405cb3f696d9",
+    "manchete": "Aleijadinho no Vaticano e os novos caminhos da diplomacia cultural brasileira",
+    "url": "https://neofeed.com.br/finde/aleijadinho-no-vaticano-e-os-novos-caminhos-da-diplomacia-cultural-brasileira/",
+    "resumo": "Com o apoio de empresas como Stellantis e Nubank, o Itamaraty busca projetar no exterior a diversidade da produção artística e intelectual do Brasil e romper com os estereótipos que ainda reduzem o país ao carnaval e ao futebol",
+    "fonte": "NeoFeed",
+    "data": "2026-12-13T02:01:51.923Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "8e2b64daa15e085b",
+    "manchete": "Rafael Pavarotti, o paraense que mudou o olhar da moda",
+    "url": "https://neofeed.com.br/finde/rafael-pavarotti-o-paraense-que-mudou-o-olhar-da-moda/",
+    "resumo": "Fotógrafo de grifes como Dior, Chanel e Balmain e de estrelas como Madonna, Beyoncé e Rihanna, aos 33 anos ele é o primeiro brasileiro a ter uma exposição individual no Museu de Artes Decorativas, em Paris",
+    "fonte": "NeoFeed",
+    "data": "2026-12-13T02:01:51.923Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "b5982145d653d6e4",
+    "manchete": "O conselho de Meligeni: “É preciso ter mais cuidado na fase boa do que na ruim” (e não é sobre tênis)",
+    "url": "https://neofeed.com.br/finde/o-conselho-de-meligeni-e-preciso-ter-muito-mais-cuidado-na-fase-boa-do-que-na-ruim-e-nao-e-sobre-tenis/",
+    "resumo": "O tênis brasileiro ascendeu com força nos últimos anos com nomes como Bia Haddad e João Fonseca. Ao NeoFeed, Fernando Meligeni fala das armadilhas de se investir mal o dinheiro que está sendo direcionado para o esporte",
+    "fonte": "NeoFeed",
+    "data": "2026-12-13T02:01:51.922Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "cdd7947f7e3ee394",
+    "manchete": "Como Flávia Brunelli transformou o porco Duroc no “Wagyu dos suínos”",
+    "url": "https://neofeed.com.br/finde/como-flavia-brunelli-transformou-o-porco-duroc-no-wagyu-dos-suinos/",
+    "resumo": "A fundadora da Del Veneto adaptou à carne suína cortes nobres bovinos com o \"Wagyu dos suínos\" e conquistou restaurantes da alta gastronomia brasileira",
+    "fonte": "NeoFeed",
+    "data": "2026-12-13T02:01:51.922Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "0e5ce4f3110d7186",
+    "manchete": "Canadá e Índia concluem negociações de acordo bilionário de livre comércio",
+    "url": "https://www.infomoney.com.br/mundo/canada-e-india-concluem-negociacoes-de-acordo-bilionario-de-livre-comercio/",
+    "resumo": "Acordo prevê a redução ou eliminação de tarifas sobre mais de 95% do comércio entre os dois países",
+    "fonte": "InfoMoney",
+    "data": "2026-12-12T23:02:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "5b910a0ff760dfb3",
+    "manchete": "Turista do Rio é esfaqueado na rua Augusta, em SP; suspeito é preso",
+    "url": "https://www.infomoney.com.br/brasil/turista-do-rio-e-esfaqueado-na-rua-augusta-em-sp-suspeito-e-preso/",
+    "resumo": "No momento da prisão, ele estava com as mesmas roupas que utilizava durante o crime",
+    "fonte": "InfoMoney",
+    "data": "2026-12-12T22:57:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "90eaf9054de8a560",
+    "manchete": "Houthis reivindicam 5 ataques contra Arábia Saudita a instalações de óleo e gás",
+    "url": "https://www.infomoney.com.br/mundo/houthis-reivindicam-5-ataques-contra-arabia-saudita-a-instalacoes-de-oleo-e-gas/",
+    "resumo": "O grupo ameaçou ampliar o alcance de suas ofensivas até que os sauditas interrompam os ataques contra o território iemenita",
+    "fonte": "InfoMoney",
+    "data": "2026-12-12T22:47:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "a0f457bd5f3a3276",
+    "manchete": "Gravura 'A Grande Onda' é leiloada por R$ 16 mi; entenda o que a torna emblemática",
+    "url": "https://www.infomoney.com.br/mundo/gravura-a-grande-onda-e-leiloada-por-r-16-mi-entenda-o-que-a-torna-emblematica/",
+    "resumo": "Este é um valor recorde para uma gravura japonesa vendida em um leilão",
+    "fonte": "InfoMoney",
+    "data": "2026-12-12T22:43:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "fd37ead7df0db237",
+    "manchete": "Quem era o policial morto a tiros após reagir a assalto na Castello Branco",
+    "url": "https://www.infomoney.com.br/brasil/quem-era-o-policial-morto-a-tiros-apos-reagir-a-assalto-na-castello-branco/",
+    "resumo": "De acordo com o Sindicato dos Policiais Penais de São Paulo (Sinppenal), a vítima atuava na Base de Escolta de Santana",
+    "fonte": "InfoMoney",
+    "data": "2026-12-12T22:22:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "f9336cfe996d595a",
+    "manchete": "Milhares de pessoas protestam contra os preços das moradias em 18 cidades de Portugal",
+    "url": "https://www.infomoney.com.br/mundo/milhares-de-pessoas-protestam-contra-os-precos-das-moradias-em-18-cidades-de-portugal/",
+    "resumo": "Os organizadores pedem mais construção de moradias públicas",
+    "fonte": "InfoMoney",
+    "data": "2026-12-12T22:12:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "729f37d142914baf",
+    "manchete": "Trump assina lei que garante financiamento público para evitar paralisação do governo",
+    "url": "https://www.infomoney.com.br/mundo/trump-assina-lei-que-garante-financiamento-publico-para-evitar-paralisacao-do-governo/",
+    "resumo": "Com 82 votos a favor e 14 contra, os senadores deram luz verde, poucas horas antes do prazo final em que expirava o financiamento governamental, ao projeto de lei elaborado pela Câmara dos Deputados",
+    "fonte": "InfoMoney",
+    "data": "2026-12-12T21:56:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "3a2949647f7b03e4",
+    "manchete": "Michelle rebate cobrança de Flávio por apoio a Marinho e diz estar cuidando do marido",
+    "url": "https://www.infomoney.com.br/politica/michelle-rebate-cobranca-de-flavio-por-apoio-a-marinho-e-diz-estar-cuidando-do-marido/",
+    "resumo": "Senador questionou a lealdade da ex-primeira-dama a Bolsonaro em meio à disputa pela presidência do Senado e do agravamento da crise no PL",
+    "fonte": "InfoMoney",
+    "data": "2026-12-12T21:15:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "5b308a4f5920bd04",
+    "manchete": "Policial penal reage a assalto e é morto a tiros na rodovia Castello Branco",
+    "url": "https://www.infomoney.com.br/brasil/policial-penal-reage-a-assalto-e-e-morto-a-tiros-na-rodovia-castello-branco/",
+    "resumo": "Ele estava à paisana, em uma moto, quando foi abordado por três criminosos em duas motos",
+    "fonte": "InfoMoney",
+    "data": "2026-12-12T21:07:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "538e68c30ddcd67a",
+    "manchete": "Vance dirá a líderes empresariais que Trump 'venceu debate' sobre imigração",
+    "url": "https://www.infomoney.com.br/mundo/vance-dira-a-lideres-empresariais-que-trump-venceu-debate-sobre-imigracao/",
+    "resumo": "Segundo trechos do discurso divulgados por seu gabinete, o vice-presidente afirmará que Trump mudou o tom do debate sobre imigração entre os diferentes partidos políticos",
+    "fonte": "InfoMoney",
+    "data": "2026-12-12T20:54:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "54ff0e81b9526394",
+    "manchete": "O mercado esperava ministros, recebeu Zeca Pagodinho e torcida pelo Palmeiras: o que Lula sinalizou na live",
+    "url": "https://www.moneytimes.com.br/o-mercado-esperava-ministros-recebeu-zeca-pagodinho-e-torcida-pelo-palmeiras-o-que-lula-sinalizou-na-live-jcav/",
+    "resumo": "A imprensa brasileira passou parte do sábado (12) de olho na transmissão ao vivo do presidente Luiz Inácio Lula da Silva (PT) com o deputado federal André Janones. A expectativa, mencionada inclusive pelo próprio presidente, era pelo anúncio dos ministros que integrarão o próximo governo. O que se viu, porém, foi uma…",
+    "fonte": "Money Times",
+    "data": "2026-12-12T16:24:34.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "edda2924897835ba",
+    "manchete": "Lula termina live sem anúncios de ministros; definição fica para a próxima semana",
+    "url": "https://www.moneytimes.com.br/lula-termina-live-sem-anuncios-de-ministros-definicao-fica-para-a-proxima-semana-jcav/",
+    "resumo": "Quem acompanhou a transmissão ao vivo do presidente Luiz Inácio Lula da Silva (PT) com o deputado federal André Janones neste sábado (12) à espera do anúncio de novos ministros terá de esperar mais alguns dias. Desde o início da live, a expectativa em torno da divulgação dos nomes que integrarão o próximo governo foi…",
+    "fonte": "Money Times",
+    "data": "2026-12-12T16:10:51.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "78be6ccb9f783652",
+    "manchete": "‘Vamos parar de falar bobagem’: Lula rebate críticas de empresários ao fim da escala 6&#215;1 e rejeita adiamento",
+    "url": "https://www.moneytimes.com.br/vamos-parar-de-falar-bobagem-lula-rebate-criticas-de-empresarios-ao-fim-da-escala-6x1-e-rejeita-adiamento-jcav/",
+    "resumo": "O presidente Luiz Inácio Lula da Silva (PT) rebateu, neste sábado (12), as críticas de empresários ao fim da escala de trabalho 6&#215;1 e descartou a necessidade de adiar a entrada em vigor das novas regras. Durante uma transmissão ao vivo com o deputado federal André Janones, Lula criticou a judicialização do tema…",
+    "fonte": "Money Times",
+    "data": "2026-12-12T15:28:35.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "2c157fd222493d71",
+    "manchete": "Lula diz que ajuste fiscal é para ter ‘mais dinheiro sobrando’ e descarta mexer na Previdência",
+    "url": "https://www.moneytimes.com.br/lula-diz-que-ajuste-fiscal-e-para-ter-mais-dinheiro-sobrando-e-descarta-mexer-nos-beneficios-da-previdencia-jcav/",
+    "resumo": "O presidente Luiz Inácio Lula da Silva (PT) defendeu, neste sábado (12), o pacote de ajuste fiscal e afirmou que as medidas têm como objetivo abrir espaço no Orçamento da União para ampliar os investimentos públicos. O petista, no entanto, voltou a descartar mudanças que comprometam os benefícios sociais e os ganhos…",
+    "fonte": "Money Times",
+    "data": "2026-12-12T15:20:39.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "5f8874cd382fb9af",
+    "manchete": "Eli Lilly quer colocar o Brasil no top 5 e aposta no Mounjaro",
+    "url": "https://www.moneytimes.com.br/a-elly-lilly-ve-brasil-como-estrategico-e-quer-pais-em-seu-top-5-jcav/",
+    "resumo": "O que começou como uma revolução nos consultórios médicos rapidamente se transformou em um fenômeno de negócios trilionário, redesenhando o mapa da indústria farmacêutica global. No centro dessa transformação está a americana Eli Lilly, que surfou essa onda como ninguém e agora faz as contas para dar o próximo grande…",
+    "fonte": "Money Times",
+    "data": "2026-12-12T14:43:52.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "f1372d5ea3d2235b",
+    "manchete": "Comida mais barata, contas mais caras: o efeito colateral da reforma tributária em 2027 na inflação",
+    "url": "https://www.moneytimes.com.br/comida-mais-barata-contas-mais-caras-o-efeito-colateral-da-reforma-tributaria-em-2027-na-inflacao-jcav/",
+    "resumo": "A reforma tributária pode se tornar mais um fator de pressão sobre a inflação brasileira em 2027. Em relatório divulgado recentemente, o Itaú BBA estima que a substituição do PIS/Cofins pela Contribuição sobre Bens e Serviços (CBS) deve acrescentar 0,55 ponto percentual ao Índice Nacional de Preços ao Consumidor Amplo…",
+    "fonte": "Money Times",
+    "data": "2026-12-12T14:13:35.000Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "5fc73631eaa87adb",
+    "manchete": "O que é o Brasil fora da Faria Lima?",
+    "url": "https://www.moneytimes.com.br/o-que-e-o-brasil-fora-da-faria-lima/",
+    "resumo": "Eu não sei de que forma você interpreta a pergunta que eu faço no título da coluna de hoje, mas entenda: ela não é pejorativa nem tem uma resposta curta e direta. Mas ela, enquanto pergunta, é essencial que seja feita continuamente para quem investe, trabalha no mercado ou tem interesse no mercado financeiro. Porque…",
+    "fonte": "Money Times",
+    "data": "2026-12-12T14:00:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "fdec3dd2df62fdba",
+    "manchete": "Senado dos EUA aprova projeto para evitar paralisação do governo e envia texto à Trump",
+    "url": "https://www.moneytimes.com.br/senado-dos-eua-aprova-projeto-para-evitar-paralisacao-do-governo-e-envia-texto-a-trump-jcav/",
+    "resumo": "O Senado dos Estados Unidos aprovou um projeto de lei para manter o governo em funcionamento e evitar a paralisação de serviços públicos poucas horas antes do fim do prazo, à meia-noite desta sábado, 12. A proposta foi aprovada por 82 votos a 14 e agora segue para sanção do presidente Donald Trump, que já [&#8230;]",
+    "fonte": "Money Times",
+    "data": "2026-12-12T13:35:18.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "49652651293bfe27",
+    "manchete": "Inadimplência cresce mais que carteiras dos FIDCs e impõe desafio à expansão do crédito",
+    "url": "https://www.moneytimes.com.br/inadimplencia-cresce-mais-que-carteiras-dos-fidcs-e-impoe-desafio-a-expansao-do-credito-jcav/",
+    "resumo": "O estoque de direitos creditórios com mais de 90 dias de atraso nos Fundos de Investimento em Direitos Creditórios (FIDCs) cresceu 32,8% em outubro ante o mesmo mês do ano passado. No período, as carteiras de crédito dos fundos avançaram 18,7%. O aumento da inadimplência, portanto, foi quase duas vezes superior ao da…",
+    "fonte": "Money Times",
+    "data": "2026-12-12T13:30:28.000Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "dee651f7c6c3c743",
+    "manchete": "Flávio Bolsonaro está isolado e família perde influência, diz Financial Times",
+    "url": "https://www.moneytimes.com.br/flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times-jcav/",
+    "resumo": "O senador Flávio Bolsonaro enfrenta dificuldades para manter a influência da família sobre a direita brasileira enquanto permanece nos Estados Unidos, segundo análise publicada pelo jornal britânico Financial Times neste sábado, 12. Em artigo intitulado \"A insuportável solidão de Flávio Bolsonaro\", o jornal aponta que…",
+    "fonte": "Money Times",
+    "data": "2026-12-12T13:24:30.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
     "id": "1cedb8f36ce60b09",
     "manchete": "ARTIGO - Amazônia arde às vésperas da entrada em vigência da EUDR",
     "url": "https://agfeed.com.br/campo-das-ideias/artigo-amazonia-arde-as-vesperas-da-entrada-em-vigencia-da-eudr",
@@ -6004,42 +6362,6 @@
     "importancia": 3
   },
   {
-    "id": "b1a0d16893099c75",
-    "manchete": "A receita da MSD para o Brasil fabricar o segundo remédio mais vendido do mundo",
-    "url": "https://neofeed.com.br/negocios/a-receita-da-msd-para-o-brasil-fabricar-o-segundo-remedio-mais-vendido-do-mundo/",
-    "resumo": "Farmacêutica americana Merck, dona do remédio Keytruda, vai transferir tecnologia para o Butatan produzir no País. Em troca, terá garantia de fornecimento de parte da demanda. SUS vai gastar R$ 3,9 bi com medicamento oncológico em 2027",
-    "fonte": "AgFeed",
-    "data": "2026-12-04T10:38:13.718Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "e0eae84f4730896f",
-    "manchete": "Agora na primeira divisão dos grãos, sorgo motiva corrida de genéticas e multiplicadoras de sementes",
-    "url": "https://agfeed.com.br/negocios/agora-na-primeira-divisao-dos-graos-sorgo-motiva-corrida-de-geneticas-e-multiplicadoras-de-sementes",
-    "resumo": "O sorgo consolidou-se como uma cultura de “primeira divisão”, com saltos de produção, produtividade e, especialmente, demanda e margens.",
-    "fonte": "AgFeed",
-    "data": "2026-12-04T10:38:13.718Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "9ec778ec43244d61",
-    "manchete": "“Temos a meta de dobrar em 5 anos, então precisamos acelerar”",
-    "url": "https://agfeed.com.br/videos/speedcast/congresso-do-algodao-2026/temos-a-meta-de-dobrar-em-5-anos-entao-precisamos-acelerar",
-    "resumo": "CEO da Globachem, Koen Quaghebeur detalha a estratégia da empresa belga, que fatura US$ 350 milhões e espera chegar a US$ 1 bi em dez anos",
-    "fonte": "AgFeed",
-    "data": "2026-12-04T10:38:13.707Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
     "id": "092679e318ff97fb",
     "manchete": "Na Itaú Asset, uma cesta de ações descontadas na bolsa de valores",
     "url": "https://neofeed.com.br/wealth-management/na-itau-asset-uma-cesta-de-acoes-descontadas-na-bolsa-de-valores/",
@@ -9824,336 +10146,6 @@
     "fonte": "InfoMoney",
     "data": "2026-11-28T00:14:46.000Z",
     "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "5a797f0b9a5e9c3f",
-    "manchete": "Lotomania: confira o resultado do concurso 3004 sorteado nesta sexta-feira (27)",
-    "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3004-sorteado-nesta-sexta-feira-27/",
-    "resumo": "Veja as 20 dezenas sorteadas no concurso 3004 da Lotomania e confira o valor estimado do prêmio",
-    "fonte": "InfoMoney",
-    "data": "2026-11-28T00:11:33.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "9b537f8e42c87c5a",
-    "manchete": "Rede D'Or (RDOR3) antecipa pagamento de R$ 2,1 bilhões em dividendos; confira a data",
-    "url": "https://www.moneytimes.com.br/rede-dor-rdor3-antecipa-pagamento-de-r-21-bilhoes-em-dividendos-confira-a-data/",
-    "resumo": "A Rede D'Or São Luiz (RDOR3) antecipou o pagamento de dividendos intercalares, segundo comunicado divulgado nesta sexta-feira (27). O conselho de administração aprovou a mudança da data de pagamento de 30 de dezembro para 9 de dezembro de 2026. A companhia justificou a decisão pela disponibilidade de caixa. O valor…",
-    "fonte": "Money Times",
-    "data": "2026-11-27T23:17:02.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "035604d817c2b1b3",
-    "manchete": "Bancada do PT na Câmara reafirma apoio a Lula e defende investimentos e redução dos juros",
-    "url": "https://www.moneytimes.com.br/bancada-do-pt-na-camara-reafirma-apoio-a-lula-e-defende-investimentos-e-reducao-dos-juros/",
-    "resumo": "A bancada do PT na Câmara dos Deputados divulgou nota nesta sexta-feira (27) em que defende a exclusão dos investimentos públicos dos limites do arcabouço fiscal, a redução das taxas de juros e a ampliação da tributação sobre os considerados \"super-ricos\". O comunicado foi elaborado após seminário da bancada sobre…",
-    "fonte": "Money Times",
-    "data": "2026-11-27T23:01:13.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "8de481772a1f3c4c",
-    "manchete": "Com bandeira tarifária verde, energia não terá custo extra em dezembro",
-    "url": "https://www.infomoney.com.br/brasil/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro/",
-    "resumo": "Decisão da Aneel reflete condições favoráveis de geração no país",
-    "fonte": "InfoMoney",
-    "data": "2026-11-27T22:58:45.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "bf2cb9ccac03fe9e",
-    "manchete": "B3 e grandes bancos entram na blockchain com a stablecoin Open BRL",
-    "url": "https://braziljournal.com/b3-e-grandes-bancos-entram-na-blockchain-com-a-stablecoin-open-brl",
-    "resumo": "É um marco da tecnologia cripto sendo abraçada pelas finanças tradicionais. A B3 e seis dos maiores bancos do País anunciaram hoje a criação da Open BRL – uma stablecoin atrelada ao real para explorar, em uma mesma infraestrutura compartilhada, os recursos e as aplicações do ativo tokenizado.",
-    "fonte": "Brazil Journal",
-    "data": "2026-11-27T22:39:00.000Z",
-    "tags_tema": [
-      "IPO/Mercado de Capitais"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "32ddea67c25baa82",
-    "manchete": "Herdeiros da Armani consideram comprar pequena participação na grife em operação de venda de ações, dizem fontes",
-    "url": "https://www.moneytimes.com.br/herdeiros-da-armani-consideram-comprar-pequena-participacao-na-grife-em-operacao-de-venda-de-acoes-dizem-fontes/",
-    "resumo": "Os herdeiros do falecido estilista Giorgio Armani estão considerando comprar uma pequena parcela da participação de 15% que está à venda, conforme estipulado no testamento do fundador, afirmaram duas pessoas a par do assunto. A L’Oréal, cuja licença para as fragrâncias, produtos para a pele e maquiagem da Armani é…",
-    "fonte": "Money Times",
-    "data": "2026-11-27T22:30:00.000Z",
-    "tags_tema": [
-      "Private Equity"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "775a76e2681a4003",
-    "manchete": "Padilha deve continuar na Saúde no quarto mandato de Lula, diz Estadão",
-    "url": "https://www.moneytimes.com.br/padilha-deve-continuar-na-saude-no-quarto-mandato-de-lula-diz-estadao/",
-    "resumo": "O ministro da Saúde, Alexandre Padilha, será mantido no cargo no quarto mandato do presidente Luiz Inácio Lula da Silva (PT), segundo fontes ouvidas pelo Estadão. Padilha, filiado ao PT, assumiu o ministério em março do ano passado, no lugar de Nísia Trindade, eleita agora deputada federal. Antes disso, comandava a…",
-    "fonte": "Money Times",
-    "data": "2026-11-27T22:10:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "06e06d9577c3cafd",
-    "manchete": "11 ações do Ibovespa subiram mais de 6% nesta sexta após anúncio de Trabuco",
-    "url": "https://www.infomoney.com.br/mercados/bbas3-rent3-8-acoes-sobem-mais-de-12-e-lideram-ganhos-nesta-sexta-apos-anuncio-de-trabuco/",
-    "resumo": "Ibovespa salta quase 4% e supera os 183 mil pontos após a confirmação de Luiz Carlos Trabuco para o Ministério da Fazenda",
-    "fonte": "InfoMoney",
-    "data": "2026-11-27T22:01:13.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "bc63334315cce055",
-    "manchete": "Por que Petrobras caiu mais de 2% e pressionou o Ibovespa nesta sexta?",
-    "url": "https://www.infomoney.com.br/mercados/por-que-petrobras-petr4-recua-em-dia-de-euforia-no-ibovespa/",
-    "resumo": "Os papéis da petroleira caem mais de 3% na sessão desta sexta-feira",
-    "fonte": "InfoMoney",
-    "data": "2026-11-27T21:52:46.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "520595bff6fb53af",
-    "manchete": "Petróleo registra primeiro ganho semanal em novembro em meio aos temores sobre oferta",
-    "url": "https://www.moneytimes.com.br/petroleo-registra-primeiro-ganho-semanal-em-novembro-por-temores-sobre-oferta-davs/",
-    "resumo": "O petróleo Brent registrou uma ligeira queda nesta sexta-feira (27), mas interrompeu uma sequência de três semanas de perdas para registrar seu primeiro ganho semanal em novembro. A commodity segue pressionada pelos ataques a petroleiros no Estreito de Ormuz e à infraestrutura energética saudita, que alimentaram…",
-    "fonte": "Money Times",
-    "data": "2026-11-27T21:50:43.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "8ce783df7893e313",
-    "manchete": "Petrobras, Vale e Suzano: veja quais ações tiraram euforia do Ibovespa",
-    "url": "https://www.infomoney.com.br/mercados/acoes-ibovespa-quedas-trabuco-27112026/",
-    "resumo": "Os papéis em queda são majoritariamente de exportadoras, que reagem à ao recuo do dólar, que perde cerca de 3% na sessão",
-    "fonte": "InfoMoney",
-    "data": "2026-11-27T21:42:26.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "f2c1ba326732a09b",
-    "manchete": "Por que Ibovespa fechou em leve queda após saltar 7 mil pontos com \"efeito Trabuco\"?",
-    "url": "https://www.infomoney.com.br/mercados/ibovespa-salta-supera-183-mil-pontos-com-confirmacao-de-trabuco-na-fazenda/",
-    "resumo": "\"Compra no boato, vende no fato\": o mercado acionário brasileiro vinha desde a quarta-feira reagindo positivamente a especulações envolvendo a indicação de Trabuco para a pasta",
-    "fonte": "InfoMoney",
-    "data": "2026-11-27T21:36:39.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "570a4a17122f3516",
-    "manchete": "Ibovespa fecha em queda após euforia com Trabuco na Fazenda, mas acumula ganhos de mais de 6% na semana",
-    "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-apos-euforia-com-trabuco-na-fazenda-mas-acumula-ganhos-de-mais-de-6-na-semana-davs/",
-    "resumo": "A bolsa brasileira começou o pregão desta sexta-feira (27) em clima de festa e, nos primeiros minutos do pregão, o Ibovespa disparou 3,86% aos 183.623,17 pontos. A euforia dos investidores foi impulsionada pelo anúncio de que Luiz Carlos Trabuco ocuparia o cargo de ministro da Fazenda a partir de 2027. Porém, a festa…",
-    "fonte": "Money Times",
-    "data": "2026-11-27T21:31:21.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "5a584cc17d740e20",
-    "manchete": "Padilha será mantido à frente da Saúde no quarto mandato de Lula",
-    "url": "https://www.infomoney.com.br/politica/padilha-sera-mantido-a-frente-da-saude-no-quarto-mandato-de-lula/",
-    "resumo": "Ministro ocupa o cargo desde a saída de Nisia Trindade",
-    "fonte": "InfoMoney",
-    "data": "2026-11-27T21:31:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "ff7d75e993b42717",
-    "manchete": "Petróleo registra primeiro ganho semanal em novembro por temores sobre oferta",
-    "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-27112026/",
-    "resumo": "O Brent registrou alta de cerca de 3% na semana, enquanto o WTI registrou queda de 0,9%",
-    "fonte": "InfoMoney",
-    "data": "2026-11-27T21:30:49.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "3cdb20ad7231d2c3",
-    "manchete": "Dino suspende emendas parlamentares de Flávio Bolsonaro",
-    "url": "https://www.moneytimes.com.br/dino-suspende-emendas-parlamentares-de-flavio-bolsonaro/",
-    "resumo": "O ministro do Supremo Tribunal Federal (STF) Flávio Dino suspendeu a execução de emendas parlamentares apresentadas pelo senador Flávio Bolsonaro (PL-RJ) ao Projeto de Lei Orçamentária Anual (Ploa) de 2027. São 14 emendas, totalizando R$ 79,3 milhões. “A fim de resguardar a higidez do devido processo orçamentário e…",
-    "fonte": "Money Times",
-    "data": "2026-11-27T20:57:54.000Z",
-    "tags_tema": [
-      "RJ/EJ"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "6f5eae959a39c248",
-    "manchete": "Taxas dos DIs fecham com fortes baixas após governo Lula confirmar Trabuco na Fazenda",
-    "url": "https://www.moneytimes.com.br/taxas-dos-dis-fecham-com-fortes-baixas-apos-governo-lula-confirmar-trabuco-na-fazenda/",
-    "resumo": "As taxas dos DIs desabaram mais de 70 pontos-base em vários vencimentos nesta sexta-feira, após o governo Lula confirmar que o presidente do conselho de administração do Bradesco, Luiz Carlos Trabuco, será o novo ministro da Fazenda. No fim da tarde a taxa do DI (Depósito Interfinanceiro) para janeiro de 2028 estava…",
-    "fonte": "Money Times",
-    "data": "2026-11-27T20:17:51.000Z",
-    "tags_tema": [
-      "Curva de Juros"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "4c21d7e7046a2207",
-    "manchete": "Dólar recua para os R$ 5,5156 com efeito Trabuco e acumula queda de 7% na semana",
-    "url": "https://www.moneytimes.com.br/dolar-recua-para-os-r-55156-com-efeito-trabuco-e-acumula-queda-de-7-na-semana-davs/",
-    "resumo": "O dólar puxou o freio nesta semana e acumulou queda de 7,07% ao registrar cinco pregões consecutivos de perdas. Nesta sexta-feira (27), a moeda recuou 3,97% frente ao real, encerrando a sessão a R$ R$ 5,5156. A queda da divisa foi na contramão do desempenho do dólar global. Por volta das 17h10, o índice DXY, [&#8230;]",
-    "fonte": "Money Times",
-    "data": "2026-11-27T20:12:14.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "c3428de621090010",
-    "manchete": "Gritos de guerra, meias coloridas e recorde de vendas: por dentro da Black Friday do Mercado Livre (MELI34)",
-    "url": "https://www.moneytimes.com.br/gritos-de-guerra-meias-coloridas-e-recorde-de-vendas-por-dentro-da-black-friday-do-mercado-livre-meli34-bdap/",
-    "resumo": "Na Black Friday, uma das datas mais importantes do ano para o Mercado Livre (MELI34), quem anda pelos corredores do imenso Centro de Distribuição (CD) da empresa, em Cajamar (SP), vê cenas inesperadas: funcionários com os rostos pintados em estilo de guerrilha, a dupla sertaneja Felipe e Rodrigo e outros cantores…",
-    "fonte": "Money Times",
-    "data": "2026-11-27T20:11:31.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "af339895260d72c5",
-    "manchete": "BlaBlaCar vira a chave e acelera busca por receitas no Brasil",
-    "url": "https://neofeed.com.br/startups/blablacar-vira-a-chave-e-acelera-busca-por-receitas-no-brasil/",
-    "resumo": "Maior operação global da startup francesa, com 28 milhões de usuários, a operação acelera o modelo de assinaturas em caronas, os créditos de carbono e a expansão em passagens rodoviárias — mesmo sob resistência das viações tradicionais",
-    "fonte": "NeoFeed",
-    "data": "2026-11-27T19:29:40.239Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "c76ae5440e2b4ecf",
-    "manchete": "OPINIÃO: O cisne negro em Brasília",
-    "url": "https://neofeed.com.br/insiders/opiniao-o-cisne-negro-em-brasilia/",
-    "resumo": "Luiz Carlos Trabuco na Fazenda não estava no meu cenário, nem no rodapé dele, nem na lista das coisas improváveis. Leia o artigo de Walter Maciel",
-    "fonte": "NeoFeed",
-    "data": "2026-11-27T19:29:40.239Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "ef920bf71b98bb04",
-    "manchete": "Regulador valida R$ 97,8 bilhões em obras da Sabesp e reduz incertezas sobre aumento da conta de água",
-    "url": "https://neofeed.com.br/negocios/regulador-valida-r-978-bilhoes-em-obras-da-sabesp-e-reduz-incertezas-sobre-aumento-da-conta-de-agua/",
-    "resumo": "Em meio a um ciclo acelerado de investimentos, Sabesp aguarda a conclusão do processo tarifário pela Arsesp",
-    "fonte": "NeoFeed",
-    "data": "2026-11-27T19:29:40.239Z",
-    "tags_tema": [
-      "Regulação"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "ef8ff7bc1dc31211",
-    "manchete": "Com Trabuco na Fazenda, bancos reabrem a \"temporada de compras\" na bolsa",
-    "url": "https://neofeed.com.br/negocios/com-trabuco-na-fazenda-bancos-reabrem-a-temporada-de-compras-na-bolsa/",
-    "resumo": "Bradesco BBI vê potencial de alta de 30% para ações brasileiras, enquanto Citi e UBS destacam empresas sensíveis aos juros como beneficiadas",
-    "fonte": "NeoFeed",
-    "data": "2026-11-27T19:29:40.239Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "5e99f1b664ee78b3",
-    "manchete": "Euforia com Trabuco ameniza efeito de “PIB negativo” (mas abre brecha para mais pressão sobre o BC)",
-    "url": "https://neofeed.com.br/experts/euforia-com-trabuco-ameniza-efeito-de-pib-negativo-mas-abre-brecha-para-mais-pressao-sobre-o-bc/",
-    "resumo": "Definição do ministro da Fazenda e novas medidas fiscais para conter despesas obrigatórias poderão tirar o foco do estrago que o juro alto vem provocando na economia sem, por ora, levar a inflação à meta",
-    "fonte": "NeoFeed",
-    "data": "2026-11-27T19:29:40.239Z",
-    "tags_tema": [
-      "Economia Real"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "2ecd383c18627a32",
-    "manchete": "Sucateadas, paralisadas e “sem comando”: a dura realidade das agências reguladoras",
-    "url": "https://neofeed.com.br/poder/sucateadas-paralisadas-e-sem-comando-a-dura-realidade-das-agencias-reguladoras/",
-    "resumo": "Agências reguladoras federais enfrentam crise com 46 diretores vagos até 2027, impactando decisões e investimentos essenciais",
-    "fonte": "NeoFeed",
-    "data": "2026-11-27T19:29:40.239Z",
-    "tags_tema": [
-      "Regulação"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "b670e75e5a3778ed",
-    "manchete": "As armadilhas fiscais que Trabuco terá de desativar",
-    "url": "https://neofeed.com.br/economia/as-armadilhas-fiscais-que-trabuco-tera-de-desativar/",
-    "resumo": "Relatório da ARX Investimentos aponta R$ 168 bilhões em estímulos fora da meta primária. Economista da gestora defende ajuste fiscal profundo",
-    "fonte": "NeoFeed",
-    "data": "2026-11-27T19:29:40.238Z",
-    "tags_tema": [
-      "Private Equity"
-    ],
     "tags_empresa": [],
     "relevante": true,
     "importancia": 3
