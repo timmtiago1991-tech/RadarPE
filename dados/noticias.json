@@ -1,5 +1,145 @@
 [
   {
+    "id": "9fcb76510ee3db12",
+    "manchete": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
+    "url": "https://agfeed.com.br/negocios/rrp-bioenergia-do-grupo-piccini-recebe-autorizacao-da-anp-para-dobrar-producao-de-etanol",
+    "resumo": "Com a autorização da ANP, a unidade da RRP em Tapurah (MT) produzirá mais de 1 milhão de litros de etanol de milho por dia",
+    "fonte": "AgFeed",
+    "data": "2026-12-25T01:16:23.188Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "db5b3d440d842f8f",
+    "manchete": "Trump assina memorando para impedir a transferência de empregos qualificados",
+    "url": "https://www.infomoney.com.br/mundo/trump-assina-memorando-para-impedir-a-transferencia-de-empregos-qualificados/",
+    "resumo": "Trump assina memorando para buscar formas de impedir a transferência para o exterior de empregos qualificados",
+    "fonte": "InfoMoney",
+    "data": "2026-12-24T21:30:00.000Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "f3bdf3348cb393ac",
+    "manchete": "Desequilíbrio entre os extremos: diferença de temperatura entre RJ e cidade da Rússia",
+    "url": "https://www.infomoney.com.br/brasil/desequilibrio-entre-os-extremos-diferenca-de-temperatura-entre-rj-e-cidade-da-russia/",
+    "resumo": "No Brasil, as altas temperaturas fizeram o Inmet emitir um aviso de calor extremo, mas tem cidades com - 57,8 °C",
+    "fonte": "InfoMoney",
+    "data": "2026-12-24T21:00:00.000Z",
+    "tags_tema": [
+      "RJ/EJ"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "0df1011eec23ab2e",
+    "manchete": "Lagos da Amazônia brasileira secam em meio à seca impulsionada pelo El Niño",
+    "url": "https://www.infomoney.com.br/brasil/lagos-da-amazonia-brasileira-secam-em-meio-a-seca-impulsionada-pelo-el-nino/",
+    "resumo": "Enquanto grande parte da América do Sul foi atingida por chuvas torrenciais, enchentes e deslizamentos, a Amazônia brasileira sofreu com um longo período de tempo seco",
+    "fonte": "InfoMoney",
+    "data": "2026-12-24T21:00:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "832281c26d84194e",
+    "manchete": "Dia de Sorte: confira o resultado do concurso 1381 sorteado nesta 5ª feira (24)",
+    "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1381-sorteado-nesta-5a-feira-24/",
+    "resumo": "O concurso 1381 do Dia de Sorte foi sorteado nesta quinta-feira (24), em São Paulo",
+    "fonte": "InfoMoney",
+    "data": "2026-12-24T20:30:22.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "391e420bed35daff",
+    "manchete": "Timemania hoje, concurso 2485: confira o resultado sorteado nesta quinta-feira (24)",
+    "url": "https://www.infomoney.com.br/consumo/timemania-hoje-concurso-2485-confira-o-resultado-sorteado-nesta-quinta-feira-24/",
+    "resumo": "O concurso número 2485 da Timemania foi sorteado nesta quinta-feira (25), véspera de Natal, em SP",
+    "fonte": "InfoMoney",
+    "data": "2026-12-24T20:28:08.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "aa8df410246e5e40",
+    "manchete": "Quina hoje, concurso 7195: confira o resultado sorteado nesta 5ª feira (24)",
+    "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7195-confira-o-resultado-sorteado-nesta-5a-feira-24/",
+    "resumo": "Confira o sorteio da véspera de Natal",
+    "fonte": "InfoMoney",
+    "data": "2026-12-24T20:23:05.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "de95c162c139bbb6",
+    "manchete": "Lotofácil hoje, concurso 3863: confira o resultado sorteado nesta 5ª feira (24)",
+    "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3863-confira-o-resultado-sorteado-nesta-5a-feira-24/",
+    "resumo": "O prêmio estimado deste sorteio é de R$ 2.000.000",
+    "fonte": "InfoMoney",
+    "data": "2026-12-24T20:20:09.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "e68d1ce1f0d931e0",
+    "manchete": "Número de mortos em deslizamento de terra no sul do Peru sobe para 64",
+    "url": "https://www.infomoney.com.br/mundo/numero-de-mortos-em-deslizamento-de-terra-no-sul-do-peru-sobe-para-64/",
+    "resumo": "O novo número divulgado pelo Ministério Público local surge após as autoridades terem confirmado, na quarta-feira, 54 mortes",
+    "fonte": "InfoMoney",
+    "data": "2026-12-24T20:09:10.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "402a1558379c4fb6",
+    "manchete": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
+    "url": "https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/",
+    "resumo": "A liquidez foi reduzida por causa do feriado de Natal. Amanhã, o mercado de títulos ficará fechado",
+    "fonte": "InfoMoney",
+    "data": "2026-12-24T20:00:00.000Z",
+    "tags_tema": [
+      "Curva de Juros"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "26f6a944e3d4fc4e",
+    "manchete": "Moraes reduz pena de mais 57 condenados em atos de 8 de Janeiro; 336 se beneficiaram",
+    "url": "https://www.infomoney.com.br/brasil/moraes-reduz-pena-de-mais-57-condenados-em-atos-de-8-de-janeiro-336-se-beneficiaram/",
+    "resumo": "Entre os nomes incluídos na lista atualizada está o de Aildo Francisco Lima, que fez uma transmissão ao vivo durante a invasão do STF e se sentou na cadeira de Moraes",
+    "fonte": "InfoMoney",
+    "data": "2026-12-24T19:38:33.000Z",
+    "tags_tema": [
+      "Regulação"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
     "id": "15abb519a98e7b16",
     "manchete": "AgLíderes: Ourofino Saúde Animal tem plano para dobrar de tamanho (de novo) em 5 anos, segundo o CEO",
     "url": "https://agfeed.com.br/videos/aglideres/aglideres-ourofino-saude-animal-tem-plano-para-dobrar-de-tamanho-de-novo-em-5-anos-segundo-o-ceo",
@@ -5909,44 +6049,6 @@
     "importancia": 3
   },
   {
-    "id": "6de9436c27e2adb7",
-    "manchete": "InnovaBio contrata Renato Guimarães, ex-FMC, para comandar aposta da Ihara em fertilizantes especiais",
-    "url": "https://agfeed.com.br/negocios/innovabio-contrata-renato-guimaraes-ex-fmc-para-comandar-aposta-da-ihara-em-fertilizantes-especiais",
-    "resumo": "Ex-FMC, Renato Guimarães assume a InnovaBio, adquirida pela Ihara, e terá o desafio de expandir os fertilizantes especiais no Brasil",
-    "fonte": "AgFeed",
-    "data": "2026-12-17T16:38:52.581Z",
-    "tags_tema": [
-      "M&A"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "6e887ac684f46730",
-    "manchete": "Com Cooxupé, Agrobom prepara expansão, novos armazéns e mira crescimento de até 15% ao ano Com Cooxupé, Agrobom prepara expansão, novos armazéns e mira crescimento de até 15% ao ano",
-    "url": "https://agfeed.com.br/negocios/com-cooxupe-agrobom-prepara-expansao-novos-armazens-e-mira-crescimento-de-ate-15-ao-ano",
-    "resumo": "Empresa mineira planeja ampliar em até 63% sua capacidade de armazenagem com novas estruturas",
-    "fonte": "AgFeed",
-    "data": "2026-12-17T16:38:52.581Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "8349bfc57b8cdcb8",
-    "manchete": "O agro que enriqueceu sem lucrar O agro que enriqueceu sem lucrar",
-    "url": "https://agfeed.com.br/campo-das-ideias/agroambiental/o-agro-que-enriqueceu-sem-lucrar",
-    "resumo": "Um ano de recordes mostrou que o setor ganha na terra o que perde na lavoura. Com juro real perto de 8%, esse arranjo deixou de fechar",
-    "fonte": "AgFeed",
-    "data": "2026-12-17T16:38:52.581Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
     "id": "1e8c3bb008b6de34",
     "manchete": "Reforma Tributária, escala 5x2 e El Niño: a difícil equação das empresas para equilibrar as margens",
     "url": "https://neofeed.com.br/negocios/reforma-tributaria-escala-5x2-e-el-nino-a-dificil-equacao-das-empresas-para-equilibrar-as-margens/",
@@ -10081,108 +10183,6 @@
     "fonte": "NeoFeed",
     "data": "2026-12-12T03:24:59.428Z",
     "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "c5a13f9391a8359d",
-    "manchete": "Dia de Sorte: confira o resultado do concurso 1369 sorteado nesta sexta-feira (11)",
-    "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1369-sorteado-nesta-sexta-feira-11/",
-    "resumo": "O prêmio estimado para este concurso era de R$ 700 mil",
-    "fonte": "InfoMoney",
-    "data": "2026-12-12T00:42:23.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "1c585f81d0b2d6ec",
-    "manchete": "Lotomania: confira o resultado do concurso 3010 sorteado nesta sexta-feira (11)",
-    "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3010-sorteado-nesta-sexta-feira-11/",
-    "resumo": "Veja as 20 dezenas sorteadas no concurso 3010 da Lotomania e confira o valor estimado do prêmio",
-    "fonte": "InfoMoney",
-    "data": "2026-12-12T00:30:34.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "97648db361db6b9f",
-    "manchete": "Quina hoje, concurso 7184: confira o resultado sorteado nesta sexta-feira (11)",
-    "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7184-confira-o-resultado-sorteado-nesta-sexta-feira-11/",
-    "resumo": "O prêmio deste concurso era estimado em R$ 9,1 milhões",
-    "fonte": "InfoMoney",
-    "data": "2026-12-12T00:25:52.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "918326de893b0cb5",
-    "manchete": "Lotofácil hoje, concurso 3852: confira o resultado sorteado nesta sexta-feira (11)",
-    "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3852-confira-o-resultado-sorteado-nesta-sexta-feira-11/",
-    "resumo": "O prêmio estimado para este concurso era de R$ 5 milhões",
-    "fonte": "InfoMoney",
-    "data": "2026-12-12T00:24:06.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "e76544312e4c311f",
-    "manchete": "Recessão à vista, e FIIs taxados: veja destaques do dia 5 no Onde Investir InfoMoney",
-    "url": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-imoveis-stock-pickers/",
-    "resumo": "Raduan, da Genoa, vê Bolsa e câmbio sob pressão e mantém aposta em juros; Patria e XP avaliam o efeito da nova taxação nos fundos imobiliários",
-    "fonte": "InfoMoney",
-    "data": "2026-12-11T23:29:31.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "c6834df306d43c29",
-    "manchete": "Escala 5&#215;2: PGR pede que STF adie primeira etapa da redução da jornada",
-    "url": "https://www.infomoney.com.br/politica/escala-5x2-pgr-pede-que-stf-adie-primeira-etapa-da-reducao-da-jornada/",
-    "resumo": "Etapa estava marcada para o dia 16 de dezembro; PGR não propôs uma nova data",
-    "fonte": "InfoMoney",
-    "data": "2026-12-11T23:11:58.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "b3b850d5d5ec9864",
-    "manchete": "Em recuperação extrajudicial, GPA (PCAR3) vai emitir R$ 2,63 bilhões em debêntures",
-    "url": "https://www.moneytimes.com.br/em-recuperacao-extrajudicial-gpa-pcar3-vai-emitir-r-263-bilhoes-em-debentures/",
-    "resumo": "Em recuperação extramusical, o GPA (PCAR3) protocolou nesta sexta-feira pedido de registro de oferta pública de até R$ 2,63 bilhões em debêntures. A emissão faz parte do plano da companhia, homologado judicialmente em outubro de 2026, que prevê a conversão de crédito por dívidas. Segundo o fato relevante, os papéis…",
-    "fonte": "Money Times",
-    "data": "2026-12-11T23:05:54.000Z",
-    "tags_tema": [
-      "Dívida/Debêntures",
-      "RJ/EJ",
-      "IPO/Mercado de Capitais"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "bab9f881b44db0d5",
-    "manchete": "Conselho da Kepler Weber se posiciona contra oferta de fundo do Mubadala",
-    "url": "https://www.infomoney.com.br/mercados/conselho-da-kepler-weber-se-posiciona-contra-oferta-de-fundo-do-mubadala/",
-    "resumo": "O fundo elevou de R$ 7,50 para R$ 8 por ação o valor oferecido para ampliar sua participação na empresa. A oferta pode movimentar até R$ 490,2 milhões",
-    "fonte": "InfoMoney",
-    "data": "2026-12-11T22:44:52.000Z",
-    "tags_tema": [
-      "Private Equity"
-    ],
     "tags_empresa": [],
     "relevante": true,
     "importancia": 3
