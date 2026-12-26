@@ -1,5 +1,127 @@
 [
   {
+    "id": "c4d7e3253c2a27a1",
+    "manchete": "Da energia limpa às emissões: 5 boas notícias para o clima em 2026",
+    "url": "https://www.infomoney.com.br/mundo/cinco-boas-noticias-clima-2026-energia-limpa-emissoes/",
+    "resumo": "Apesar dos impasses nas negociações climáticas globais, o ano deve registrar queda nas emissões de carbono, avanço da transição energética e crescimento dos investimentos sustentáveis",
+    "fonte": "InfoMoney",
+    "data": "2026-12-25T20:47:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "efe9f8d6976afad1",
+    "manchete": "Natal mais quente em 83 anos: por que São Paulo vem batendo recordes de calor?",
+    "url": "https://www.infomoney.com.br/brasil/natal-mais-quente-sao-paulo-recordes-calor/",
+    "resumo": "Capital paulista registra 36,6°C neste feriado; bloqueio atmosférico e El Niño ajudam a explicar a persistência das altas temperaturas",
+    "fonte": "InfoMoney",
+    "data": "2026-12-25T20:25:38.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "61a6225cf5ade5af",
+    "manchete": "Rússia reabre ponte da Crimeia para carros durante trégua de Natal",
+    "url": "https://www.infomoney.com.br/mundo/russia-reabre-ponte-crimeia-carros-tregua-natal/",
+    "resumo": "Retomada parcial do tráfego ocorre após danos provocados por ataques ucranianos; restrições ainda comprometem o transporte e a logística da região",
+    "fonte": "InfoMoney",
+    "data": "2026-12-25T20:07:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "148edd7721b2072e",
+    "manchete": "Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes",
+    "url": "https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/",
+    "resumo": "Invasão atingiu sistema de declarações alfandegárias e expôs informações pessoais; autoridades ainda investigam como ocorreu o vazamento",
+    "fonte": "InfoMoney",
+    "data": "2026-12-25T19:47:23.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "5015106d665cc229",
+    "manchete": "Aos 6 anos, menino vê sua primeira grande árvore de Natal durante trégua na Ucrânia",
+    "url": "https://www.infomoney.com.br/mundo/tregua-ucrania-menino-primeira-grande-arvore-natal/",
+    "resumo": "Após quase cinco anos de guerra, cessar-fogo permite que famílias de Zaporizhzhia voltem a celebrar o Natal nas ruas da cidade",
+    "fonte": "InfoMoney",
+    "data": "2026-12-25T19:30:19.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "68b67a1c34afdf5a",
+    "manchete": "Caso Master: Fachin avalia pedido da PGR para afastar Mendonça da relatoria",
+    "url": "https://www.infomoney.com.br/politica/caso-master-fachin-pgr-afastamento-mendonca-relatoria/",
+    "resumo": "Presidente do STF afirma que questão será analisada com “rigor jurídico”, após Paulo Gonet apontar risco de futuras nulidades nas investigações",
+    "fonte": "InfoMoney",
+    "data": "2026-12-25T19:15:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "c830c3503e16e30c",
+    "manchete": "China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA",
+    "url": "https://www.infomoney.com.br/economia/china-estimulos-economia-2027-tensoes-eua-chips/",
+    "resumo": "Pequim planeja ampliar gastos públicos, incentivar o consumo e recuperar investimentos, enquanto ameaça retaliar os EUA por novas restrições à exportação de chips de inteligência artificial",
+    "fonte": "InfoMoney",
+    "data": "2026-12-25T18:55:10.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "fd96e3c2fae1c7b5",
+    "manchete": "Condenada à morte, ex-premiê de Bangladesh planeja voltar ao país na segunda",
+    "url": "https://www.infomoney.com.br/mundo/sheikh-hasina-ex-premie-bangladesh-retorno-pena-de-morte/",
+    "resumo": "Sheikh Hasina pretende retornar na segunda-feira (28), segundo seu partido; governo exige extradição, e possibilidade de retorno aumenta a tensão política no país",
+    "fonte": "InfoMoney",
+    "data": "2026-12-25T18:30:09.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "4eeb3bc419878522",
+    "manchete": "Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida",
+    "url": "https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/",
+    "resumo": "Medida sobre o carvão antracitoso entra em vigor em janeiro de 2027, atinge Peru e China e prevê tratamento diferenciado para outros parceiros comerciais",
+    "fonte": "InfoMoney",
+    "data": "2026-12-25T18:10:00.000Z",
+    "tags_tema": [
+      "Regulação"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "9f50657644fdef78",
+    "manchete": "Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade",
+    "url": "https://www.infomoney.com.br/mundo/rei-charles-mensagem-natal-inteligencia-artificial-humanidade/",
+    "resumo": "Monarca britânico destacou o potencial das novas tecnologias tanto para o progresso quanto para causar danos e defendeu a valorização da compaixão e do altruísmo",
+    "fonte": "InfoMoney",
+    "data": "2026-12-25T17:52:26.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
     "id": "6de9436c27e2adb7",
     "manchete": "InnovaBio contrata Renato Guimarães, ex-FMC, para comandar aposta da Ihara em biológicos fertilizantes especiais InnovaBio contrata Renato Guimarães, ex-FMC, para comandar aposta da Ihara em biológicos fertilizantes especiais",
     "url": "https://agfeed.com.br/negocios/innovabio-contrata-renato-guimaraes-ex-fmc-para-comandar-aposta-da-ihara-em-fertilizantes-especiais",
@@ -6273,18 +6395,6 @@
     "importancia": 3
   },
   {
-    "id": "9c0087d0328bcfd2",
-    "manchete": "Sob os olhos de Trabuco, anúncio de pacote fiscal põe fim à trégua com o agro",
-    "url": "https://agfeed.com.br/negocios/sob-os-olhos-de-trabuco-anuncio-de-pacote-fiscal-poe-fim-a-tregua-com-o-agro",
-    "resumo": "Sob o olhar de Luiz Carlos Trabuco Cappi, o anúncio do novo pacote fiscal pôs fim à trégua com o agronegócio.",
-    "fonte": "AgFeed",
-    "data": "2026-12-17T16:38:52.584Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
     "id": "1e8c3bb008b6de34",
     "manchete": "Reforma Tributária, escala 5x2 e El Niño: a difícil equação das empresas para equilibrar as margens",
     "url": "https://neofeed.com.br/negocios/reforma-tributaria-escala-5x2-e-el-nino-a-dificil-equacao-das-empresas-para-equilibrar-as-margens/",
@@ -10068,118 +10178,6 @@
     "resumo": "A imprensa brasileira passou parte do sábado (12) de olho na transmissão ao vivo do presidente Luiz Inácio Lula da Silva (PT) com o deputado federal André Janones. A expectativa, mencionada inclusive pelo próprio presidente, era pelo anúncio dos ministros que integrarão o próximo governo. O que se viu, porém, foi uma…",
     "fonte": "Money Times",
     "data": "2026-12-12T16:24:34.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "edda2924897835ba",
-    "manchete": "Lula termina live sem anúncios de ministros; definição fica para a próxima semana",
-    "url": "https://www.moneytimes.com.br/lula-termina-live-sem-anuncios-de-ministros-definicao-fica-para-a-proxima-semana-jcav/",
-    "resumo": "Quem acompanhou a transmissão ao vivo do presidente Luiz Inácio Lula da Silva (PT) com o deputado federal André Janones neste sábado (12) à espera do anúncio de novos ministros terá de esperar mais alguns dias. Desde o início da live, a expectativa em torno da divulgação dos nomes que integrarão o próximo governo foi…",
-    "fonte": "Money Times",
-    "data": "2026-12-12T16:10:51.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "78be6ccb9f783652",
-    "manchete": "‘Vamos parar de falar bobagem’: Lula rebate críticas de empresários ao fim da escala 6&#215;1 e rejeita adiamento",
-    "url": "https://www.moneytimes.com.br/vamos-parar-de-falar-bobagem-lula-rebate-criticas-de-empresarios-ao-fim-da-escala-6x1-e-rejeita-adiamento-jcav/",
-    "resumo": "O presidente Luiz Inácio Lula da Silva (PT) rebateu, neste sábado (12), as críticas de empresários ao fim da escala de trabalho 6&#215;1 e descartou a necessidade de adiar a entrada em vigor das novas regras. Durante uma transmissão ao vivo com o deputado federal André Janones, Lula criticou a judicialização do tema…",
-    "fonte": "Money Times",
-    "data": "2026-12-12T15:28:35.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "2c157fd222493d71",
-    "manchete": "Lula diz que ajuste fiscal é para ter ‘mais dinheiro sobrando’ e descarta mexer na Previdência",
-    "url": "https://www.moneytimes.com.br/lula-diz-que-ajuste-fiscal-e-para-ter-mais-dinheiro-sobrando-e-descarta-mexer-nos-beneficios-da-previdencia-jcav/",
-    "resumo": "O presidente Luiz Inácio Lula da Silva (PT) defendeu, neste sábado (12), o pacote de ajuste fiscal e afirmou que as medidas têm como objetivo abrir espaço no Orçamento da União para ampliar os investimentos públicos. O petista, no entanto, voltou a descartar mudanças que comprometam os benefícios sociais e os ganhos…",
-    "fonte": "Money Times",
-    "data": "2026-12-12T15:20:39.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "5f8874cd382fb9af",
-    "manchete": "Eli Lilly quer colocar o Brasil no top 5 e aposta no Mounjaro",
-    "url": "https://www.moneytimes.com.br/a-elly-lilly-ve-brasil-como-estrategico-e-quer-pais-em-seu-top-5-jcav/",
-    "resumo": "O que começou como uma revolução nos consultórios médicos rapidamente se transformou em um fenômeno de negócios trilionário, redesenhando o mapa da indústria farmacêutica global. No centro dessa transformação está a americana Eli Lilly, que surfou essa onda como ninguém e agora faz as contas para dar o próximo grande…",
-    "fonte": "Money Times",
-    "data": "2026-12-12T14:43:52.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "f1372d5ea3d2235b",
-    "manchete": "Comida mais barata, contas mais caras: o efeito colateral da reforma tributária em 2027 na inflação",
-    "url": "https://www.moneytimes.com.br/comida-mais-barata-contas-mais-caras-o-efeito-colateral-da-reforma-tributaria-em-2027-na-inflacao-jcav/",
-    "resumo": "A reforma tributária pode se tornar mais um fator de pressão sobre a inflação brasileira em 2027. Em relatório divulgado recentemente, o Itaú BBA estima que a substituição do PIS/Cofins pela Contribuição sobre Bens e Serviços (CBS) deve acrescentar 0,55 ponto percentual ao Índice Nacional de Preços ao Consumidor Amplo…",
-    "fonte": "Money Times",
-    "data": "2026-12-12T14:13:35.000Z",
-    "tags_tema": [
-      "Economia Real"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "5fc73631eaa87adb",
-    "manchete": "O que é o Brasil fora da Faria Lima?",
-    "url": "https://www.moneytimes.com.br/o-que-e-o-brasil-fora-da-faria-lima/",
-    "resumo": "Eu não sei de que forma você interpreta a pergunta que eu faço no título da coluna de hoje, mas entenda: ela não é pejorativa nem tem uma resposta curta e direta. Mas ela, enquanto pergunta, é essencial que seja feita continuamente para quem investe, trabalha no mercado ou tem interesse no mercado financeiro. Porque…",
-    "fonte": "Money Times",
-    "data": "2026-12-12T14:00:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "fdec3dd2df62fdba",
-    "manchete": "Senado dos EUA aprova projeto para evitar paralisação do governo e envia texto à Trump",
-    "url": "https://www.moneytimes.com.br/senado-dos-eua-aprova-projeto-para-evitar-paralisacao-do-governo-e-envia-texto-a-trump-jcav/",
-    "resumo": "O Senado dos Estados Unidos aprovou um projeto de lei para manter o governo em funcionamento e evitar a paralisação de serviços públicos poucas horas antes do fim do prazo, à meia-noite desta sábado, 12. A proposta foi aprovada por 82 votos a 14 e agora segue para sanção do presidente Donald Trump, que já [&#8230;]",
-    "fonte": "Money Times",
-    "data": "2026-12-12T13:35:18.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "49652651293bfe27",
-    "manchete": "Inadimplência cresce mais que carteiras dos FIDCs e impõe desafio à expansão do crédito",
-    "url": "https://www.moneytimes.com.br/inadimplencia-cresce-mais-que-carteiras-dos-fidcs-e-impoe-desafio-a-expansao-do-credito-jcav/",
-    "resumo": "O estoque de direitos creditórios com mais de 90 dias de atraso nos Fundos de Investimento em Direitos Creditórios (FIDCs) cresceu 32,8% em outubro ante o mesmo mês do ano passado. No período, as carteiras de crédito dos fundos avançaram 18,7%. O aumento da inadimplência, portanto, foi quase duas vezes superior ao da…",
-    "fonte": "Money Times",
-    "data": "2026-12-12T13:30:28.000Z",
-    "tags_tema": [
-      "Economia Real"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "dee651f7c6c3c743",
-    "manchete": "Flávio Bolsonaro está isolado e família perde influência, diz Financial Times",
-    "url": "https://www.moneytimes.com.br/flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times-jcav/",
-    "resumo": "O senador Flávio Bolsonaro enfrenta dificuldades para manter a influência da família sobre a direita brasileira enquanto permanece nos Estados Unidos, segundo análise publicada pelo jornal britânico Financial Times neste sábado, 12. Em artigo intitulado \"A insuportável solidão de Flávio Bolsonaro\", o jornal aponta que…",
-    "fonte": "Money Times",
-    "data": "2026-12-12T13:24:30.000Z",
     "tags_tema": [],
     "tags_empresa": [],
     "relevante": true,
