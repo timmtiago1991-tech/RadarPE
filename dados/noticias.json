@@ -1,5 +1,228 @@
 [
   {
+    "id": "c268c4177fec195b",
+    "manchete": "A fartura do sertão de Nilda Neves",
+    "url": "https://neofeed.com.br/finde/a-fartura-do-sertao-de-nilda-neves/",
+    "resumo": "Cabeleireira e professora de matemática, Nilda Neves começou a pintar para ilustrar a capa de um livro e hoje tem obras em coleções de museus brasileiros. Em O Enigma da Pedra, revisita as paisagens e histórias da infância",
+    "fonte": "NeoFeed",
+    "data": "2026-12-27T16:58:48.813Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "f1e4b7d1c186a052",
+    "manchete": "Vinhedos avançam sobre o Cerrado e miram o mercado premium",
+    "url": "https://neofeed.com.br/finde/vinhedos-avancam-sobre-o-cerrado-e-miram-o-mercado-premium/",
+    "resumo": "Em meio às lavouras de soja e milho e às pastagens de gado, produtores do Cerrado apostam em vinhos finos",
+    "fonte": "NeoFeed",
+    "data": "2026-12-27T16:58:48.812Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "9d2fbf2f3e0d100f",
+    "manchete": "Por que as ondas de calor estão ficando mais frequentes no Brasil?",
+    "url": "https://www.infomoney.com.br/brasil/por-que-as-ondas-de-calor-estao-ficando-mais-frequentes-no-brasil/",
+    "resumo": "Estudo científico aponta que número médio anual de episódios de calor extremo mais que dobrou e avançou sobre regiões onde o fenômeno era menos comum",
+    "fonte": "InfoMoney",
+    "data": "2026-12-27T16:56:41.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "48e2bade52a9132a",
+    "manchete": "Hackers usam IA para invadir mais de 50 instituições de pagamento na China",
+    "url": "https://www.infomoney.com.br/mundo/hackers-usam-ia-para-invadir-mais-de-50-instituicoes-de-pagamento-na-china/",
+    "resumo": "Ataques levaram ao desvio de milhões de yuans e motivaram um alerta das autoridades financeiras chinesas; prejuízo total ainda é desconhecido",
+    "fonte": "InfoMoney",
+    "data": "2026-12-27T16:27:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "f24952152a69bbc0",
+    "manchete": "Presidente do Banco Central de Israel diz que deixará cargo no início de março",
+    "url": "https://www.infomoney.com.br/mundo/presidente-do-banco-central-de-israel-diz-que-deixara-cargo-no-inicio-de-marco/",
+    "resumo": "Yaron assumiu o cargo de presidente do Banco de Israel em 2018",
+    "fonte": "InfoMoney",
+    "data": "2026-12-27T16:25:00.000Z",
+    "tags_tema": [
+      "Regulação"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "7f1b025f62640d12",
+    "manchete": "Após 90 anos, aeroporto de SP volta a receber voos comerciais; veja os destinos",
+    "url": "https://www.infomoney.com.br/brasil/apos-90-anos-aeroporto-de-sp-volta-a-receber-voos-comerciais-veja-os-destinos/",
+    "resumo": "Campo de Marte passa a oferecer viagens para o litoral fluminense após investimentos de R$ 120 milhões em modernização",
+    "fonte": "InfoMoney",
+    "data": "2026-12-27T16:08:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "0896cf49094e0d24",
+    "manchete": "China conclui investigações sobre barreiras comerciais dos EUA",
+    "url": "https://www.infomoney.com.br/mundo/china-conclui-investigacoes-sobre-barreiras-comerciais-dos-eua/",
+    "resumo": "O ministério afirmou em comunicado que havia chegado a ‌conclusões finais de acordo com ​a lei e que as anunciaria no momento oportuno",
+    "fonte": "InfoMoney",
+    "data": "2026-12-27T16:00:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "6569e24ebec1c60b",
+    "manchete": "Após acidente em represa, Sabesp tenta normalizar fornecimento de água no litoral",
+    "url": "https://www.infomoney.com.br/brasil/apos-acidente-em-represa-sabesp-tenta-normalizar-fornecimento-de-agua-no-litoral/",
+    "resumo": "A previsão é de que a falta de água perdure por pelo menos 48 horas",
+    "fonte": "InfoMoney",
+    "data": "2026-12-27T15:50:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "e85176cfbbc0fee3",
+    "manchete": "SMFG do Japão planeja adquirir Yes Bank da Índia, segundo fontes",
+    "url": "https://www.moneytimes.com.br/smfg-do-japao-planeja-adquirir-yes-bank-da-india-segundo-fontes/",
+    "resumo": "O Sumitomo Mitsui Financial Group do Japão planeja mais do que dobrar sua participação no banco privado indiano Yes Bank , alcançando uma participação majoritária de 51% por meio de sua subsidiária Sumitomo Mitsui Banking Corporation (SMBC), de acordo com duas pessoas a par do assunto. O Nikkei informou no início…",
+    "fonte": "Money Times",
+    "data": "2026-12-27T15:48:42.000Z",
+    "tags_tema": [
+      "M&A",
+      "Private Equity"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "db46a0362308e147",
+    "manchete": "Brasil pode acabar com as notas de R$ 50, R$ 100 e R$ 200? Entenda o projeto",
+    "url": "https://www.infomoney.com.br/brasil/brasil-pode-acabar-com-as-notas-de-r-50-r-100-e-r-200-entenda-o-projeto/",
+    "resumo": "Proposta apresentada na Câmara prevê a retirada gradual das cédulas de maior valor, que representam cerca de 93% do volume financeiro das notas em circulação",
+    "fonte": "InfoMoney",
+    "data": "2026-12-27T15:46:28.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "d66de605ce63009b",
+    "manchete": "Brasil é um país bom ou ótimo para viver para 52% da população, diz Datafolha",
+    "url": "https://www.infomoney.com.br/brasil/brasil-e-um-pais-bom-ou-otimo-para-viver-para-52-da-populacao-diz-datafolha/",
+    "resumo": "Pesquisa mostra que idosos são os mais satisfeitos com o país, enquanto jovens e bolsonaristas concentram avaliações menos favoráveis",
+    "fonte": "InfoMoney",
+    "data": "2026-12-27T15:26:36.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "fdb9a642d33f0274",
+    "manchete": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+    "url": "https://www.infomoney.com.br/brasil/banco-do-brasil-anuncia-pacote-de-apoio-a-vitimas-das-chuvas-em-ms/",
+    "resumo": "Medidas incluem crédito facilitado e postergação de parcelas",
+    "fonte": "InfoMoney",
+    "data": "2026-12-27T15:16:59.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "e58bb6df68f10a23",
+    "manchete": "Lula ironiza teoria conspiratória e brinca que tem cinco clones",
+    "url": "https://www.infomoney.com.br/politica/lula-ironiza-teoria-conspiratoria-e-brinca-que-tem-cinco-clones/",
+    "resumo": "Em transmissão ao vivo com André Janones, presidente fez piada sobre informações falsas que circulam desde as eleições de 2022",
+    "fonte": "InfoMoney",
+    "data": "2026-12-27T15:05:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "d60ad2860bbdbe3f",
+    "manchete": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda",
+    "url": "https://www.moneytimes.com.br/ultima-semana-de-2026-tem-dados-de-emprego-contas-publicas-e-inflacao-confira-a-agenda-jcav/",
+    "resumo": "A última semana de 2026 será mais curta para o mercado financeiro, mas ainda reserva uma bateria de indicadores econômicos importantes para os investidores calibrarem as expectativas para 2027. No Brasil, as atenções estarão voltadas principalmente para as contas públicas e o mercado de trabalho, em meio às…",
+    "fonte": "Money Times",
+    "data": "2026-12-27T14:45:00.000Z",
+    "tags_tema": [
+      "Economia Real"
+    ],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "f7dc61f5eb2f60b4",
+    "manchete": "Caso Master: Fachin diz não defender 'indefensável' e admite ferimentos pessoais",
+    "url": "https://www.moneytimes.com.br/caso-master-fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais/",
+    "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, estimou que a Corte deve apreciar entre a segunda quinzena de fevereiro e o final de março a possibilidade de abertura de investigações contra ministros por envolvimento no caso Master. Fachin afirmou não defender o \"indefensável\" e prometeu pautar o caso…",
+    "fonte": "Money Times",
+    "data": "2026-12-27T14:17:01.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "ae77a7ebd4044838",
+    "manchete": "Justiça manda EBC esclarecer transmissão do show de Roger Waters na posse de Lula",
+    "url": "https://www.moneytimes.com.br/justica-manda-ebc-esclarecer-transmissao-do-show-de-roger-waters-na-posse-de-lula/",
+    "resumo": "A Justiça Federal deu um prazo de 72 horas para que a Empresa Brasil de Comunicação (EBC), companhia criada pelo governo para gerir os meios de comunicação públicos do País, preste esclarecimentos sobre a apresentação do cantor Roger Waters na posse do presidente Luiz Inácio Lula da Silva, programada para 5 de janeiro…",
+    "fonte": "Money Times",
+    "data": "2026-12-27T14:10:02.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "c4f1eadc5209e80b",
+    "manchete": "Israel elimina chefe de Estado-Maior do Hezbollah; Líbano condena ataque em seu território",
+    "url": "https://www.moneytimes.com.br/israel-elimina-chefe-de-estado-maior-do-hezbollah-libano-condena-ataque-em-seu-territorio/",
+    "resumo": "O governo de Israel confirmou, neste domingo (27), a eliminação de Bilal Abu Issa, apontado como chefe de Estado-Maior do Hezbollah, em uma operação aérea realizada na véspera na região do Monte Líbano. A ação, que também atingiu o Vale do Bekaa, provocou reações imediatas do governo libanês, que classificou a…",
+    "fonte": "Money Times",
+    "data": "2026-12-27T12:36:58.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
+    "id": "291c2209879ee435",
+    "manchete": "Retrospectiva 2026: o ano que começou sem dúvidas e terminou sem certezas",
+    "url": "https://www.moneytimes.com.br/retrospectiva-2026-ano-em-que-certezas-acabaram-primeiro-rsgp/",
+    "resumo": "Parecia haver pouco espaço para dúvidas quando 2026 começou. Economistas projetavam cortes de juros nos Estados Unidos. Gestores falavam em ouro acima de US$ 5 mil por onça. Analistas enxergavam o bitcoin em direção aos US$ 150 mil, talvez US$ 200 mil. Bancos e corretoras anteviam o Ibovespa acima dos 200 mil pontos.…",
+    "fonte": "Money Times",
+    "data": "2026-12-27T11:00:00.000Z",
+    "tags_tema": [],
+    "tags_empresa": [],
+    "relevante": true,
+    "importancia": 3
+  },
+  {
     "id": "628e1fc9bfa69daf",
     "manchete": "Israel atinge alvo do Hezbollah em ataque inédito próximo a Beirute, diz exército",
     "url": "https://www.infomoney.com.br/mundo/israel-atinge-alvo-do-hezbollah-em-ataque-inedito-proximo-a-beirute-diz-exercito/",
@@ -9948,241 +10171,6 @@
     "tags_tema": [
       "Dívida/Debêntures"
     ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "178860a8c5cdac04",
-    "manchete": "Inflação em 2027: El Niño, fim da escala 6&#215;1 e reforma tributária pressionam preços",
-    "url": "https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/",
-    "resumo": "Economistas projetam alta de até 5,6% para o IPCA no próximo ano, acima do teto da meta, mas apontam que perda de fôlego no consumo e devolução no preço dos alimentos podem conter os reajustes",
-    "fonte": "InfoMoney",
-    "data": "2026-12-14T08:00:00.000Z",
-    "tags_tema": [
-      "Economia Real"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "01e33cc5af071af2",
-    "manchete": "As 7 teses de investimento que devem ganhar força em 2027",
-    "url": "https://startupi.com.br/as-7-teses-de-investimento-que-devem-ganhar-forca-em-2027/",
-    "resumo": "Startupi As 7 teses de investimento que devem ganhar força em 2027 Por Amure Pinho, empreendedor, ex-presidente da Associação Brasileira de Startups (Abstartups), investidor-anjo e fundador do Investidores.vc",
-    "fonte": "Startupi",
-    "data": "2026-12-14T08:00:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "8bcb1f3fff7e0679",
-    "manchete": "Lista da Forbes revela avanço feminino nos bastidores da economia da inteligência artificial",
-    "url": "https://startupi.com.br/lista-da-forbes-revela-avanco-feminino-nos-bastidores-da-economia-da-inteligencia-artificial/",
-    "resumo": "Startupi Lista da Forbes revela avanço feminino nos bastidores da economia da inteligência artificial Por Bianca Junqueira, CRO e co-fundadora da Jumpstart,",
-    "fonte": "Startupi",
-    "data": "2026-12-14T08:00:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "ced4d6b1f25265f1",
-    "manchete": "Grana.ai capta R$ 2,1 milhões para expandir infraestrutura de recebíveis e entrar em duplicatas escriturais",
-    "url": "https://startupi.com.br/grana-ai-capta-2-1-milhoes-infraestrutura-recebiveis-credito/",
-    "resumo": "Startupi Grana.ai capta R$ 2,1 milhões para expandir infraestrutura de recebíveis e entrar em duplicatas escriturais Rodada liderada pela DOMO.VC conta com entrada de Crescera Capital e Triaxis Capital; techfin projeta atingir R$ 3 bilhões em volume financeiro até o fim de 2027",
-    "fonte": "Startupi",
-    "data": "2026-12-14T07:59:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "ce4b7d8232f0019d",
-    "manchete": "netLex lança ContractOS e aposta em arquitetura de IA agêntica para gestão de contratos",
-    "url": "https://startupi.com.br/netlex-lanca-contractos-ia-agentica-gestao-contratos/",
-    "resumo": "Startupi netLex lança ContractOS e aposta em arquitetura de IA agêntica para gestão de contratos Plataforma estrutura dados jurídicos e conhecimento corporativo em cinco camadas para automatizar o ciclo de vida contratual com rastreabilidade e governança",
-    "fonte": "Startupi",
-    "data": "2026-12-14T07:58:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "7a6ec4f5af718103",
-    "manchete": "Inteligência artificial como ferramenta de alerta: da análise de dados à prevenção de irregularidades",
-    "url": "https://startupi.com.br/inteligencia-artificial-como-ferramenta-de-alerta-da-analise-de-dados-a-prevencao-de-irregularidades-2/",
-    "resumo": "Startupi Inteligência artificial como ferramenta de alerta: da análise de dados à prevenção de irregularidades Por Lucas Fernandes, cofundador da AutoU",
-    "fonte": "Startupi",
-    "data": "2026-12-14T07:58:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "9a3d46c2ddc18d36",
-    "manchete": "Bots com IA já exploram APIs e a lógica dos negócios, desafiando as empresas a distinguir o uso legítimo do abuso operacional",
-    "url": "https://startupi.com.br/bots-com-ia-ja-exploram-apis-e-a-logica-dos-negocios-desafiando-as-empresas-a-distinguir-o-uso-legitimo-do-abuso-operacional/",
-    "resumo": "Startupi Bots com IA já exploram APIs e a lógica dos negócios, desafiando as empresas a distinguir o uso legítimo do abuso operacional Com 17,2 trilhões de solicitações bloqueadas no último ano, o avanço da automação maliciosa exige que empresas protejam suas regras de negócio e integrações sem comprometer a…",
-    "fonte": "Startupi",
-    "data": "2026-12-14T07:56:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "f69100a133580f7c",
-    "manchete": "Petróleo se recupera das mínimas de quatro meses em meio ao temor de novos ataques dos Houthis",
-    "url": "https://www.moneytimes.com.br/petroleo-se-recupera-das-minimas-de-quatro-meses-em-meio-ao-temor-de-novos-ataques-dos-houthis-fets/",
-    "resumo": "Os preços do petróleo sobem nesta segunda-feira (14), recuperando-se das mínimas de quatro meses atingidas no fim da semana passada, depois que as preocupações dos investidores com novos ataques dos Houthis contra a Arábia Saudita compensaram os desdobramentos políticos em Israel e nos Estados Unidos. Os contratos…",
-    "fonte": "Money Times",
-    "data": "2026-12-14T07:55:02.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "cb6ee1b103b1a343",
-    "manchete": "Parque Tecnológico Santana de Parnaíba entra na reta final de inscrições para 30 vagas de startups",
-    "url": "https://startupi.com.br/parque-tecnologico-santana-de-parnaiba-inscricoes-startups/",
-    "resumo": "Startupi Parque Tecnológico Santana de Parnaíba entra na reta final de inscrições para 30 vagas de startups Edital gratuito recebe candidaturas até 16 de dezembro para programas de incubação e residência; iniciativa conecta negócios de base tecnológica a investimentos em data centers, indústria e serviços na Grande…",
-    "fonte": "Startupi",
-    "data": "2026-12-14T07:00:00.000Z",
-    "tags_tema": [
-      "Venture Capital"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "f23b49783e7f9d45",
-    "manchete": "Suridata capta R$ 3 milhões para expandir plataforma de dados na saúde suplementar",
-    "url": "https://startupi.com.br/suridata-capta-3-milhoes-inteligencia-dados-saude-suplementar/",
-    "resumo": "Startupi Suridata capta R$ 3 milhões para expandir plataforma de dados na saúde suplementar Com 2 milhões de beneficiários monitorados mensalmente, healthtech recebe aporte coliderado por Triaxis Capital e Crescera Capital para avançar sobre operadoras e hospitais e acelerar produtos com IA",
-    "fonte": "Startupi",
-    "data": "2026-12-14T06:59:00.000Z",
-    "tags_tema": [
-      "Venture Capital",
-      "Fundraising"
-    ],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "11038f5be1973e6d",
-    "manchete": "A economia que nasceu dos apagões em Cuba. Dica: a China tem a ver com isso",
-    "url": "https://neofeed.com.br/finde/a-economia-que-nasceu-dos-apagoes-em-cuba-dica-a-china-tem-a-ver-com-isso/",
-    "resumo": "A busca por alternativas à escassez de eletricidade em Cuba compromete o orçamento de famílias e comerciantes e amplia a presença comercial chinesa na ilha",
-    "fonte": "NeoFeed",
-    "data": "2026-12-14T01:57:10.499Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "6cd251edc93511c1",
-    "manchete": "O novo \"power dressing\" veste saia e redefine o figurino corporativo",
-    "url": "https://neofeed.com.br/finde/o-novo-power-dressing-veste-saia-e-redefine-o-figurino-corporativo/",
-    "resumo": "Destaque nas coleções das grandes grifes internacionais, a saia ganha espaço nos escritórios e reflete uma mudança na maneira como as mulheres expressam autoridade sem reproduzir os códigos do guarda-roupa masculino",
-    "fonte": "NeoFeed",
-    "data": "2026-12-14T01:57:10.499Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "eff7c9a9616415f3",
-    "manchete": "Quanto nos custa acreditar que o novo é sempre melhor",
-    "url": "https://neofeed.com.br/finde/quanto-nos-custa-acreditar-que-o-novo-e-sempre-melhor/",
-    "resumo": "O jornalista Eric Athas recorre à ciência para explicar como as ferramentas digitais potencializaram nossa atração por novidades",
-    "fonte": "NeoFeed",
-    "data": "2026-12-14T01:57:10.499Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "ee4df54ec5a206ce",
-    "manchete": "Congresso escancara (ainda mais) as portas da corrupção",
-    "url": "https://neofeed.com.br/poder/congresso-escancara-ainda-mais-as-portas-da-corrupcao/",
-    "resumo": "Ao liberar o financiamento empresarial de campanhas eleitorais quando discutia um pacote fiscal, o Legislativo ignora o passado recente do País e cria terreno fértil para novos escândalos eleitorais",
-    "fonte": "NeoFeed",
-    "data": "2026-12-14T01:57:10.498Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "237ca7ce7ff5d7ac",
-    "manchete": "Copersucar adota biometano no transporte de etanol marítimo",
-    "url": "https://www.infomoney.com.br/business/copersucar-adota-biometano-no-transporte-de-etanol-maritimo/",
-    "resumo": "A operação reduz em dez vezes a intensidade de carbono dessa etapa do transporte, para 0,1 grama de CO2 equivalente por megajoule (gCO2eq/MJ)",
-    "fonte": "InfoMoney",
-    "data": "2026-12-13T22:40:00.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "91ef94a6fd16a588",
-    "manchete": "Lula viaja para reunião do G20 e prevê reuniões com líderes da China, Canadá e México",
-    "url": "https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/",
-    "resumo": "Conversa com Trump não está prevista na agenda anunciada pelo presidente; com a ida ao exterior, o petista adiou os anúncios dos ministros escolhidos para ocupar a Esplanada a partir do ano que vem",
-    "fonte": "InfoMoney",
-    "data": "2026-12-13T22:20:55.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "03602ed16de26323",
-    "manchete": "ICE usa Papai Noel para ameaçar imigrantes ilegais nos EUA: 'Autodeportem-se'",
-    "url": "https://www.infomoney.com.br/mundo/ice-usa-papai-noel-para-ameacar-imigrantes-ilegais-nos-eua-autodeportem-se/",
-    "resumo": "Publicação foi feita pela conta do Serviço de Imigração e Fiscalização Aduaneira dos Estados Unidos no X",
-    "fonte": "InfoMoney",
-    "data": "2026-12-13T22:02:49.000Z",
-    "tags_tema": [],
-    "tags_empresa": [],
-    "relevante": true,
-    "importancia": 3
-  },
-  {
-    "id": "ef1a8330d9aa091d",
-    "manchete": "Dino antecipa voto para manter início da jornada 5&#215;2 em 16 de dezembro",
-    "url": "https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/",
-    "resumo": "Relator no STF propõe preservar a transição para 42 horas semanais, sem redução salarial; julgamento no plenário virtual começa nesta segunda-feira",
-    "fonte": "InfoMoney",
-    "data": "2026-12-13T21:36:07.000Z",
-    "tags_tema": [],
     "tags_empresa": [],
     "relevante": true,
     "importancia": 3
